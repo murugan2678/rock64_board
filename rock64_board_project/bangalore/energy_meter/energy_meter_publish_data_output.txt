@@ -1,0 +1,1051 @@
+
+
+								Elmeasure Energy meter BSL Bangalore
+
+
+single ip : 192.168.0.200, single ip take and multiple slave id
+
+
+murugan@linux:~/project/bangalore/energy_meter$ =======> ls
+bac_main    boodskap.h  config.h       Elmeasue_bms_send_register.txt  energy_meter_data_read.c  energy_meter_publish_data_output.txt  error.bin  jsonify.h  main.c    mbpoll  mqtt.c  tm_new.txt
+boodskap.c  config.c    configuration  Elmeaure_energymeter_doc        energy_meter_data_read.h  energymeter_reader                    jsonify.c  log        Makefile  mn.txt  mqtt.h
+
+murugan@linux:~/project/bangalore/energy_meter$ =======> sudo make clean 
+rm -f energymeter_reader
+
+murugan@linux:~/project/bangalore/energy_meter$ =======> sudo make
+gcc -o energymeter_reader main.c config.c mqtt.c jsonify.c boodskap.c energy_meter_data_read.c -Wall -lmodbus -lpthread -lcjson -lpaho-mqtt3c
+
+
+murugan@linux:~/project/bangalore/energy_meter$ =======> sudo ./energymeter_reader 
+
+=======================================
+ Energy meter Elmeasure Modbus Reader
+=======================================
+
+Total flow meter Devices loaded: 8
+
+Energy meter Elmeasure 0  | IP: 192.168.0.206   | Slave: 1   | Addr: 100  | FC: 3 | Qty: 80
+Energy meter Elmeasure 1  | IP: 192.168.0.206   | Slave: 2   | Addr: 100  | FC: 3 | Qty: 80
+Energy meter Elmeasure 2  | IP: 192.168.0.206   | Slave: 3   | Addr: 100  | FC: 3 | Qty: 80
+Energy meter Elmeasure 3  | IP: 192.168.0.206   | Slave: 4   | Addr: 100  | FC: 3 | Qty: 80
+Energy meter Elmeasure 4  | IP: 192.168.0.206   | Slave: 5   | Addr: 100  | FC: 3 | Qty: 80
+Energy meter Elmeasure 5  | IP: 192.168.0.206   | Slave: 6   | Addr: 100  | FC: 3 | Qty: 80
+Energy meter Elmeasure 6  | IP: 192.168.0.206   | Slave: 7   | Addr: 100  | FC: 3 | Qty: 80
+Energy meter Elmeasure 7  | IP: 192.168.0.206   | Slave: 8   | Addr: 100  | FC: 3 | Qty: 80
+
+
+Total Registers Loaded : 17
+
+Parameter : power           Register : 100   Offset : 0    
+Parameter : powerfactor     Register : 116   Offset : 16   
+Parameter : voltage         Register : 132   Offset : 32   
+Parameter : voltage_ry      Register : 134   Offset : 34   
+Parameter : voltage_yb      Register : 136   Offset : 36   
+Parameter : voltage_br      Register : 138   Offset : 38   
+Parameter : voltage_in      Register : 140   Offset : 40   
+Parameter : voltage_r       Register : 142   Offset : 42   
+Parameter : voltage_y       Register : 144   Offset : 44   
+Parameter : voltage_b       Register : 146   Offset : 46   
+Parameter : current         Register : 148   Offset : 48   
+Parameter : current_r       Register : 150   Offset : 50   
+Parameter : current_y       Register : 152   Offset : 52   
+Parameter : current_b       Register : 154   Offset : 54   
+Parameter : frequency       Register : 156   Offset : 56   
+Parameter : energy_eb       Register : 158   Offset : 58   
+Parameter : energy_dg       Register : 166   Offset : 66   
+
+MQTT Connected Successfully
+Forwarding stored messages...
+No stored messages to forward.
+[Energy Meter Reader] Started - Reading every 10 seconds
+
+====================================================
+ Energy Meter Readings - 2026-05-21 17:06:07
+====================================================
+
+----------------------------------------------------
+Slave ID : 1 | IP: 192.168.0.206
+----------------------------------------------------
+power           : 147.000
+powerfactor     : 1.000
+voltage         : 128.000
+voltage_ry      : 654.000
+voltage_yb      : 145.000
+voltage_br      : 323.000
+voltage_in      : 223.000
+voltage_r       : 240.000
+voltage_y       : 213.000
+voltage_b       : 523.000
+current         : 142.000
+current_r       : 157.000
+current_y       : 673.000
+current_b       : 234.000
+frequency       : 50.000
+energy_eb       : 123567.000
+energy_dg       : 176968.000
+Success: 17/17 parameters
+----------------------------------------------------
+
+----------------------------------------------------
+Slave ID : 2 | IP: 192.168.0.206
+----------------------------------------------------
+power           : 123.000
+powerfactor     : 1.000
+voltage         : 124.000
+voltage_ry      : 320.000
+voltage_yb      : 260.000
+voltage_br      : 420.000
+voltage_in      : 430.000
+voltage_r       : 230.000
+voltage_y       : 540.000
+voltage_b       : 330.000
+current         : 202.000
+current_r       : 730.000
+current_y       : 367.000
+current_b       : 200.000
+frequency       : 50.000
+energy_eb       : 123456.000
+energy_dg       : 830.000
+Success: 17/17 parameters
+----------------------------------------------------
+
+----------------------------------------------------
+Slave ID : 3 | IP: 192.168.0.206
+----------------------------------------------------
+power           : 123.000
+powerfactor     : 1.000
+voltage         : 124.000
+voltage_ry      : 320.000
+voltage_yb      : 260.000
+voltage_br      : 420.000
+voltage_in      : 430.000
+voltage_r       : 230.000
+voltage_y       : 540.000
+voltage_b       : 330.000
+current         : 202.000
+current_r       : 730.000
+Modbus connect failed (1) 192.168.0.206:502 -> Operation now in progress
+current_y       : 367.000
+current_b       : 200.000
+frequency       : 50.000
+energy_eb       : 123456.000
+energy_dg       : 830.000
+Success: 17/17 parameters
+----------------------------------------------------
+
+----------------------------------------------------
+Slave ID : 4 | IP: 192.168.0.206
+----------------------------------------------------
+power           : 123.000
+powerfactor     : 1.000
+voltage         : 124.000
+voltage_ry      : 320.000
+voltage_yb      : 260.000
+voltage_br      : 420.000
+voltage_in      : 430.000
+voltage_r       : 230.000
+voltage_y       : 540.000
+voltage_b       : 330.000
+current         : 202.000
+current_r       : 730.000
+current_y       : 367.000
+current_b       : 200.000
+frequency       : 50.000
+energy_eb       : 123456.000
+energy_dg       : 830.000
+Success: 17/17 parameters
+----------------------------------------------------
+
+----------------------------------------------------
+Slave ID : 5 | IP: 192.168.0.206
+----------------------------------------------------
+power           : 123.000
+powerfactor     : 1.000
+voltage         : 124.000
+voltage_ry      : 320.000
+voltage_yb      : 260.000
+voltage_br      : 420.000
+voltage_in      : 430.000
+voltage_r       : 230.000
+voltage_y       : 540.000
+voltage_b       : 330.000
+current         : 202.000
+current_r       : 730.000
+current_y       : 367.000
+current_b       : 200.000
+frequency       : 50.000
+energy_eb       : 123456.000
+energy_dg       : 123213.000
+Success: 17/17 parameters
+----------------------------------------------------
+
+----------------------------------------------------
+Slave ID : 6 | IP: 192.168.0.206
+----------------------------------------------------
+power           : 123.000
+powerfactor     : 1.000
+voltage         : 124.000
+voltage_ry      : 320.000
+voltage_yb      : 260.000
+voltage_br      : 420.000
+voltage_in      : 430.000
+voltage_r       : 230.000
+voltage_y       : 540.000
+voltage_b       : 330.000
+current         : 202.000
+current_r       : 730.000
+current_y       : 367.000
+current_b       : 200.000
+frequency       : 50.000
+energy_eb       : 123456.000
+energy_dg       : 830.000
+Success: 17/17 parameters
+----------------------------------------------------
+
+----------------------------------------------------
+Slave ID : 7 | IP: 192.168.0.206
+----------------------------------------------------
+power           : 123.000
+powerfactor     : 1.000
+voltage         : 124.000
+voltage_ry      : 320.000
+voltage_yb      : 260.000
+voltage_br      : 420.000
+voltage_in      : 430.000
+voltage_r       : 230.000
+voltage_y       : 540.000
+voltage_b       : 330.000
+current         : 202.000
+current_r       : 730.000
+current_y       : 367.000
+current_b       : 200.000
+frequency       : 50.000
+energy_eb       : 123456.000
+energy_dg       : 830.000
+Success: 17/17 parameters
+----------------------------------------------------
+
+----------------------------------------------------
+Slave ID : 8 | IP: 192.168.0.206
+----------------------------------------------------
+power           : 123.000
+powerfactor     : 1.000
+voltage         : 124.000
+voltage_ry      : 320.000
+voltage_yb      : 260.000
+voltage_br      : 420.000
+voltage_in      : 430.000
+voltage_r       : 230.000
+voltage_y       : 540.000
+voltage_b       : 330.000
+current         : 202.000
+current_r       : 730.000
+current_y       : 367.000
+current_b       : 200.000
+frequency       : 50.000
+energy_eb       : 123456.000
+energy_dg       : 830.000
+Success: 17/17 parameters
+----------------------------------------------------
+
+Total Success Slaves : 8 / 8
+====================================================
+
+>>> MQTT PUBLISH STARTED
+TOPIC : /BZHEZISEWY/device/ZBDID7E8A7A49430C/msgs/Gateway/1/101
+JSON  : {"timestamp":"1779363367000","customerid":"ZBCID00016","tenantid":"ZBTID0001","deviceid":"ZBDID7E8A7A49430C","datatype":"metadata","datamode":"monitoring","equipment":[{"id":"ZBEID0091","power":0.147,"powerfactor":1.000,"voltage":0.128,"voltage_ry":654.000,"voltage_yb":145.000,"voltage_br":323.000,"voltage_ln":223.000,"voltage_r":240.000,"voltage_y":213.000,"voltage_b":523.000,"current":142.000,"current_r":157.000,"current_y":673.000,"current_b":234.000,"frequency":50.000,"energy-eb":123.567,"energy-dg":176.968},{"id":"ZBEID0092","power":0.123,"powerfactor":1.000,"voltage":0.124,"voltage_ry":320.000,"voltage_yb":260.000,"voltage_br":420.000,"voltage_ln":430.000,"voltage_r":230.000,"voltage_y":540.000,"voltage_b":330.000,"current":202.000,"current_r":730.000,"current_y":367.000,"current_b":200.000,"frequency":50.000,"energy-eb":123.456,"energy-dg":0.830},{"id":"ZBEID0093","power":0.123,"powerfactor":1.000,"voltage":0.124,"voltage_ry":320.000,"voltage_yb":260.000,"voltage_br":420.000,"voltage_ln":430.000,"voltage_r":230.000,"voltage_y":540.000,"voltage_b":330.000,"current":202.000,"current_r":730.000,"current_y":367.000,"current_b":200.000,"frequency":50.000,"energy-eb":123.456,"energy-dg":0.830},{"id":"ZBEID0094","power":0.123,"powerfactor":1.000,"voltage":0.124,"voltage_ry":320.000,"voltage_yb":260.000,"voltage_br":420.000,"voltage_ln":430.000,"voltage_r":230.000,"voltage_y":540.000,"voltage_b":330.000,"current":202.000,"current_r":730.000,"current_y":367.000,"current_b":200.000,"frequency":50.000,"energy-eb":123.456,"energy-dg":0.830},{"id":"ZBEID0095","power":0.123,"powerfactor":1.000,"voltage":0.124,"voltage_ry":320.000,"voltage_yb":260.000,"voltage_br":420.000,"voltage_ln":430.000,"voltage_r":230.000,"voltage_y":540.000,"voltage_b":330.000,"current":202.000,"current_r":730.000,"current_y":367.000,"current_b":200.000,"frequency":50.000,"energy-eb":123.456,"energy-dg":123.213},{"id":"ZBEID0096","power":0.123,"powerfactor":1.000,"voltage":0.124,"voltage_ry":320.000,"voltage_yb":260.000,"voltage_br":420.000,"voltage_ln":430.000,"voltage_r":230.000,"voltage_y":540.000,"voltage_b":330.000,"current":202.000,"current_r":730.000,"current_y":367.000,"current_b":200.000,"frequency":50.000,"energy-eb":123.456,"energy-dg":0.830},{"id":"ZBEID0097","power":0.123,"powerfactor":1.000,"voltage":0.124,"voltage_ry":320.000,"voltage_yb":260.000,"voltage_br":420.000,"voltage_ln":430.000,"voltage_r":230.000,"voltage_y":540.000,"voltage_b":330.000,"current":202.000,"current_r":730.000,"current_y":367.000,"current_b":200.000,"frequency":50.000,"energy-eb":123.456,"energy-dg":0.830},{"id":"ZBEID0098","power":0.123,"powerfactor":1.000,"voltage":0.124,"voltage_ry":320.000,"voltage_yb":260.000,"voltage_br":420.000,"voltage_ln":430.000,"voltage_r":230.000,"voltage_y":540.000,"voltage_b":330.000,"current":202.000,"current_r":730.000,"current_y":367.000,"current_b":200.000,"frequency":50.000,"energy-eb":123.456,"energy-dg":0.830}]}
+
+Published successfully to /BZHEZISEWY/device/ZBDID7E8A7A49430C/msgs/Gateway/1/101
+====================================================
+ Energy Meter Readings - 2026-05-21 17:07:04
+====================================================
+
+----------------------------------------------------
+Slave ID : 1 | IP: 192.168.0.206
+----------------------------------------------------
+power           : 147.000
+powerfactor     : 1.000
+voltage         : 128.000
+voltage_ry      : 654.000
+voltage_yb      : 145.000
+voltage_br      : 323.000
+voltage_in      : 223.000
+voltage_r       : 240.000
+voltage_y       : 213.000
+voltage_b       : 523.000
+current         : 142.000
+current_r       : 157.000
+current_y       : 673.000
+current_b       : 234.000
+frequency       : 50.000
+energy_eb       : 123567.000
+energy_dg       : 176968.000
+Success: 17/17 parameters
+----------------------------------------------------
+
+----------------------------------------------------
+Slave ID : 2 | IP: 192.168.0.206
+----------------------------------------------------
+power           : 123.000
+powerfactor     : 1.000
+voltage         : 124.000
+voltage_ry      : 320.000
+voltage_yb      : 260.000
+voltage_br      : 420.000
+voltage_in      : 430.000
+voltage_r       : 230.000
+voltage_y       : 540.000
+voltage_b       : 330.000
+current         : 202.000
+current_r       : 730.000
+current_y       : 367.000
+current_b       : 200.000
+frequency       : 50.000
+energy_eb       : 123456.000
+energy_dg       : 830.000
+Success: 17/17 parameters
+----------------------------------------------------
+
+----------------------------------------------------
+Slave ID : 3 | IP: 192.168.0.206
+----------------------------------------------------
+power           : 123.000
+powerfactor     : 1.000
+voltage         : 124.000
+voltage_ry      : 320.000
+voltage_yb      : 260.000
+voltage_br      : 420.000
+voltage_in      : 430.000
+voltage_r       : 230.000
+voltage_y       : 540.000
+voltage_b       : 330.000
+current         : 202.000
+current_r       : 730.000
+current_y       : 367.000
+current_b       : 200.000
+frequency       : 50.000
+energy_eb       : 123456.000
+energy_dg       : 830.000
+Success: 17/17 parameters
+----------------------------------------------------
+
+----------------------------------------------------
+Slave ID : 4 | IP: 192.168.0.206
+----------------------------------------------------
+power           : 123.000
+powerfactor     : 1.000
+voltage         : 124.000
+voltage_ry      : 320.000
+voltage_yb      : 260.000
+voltage_br      : 420.000
+voltage_in      : 430.000
+voltage_r       : 230.000
+voltage_y       : 540.000
+voltage_b       : 330.000
+current         : 202.000
+current_r       : 730.000
+current_y       : 367.000
+current_b       : 200.000
+frequency       : 50.000
+energy_eb       : 123456.000
+energy_dg       : 830.000
+Success: 17/17 parameters
+----------------------------------------------------
+
+----------------------------------------------------
+Slave ID : 5 | IP: 192.168.0.206
+----------------------------------------------------
+power           : 123.000
+powerfactor     : 1.000
+voltage         : 124.000
+voltage_ry      : 320.000
+voltage_yb      : 260.000
+voltage_br      : 420.000
+voltage_in      : 430.000
+voltage_r       : 230.000
+voltage_y       : 540.000
+voltage_b       : 330.000
+current         : 202.000
+current_r       : 730.000
+current_y       : 367.000
+current_b       : 200.000
+frequency       : 50.000
+energy_eb       : 123456.000
+energy_dg       : 123213.000
+Success: 17/17 parameters
+----------------------------------------------------
+
+----------------------------------------------------
+Slave ID : 6 | IP: 192.168.0.206
+----------------------------------------------------
+power           : 123.000
+powerfactor     : 1.000
+voltage         : 124.000
+voltage_ry      : 320.000
+voltage_yb      : 260.000
+voltage_br      : 420.000
+voltage_in      : 430.000
+voltage_r       : 230.000
+voltage_y       : 540.000
+voltage_b       : 330.000
+current         : 202.000
+current_r       : 730.000
+current_y       : 367.000
+current_b       : 200.000
+frequency       : 50.000
+energy_eb       : 123456.000
+energy_dg       : 830.000
+Success: 17/17 parameters
+----------------------------------------------------
+
+----------------------------------------------------
+Slave ID : 7 | IP: 192.168.0.206
+----------------------------------------------------
+power           : 123.000
+powerfactor     : 1.000
+voltage         : 124.000
+voltage_ry      : 320.000
+voltage_yb      : 260.000
+voltage_br      : 420.000
+voltage_in      : 430.000
+voltage_r       : 230.000
+voltage_y       : 540.000
+voltage_b       : 330.000
+current         : 202.000
+current_r       : 730.000
+current_y       : 367.000
+current_b       : 200.000
+frequency       : 50.000
+energy_eb       : 123456.000
+energy_dg       : 830.000
+Success: 17/17 parameters
+----------------------------------------------------
+
+----------------------------------------------------
+Slave ID : 8 | IP: 192.168.0.206
+----------------------------------------------------
+power           : 123.000
+powerfactor     : 1.000
+voltage         : 124.000
+voltage_ry      : 320.000
+voltage_yb      : 260.000
+voltage_br      : 420.000
+voltage_in      : 430.000
+voltage_r       : 230.000
+voltage_y       : 540.000
+voltage_b       : 330.000
+current         : 202.000
+current_r       : 730.000
+current_y       : 367.000
+current_b       : 200.000
+frequency       : 50.000
+energy_eb       : 123456.000
+energy_dg       : 830.000
+Success: 17/17 parameters
+----------------------------------------------------
+
+Total Success Slaves : 8 / 8
+====================================================
+
+====================================================
+ Energy Meter Readings - 2026-05-21 17:07:47
+====================================================
+
+----------------------------------------------------
+Slave ID : 1 | IP: 192.168.0.206
+----------------------------------------------------
+power           : 147.000
+powerfactor     : 1.000
+voltage         : 128.000
+voltage_ry      : 654.000
+voltage_yb      : 145.000
+voltage_br      : 323.000
+voltage_in      : 223.000
+voltage_r       : 240.000
+voltage_y       : 213.000
+voltage_b       : 523.000
+current         : 142.000
+current_r       : 157.000
+current_y       : 673.000
+current_b       : 234.000
+frequency       : 50.000
+energy_eb       : 123567.000
+energy_dg       : 176968.000
+Success: 17/17 parameters
+----------------------------------------------------
+
+----------------------------------------------------
+Slave ID : 2 | IP: 192.168.0.206
+----------------------------------------------------
+power           : 123.000
+powerfactor     : 1.000
+voltage         : 124.000
+voltage_ry      : 320.000
+voltage_yb      : 260.000
+voltage_br      : 420.000
+voltage_in      : 430.000
+voltage_r       : 230.000
+voltage_y       : 540.000
+voltage_b       : 330.000
+current         : 202.000
+current_r       : 730.000
+current_y       : 367.000
+current_b       : 200.000
+frequency       : 50.000
+energy_eb       : 123456.000
+energy_dg       : 830.000
+Success: 17/17 parameters
+----------------------------------------------------
+
+----------------------------------------------------
+Slave ID : 3 | IP: 192.168.0.206
+----------------------------------------------------
+power           : 123.000
+powerfactor     : 1.000
+voltage         : 124.000
+voltage_ry      : 320.000
+voltage_yb      : 260.000
+voltage_br      : 420.000
+voltage_in      : 430.000
+voltage_r       : 230.000
+voltage_y       : 540.000
+voltage_b       : 330.000
+current         : 202.000
+current_r       : 730.000
+current_y       : 367.000
+current_b       : 200.000
+frequency       : 50.000
+energy_eb       : 123456.000
+energy_dg       : 830.000
+Success: 17/17 parameters
+----------------------------------------------------
+
+----------------------------------------------------
+Slave ID : 4 | IP: 192.168.0.206
+----------------------------------------------------
+power           : 123.000
+powerfactor     : 1.000
+voltage         : 124.000
+voltage_ry      : 320.000
+voltage_yb      : 260.000
+voltage_br      : 420.000
+voltage_in      : 430.000
+voltage_r       : 230.000
+voltage_y       : 540.000
+voltage_b       : 330.000
+current         : 202.000
+current_r       : 730.000
+current_y       : 367.000
+current_b       : 200.000
+frequency       : 50.000
+energy_eb       : 123456.000
+energy_dg       : 830.000
+Success: 17/17 parameters
+----------------------------------------------------
+
+----------------------------------------------------
+Slave ID : 5 | IP: 192.168.0.206
+----------------------------------------------------
+power           : 123.000
+powerfactor     : 1.000
+voltage         : 124.000
+voltage_ry      : 320.000
+voltage_yb      : 260.000
+voltage_br      : 420.000
+voltage_in      : 430.000
+voltage_r       : 230.000
+voltage_y       : 540.000
+voltage_b       : 330.000
+current         : 202.000
+current_r       : 730.000
+current_y       : 367.000
+current_b       : 200.000
+frequency       : 50.000
+energy_eb       : 123456.000
+energy_dg       : 123213.000
+Success: 17/17 parameters
+----------------------------------------------------
+
+----------------------------------------------------
+Slave ID : 6 | IP: 192.168.0.206
+----------------------------------------------------
+power           : 123.000
+powerfactor     : 1.000
+voltage         : 124.000
+voltage_ry      : 320.000
+voltage_yb      : 260.000
+voltage_br      : 420.000
+voltage_in      : 430.000
+voltage_r       : 230.000
+voltage_y       : 540.000
+voltage_b       : 330.000
+current         : 202.000
+current_r       : 730.000
+current_y       : 367.000
+current_b       : 200.000
+frequency       : 50.000
+energy_eb       : 123456.000
+energy_dg       : 830.000
+Success: 17/17 parameters
+----------------------------------------------------
+
+----------------------------------------------------
+Slave ID : 7 | IP: 192.168.0.206
+----------------------------------------------------
+power           : 123.000
+powerfactor     : 1.000
+voltage         : 124.000
+voltage_ry      : 320.000
+voltage_yb      : 260.000
+voltage_br      : 420.000
+voltage_in      : 430.000
+voltage_r       : 230.000
+voltage_y       : 540.000
+voltage_b       : 330.000
+current         : 202.000
+current_r       : 730.000
+current_y       : 367.000
+current_b       : 200.000
+frequency       : 50.000
+energy_eb       : 123456.000
+energy_dg       : 830.000
+Success: 17/17 parameters
+----------------------------------------------------
+
+----------------------------------------------------
+Slave ID : 8 | IP: 192.168.0.206
+----------------------------------------------------
+power           : 123.000
+powerfactor     : 1.000
+voltage         : 124.000
+voltage_ry      : 320.000
+voltage_yb      : 260.000
+voltage_br      : 420.000
+voltage_in      : 430.000
+voltage_r       : 230.000
+voltage_y       : 540.000
+voltage_b       : 330.000
+current         : 202.000
+current_r       : 730.000
+current_y       : 367.000
+current_b       : 200.000
+frequency       : 50.000
+energy_eb       : 123456.000
+energy_dg       : 830.000
+Success: 17/17 parameters
+----------------------------------------------------
+
+Total Success Slaves : 8 / 8
+====================================================
+
+====================================================
+ Energy Meter Readings - 2026-05-21 17:08:36
+====================================================
+
+----------------------------------------------------
+Slave ID : 1 | IP: 192.168.0.206
+----------------------------------------------------
+power           : 147.000
+powerfactor     : 1.000
+voltage         : 128.000
+voltage_ry      : 654.000
+voltage_yb      : 145.000
+voltage_br      : 323.000
+voltage_in      : 223.000
+voltage_r       : 240.000
+voltage_y       : 213.000
+voltage_b       : 523.000
+current         : 142.000
+current_r       : 157.000
+current_y       : 673.000
+current_b       : 234.000
+frequency       : 50.000
+energy_eb       : 123567.000
+energy_dg       : 176968.000
+Success: 17/17 parameters
+----------------------------------------------------
+
+----------------------------------------------------
+Slave ID : 2 | IP: 192.168.0.206
+----------------------------------------------------
+power           : 123.000
+powerfactor     : 1.000
+voltage         : 124.000
+voltage_ry      : 320.000
+voltage_yb      : 260.000
+voltage_br      : 420.000
+voltage_in      : 430.000
+voltage_r       : 230.000
+voltage_y       : 540.000
+voltage_b       : 330.000
+current         : 202.000
+current_r       : 730.000
+current_y       : 367.000
+current_b       : 200.000
+frequency       : 50.000
+energy_eb       : 123456.000
+energy_dg       : 830.000
+Success: 17/17 parameters
+----------------------------------------------------
+
+----------------------------------------------------
+Slave ID : 3 | IP: 192.168.0.206
+----------------------------------------------------
+power           : 123.000
+powerfactor     : 1.000
+voltage         : 124.000
+voltage_ry      : 320.000
+voltage_yb      : 260.000
+voltage_br      : 420.000
+voltage_in      : 430.000
+voltage_r       : 230.000
+voltage_y       : 540.000
+voltage_b       : 330.000
+current         : 202.000
+current_r       : 730.000
+current_y       : 367.000
+current_b       : 200.000
+frequency       : 50.000
+energy_eb       : 123456.000
+energy_dg       : 830.000
+Success: 17/17 parameters
+----------------------------------------------------
+
+----------------------------------------------------
+Slave ID : 4 | IP: 192.168.0.206
+----------------------------------------------------
+power           : 123.000
+powerfactor     : 1.000
+voltage         : 124.000
+voltage_ry      : 320.000
+voltage_yb      : 260.000
+voltage_br      : 420.000
+voltage_in      : 430.000
+voltage_r       : 230.000
+voltage_y       : 540.000
+voltage_b       : 330.000
+current         : 202.000
+current_r       : 730.000
+current_y       : 367.000
+current_b       : 200.000
+frequency       : 50.000
+energy_eb       : 123456.000
+energy_dg       : 830.000
+Success: 17/17 parameters
+----------------------------------------------------
+
+----------------------------------------------------
+Slave ID : 5 | IP: 192.168.0.206
+----------------------------------------------------
+power           : 123.000
+powerfactor     : 1.000
+voltage         : 124.000
+voltage_ry      : 320.000
+voltage_yb      : 260.000
+voltage_br      : 420.000
+voltage_in      : 430.000
+voltage_r       : 230.000
+voltage_y       : 540.000
+voltage_b       : 330.000
+current         : 202.000
+current_r       : 730.000
+current_y       : 367.000
+current_b       : 200.000
+frequency       : 50.000
+energy_eb       : 123456.000
+energy_dg       : 123213.000
+Success: 17/17 parameters
+----------------------------------------------------
+
+----------------------------------------------------
+Slave ID : 6 | IP: 192.168.0.206
+----------------------------------------------------
+power           : 123.000
+powerfactor     : 1.000
+voltage         : 124.000
+voltage_ry      : 320.000
+voltage_yb      : 260.000
+voltage_br      : 420.000
+voltage_in      : 430.000
+voltage_r       : 230.000
+voltage_y       : 540.000
+voltage_b       : 330.000
+current         : 202.000
+current_r       : 730.000
+current_y       : 367.000
+current_b       : 200.000
+frequency       : 50.000
+energy_eb       : 123456.000
+energy_dg       : 830.000
+Success: 17/17 parameters
+----------------------------------------------------
+
+----------------------------------------------------
+Slave ID : 7 | IP: 192.168.0.206
+----------------------------------------------------
+power           : 123.000
+powerfactor     : 1.000
+voltage         : 124.000
+voltage_ry      : 320.000
+voltage_yb      : 260.000
+voltage_br      : 420.000
+voltage_in      : 430.000
+voltage_r       : 230.000
+voltage_y       : 540.000
+voltage_b       : 330.000
+current         : 202.000
+current_r       : 730.000
+current_y       : 367.000
+current_b       : 200.000
+frequency       : 50.000
+energy_eb       : 123456.000
+energy_dg       : 830.000
+Success: 17/17 parameters
+----------------------------------------------------
+
+----------------------------------------------------
+Slave ID : 8 | IP: 192.168.0.206
+----------------------------------------------------
+power           : 123.000
+powerfactor     : 1.000
+voltage         : 124.000
+voltage_ry      : 320.000
+voltage_yb      : 260.000
+voltage_br      : 420.000
+voltage_in      : 430.000
+voltage_r       : 230.000
+voltage_y       : 540.000
+voltage_b       : 330.000
+current         : 202.000
+current_r       : 730.000
+current_y       : 367.000
+current_b       : 200.000
+frequency       : 50.000
+energy_eb       : 123456.000
+energy_dg       : 830.000
+Success: 17/17 parameters
+----------------------------------------------------
+
+Total Success Slaves : 8 / 8
+====================================================
+
+====================================================
+ Energy Meter Readings - 2026-05-21 17:09:24
+====================================================
+
+----------------------------------------------------
+Slave ID : 1 | IP: 192.168.0.206
+----------------------------------------------------
+power           : 147.000
+powerfactor     : 1.000
+voltage         : 128.000
+voltage_ry      : 654.000
+voltage_yb      : 145.000
+voltage_br      : 323.000
+voltage_in      : 223.000
+voltage_r       : 240.000
+voltage_y       : 213.000
+voltage_b       : 523.000
+current         : 142.000
+current_r       : 157.000
+current_y       : 673.000
+current_b       : 234.000
+frequency       : 50.000
+energy_eb       : 123567.000
+energy_dg       : 176968.000
+Success: 17/17 parameters
+----------------------------------------------------
+
+----------------------------------------------------
+Slave ID : 2 | IP: 192.168.0.206
+----------------------------------------------------
+power           : 123.000
+powerfactor     : 1.000
+voltage         : 124.000
+voltage_ry      : 320.000
+voltage_yb      : 260.000
+voltage_br      : 420.000
+voltage_in      : 430.000
+voltage_r       : 230.000
+voltage_y       : 540.000
+voltage_b       : 330.000
+current         : 202.000
+current_r       : 730.000
+current_y       : 367.000
+current_b       : 200.000
+frequency       : 50.000
+energy_eb       : 123456.000
+energy_dg       : 830.000
+Success: 17/17 parameters
+----------------------------------------------------
+
+----------------------------------------------------
+Slave ID : 3 | IP: 192.168.0.206
+----------------------------------------------------
+power           : 123.000
+powerfactor     : 1.000
+voltage         : 124.000
+voltage_ry      : 320.000
+voltage_yb      : 260.000
+voltage_br      : 420.000
+voltage_in      : 430.000
+voltage_r       : 230.000
+voltage_y       : 540.000
+voltage_b       : 330.000
+current         : 202.000
+current_r       : 730.000
+current_y       : 367.000
+current_b       : 200.000
+frequency       : 50.000
+energy_eb       : 123456.000
+energy_dg       : 830.000
+Success: 17/17 parameters
+----------------------------------------------------
+
+----------------------------------------------------
+Slave ID : 4 | IP: 192.168.0.206
+----------------------------------------------------
+power           : 123.000
+powerfactor     : 1.000
+voltage         : 124.000
+voltage_ry      : 320.000
+voltage_yb      : 260.000
+voltage_br      : 420.000
+voltage_in      : 430.000
+voltage_r       : 230.000
+voltage_y       : 540.000
+voltage_b       : 330.000
+current         : 202.000
+current_r       : 730.000
+current_y       : 367.000
+current_b       : 200.000
+frequency       : 50.000
+energy_eb       : 123456.000
+energy_dg       : 830.000
+Success: 17/17 parameters
+----------------------------------------------------
+
+----------------------------------------------------
+Slave ID : 5 | IP: 192.168.0.206
+----------------------------------------------------
+power           : 123.000
+powerfactor     : 1.000
+voltage         : 124.000
+voltage_ry      : 320.000
+voltage_yb      : 260.000
+voltage_br      : 420.000
+voltage_in      : 430.000
+voltage_r       : 230.000
+voltage_y       : 540.000
+voltage_b       : 330.000
+current         : 202.000
+current_r       : 730.000
+current_y       : 367.000
+current_b       : 200.000
+frequency       : 50.000
+energy_eb       : 123456.000
+energy_dg       : 123213.000
+Success: 17/17 parameters
+----------------------------------------------------
+
+----------------------------------------------------
+Slave ID : 6 | IP: 192.168.0.206
+----------------------------------------------------
+power           : 123.000
+powerfactor     : 1.000
+voltage         : 124.000
+voltage_ry      : 320.000
+voltage_yb      : 260.000
+voltage_br      : 420.000
+voltage_in      : 430.000
+voltage_r       : 230.000
+voltage_y       : 540.000
+voltage_b       : 330.000
+current         : 202.000
+current_r       : 730.000
+current_y       : 367.000
+current_b       : 200.000
+frequency       : 50.000
+energy_eb       : 123456.000
+energy_dg       : 830.000
+Success: 17/17 parameters
+----------------------------------------------------
+
+----------------------------------------------------
+Slave ID : 7 | IP: 192.168.0.206
+----------------------------------------------------
+power           : 123.000
+powerfactor     : 1.000
+voltage         : 124.000
+voltage_ry      : 320.000
+voltage_yb      : 260.000
+voltage_br      : 420.000
+voltage_in      : 430.000
+voltage_r       : 230.000
+voltage_y       : 540.000
+voltage_b       : 330.000
+current         : 202.000
+current_r       : 730.000
+current_y       : 367.000
+current_b       : 200.000
+frequency       : 50.000
+energy_eb       : 123456.000
+energy_dg       : 830.000
+Success: 17/17 parameters
+----------------------------------------------------
+
+----------------------------------------------------
+Slave ID : 8 | IP: 192.168.0.206
+----------------------------------------------------
+power           : 123.000
+powerfactor     : 1.000
+voltage         : 124.000
+voltage_ry      : 320.000
+voltage_yb      : 260.000
+voltage_br      : 420.000
+voltage_in      : 430.000
+voltage_r       : 230.000
+voltage_y       : 540.000
+voltage_b       : 330.000
+current         : 202.000
+current_r       : 730.000
+current_y       : 367.000
+current_b       : 200.000
+frequency       : 50.000
+energy_eb       : 123456.000
+energy_dg       : 830.000
+Success: 17/17 parameters
+----------------------------------------------------
+
+Total Success Slaves : 8 / 8
+====================================================
+
+>>> MQTT PUBLISH STARTED
+TOPIC : /BZHEZISEWY/device/ZBDID7E8A7A49430C/msgs/Gateway/1/101
+JSON  : {"timestamp":"1779363564000","customerid":"ZBCID00016","tenantid":"ZBTID0001","deviceid":"ZBDID7E8A7A49430C","datatype":"metadata","datamode":"monitoring","equipment":[{"id":"ZBEID0091","power":0.147,"powerfactor":1.000,"voltage":0.128,"voltage_ry":654.000,"voltage_yb":145.000,"voltage_br":323.000,"voltage_ln":223.000,"voltage_r":240.000,"voltage_y":213.000,"voltage_b":523.000,"current":142.000,"current_r":157.000,"current_y":673.000,"current_b":234.000,"frequency":50.000,"energy-eb":123.567,"energy-dg":176.968},{"id":"ZBEID0092","power":0.123,"powerfactor":1.000,"voltage":0.124,"voltage_ry":320.000,"voltage_yb":260.000,"voltage_br":420.000,"voltage_ln":430.000,"voltage_r":230.000,"voltage_y":540.000,"voltage_b":330.000,"current":202.000,"current_r":730.000,"current_y":367.000,"current_b":200.000,"frequency":50.000,"energy-eb":123.456,"energy-dg":0.830},{"id":"ZBEID0093","power":0.123,"powerfactor":1.000,"voltage":0.124,"voltage_ry":320.000,"voltage_yb":260.000,"voltage_br":420.000,"voltage_ln":430.000,"voltage_r":230.000,"voltage_y":540.000,"voltage_b":330.000,"current":202.000,"current_r":730.000,"current_y":367.000,"current_b":200.000,"frequency":50.000,"energy-eb":123.456,"energy-dg":0.830},{"id":"ZBEID0094","power":0.123,"powerfactor":1.000,"voltage":0.124,"voltage_ry":320.000,"voltage_yb":260.000,"voltage_br":420.000,"voltage_ln":430.000,"voltage_r":230.000,"voltage_y":540.000,"voltage_b":330.000,"current":202.000,"current_r":730.000,"current_y":367.000,"current_b":200.000,"frequency":50.000,"energy-eb":123.456,"energy-dg":0.830},{"id":"ZBEID0095","power":0.123,"powerfactor":1.000,"voltage":0.124,"voltage_ry":320.000,"voltage_yb":260.000,"voltage_br":420.000,"voltage_ln":430.000,"voltage_r":230.000,"voltage_y":540.000,"voltage_b":330.000,"current":202.000,"current_r":730.000,"current_y":367.000,"current_b":200.000,"frequency":50.000,"energy-eb":123.456,"energy-dg":123.213},{"id":"ZBEID0096","power":0.123,"powerfactor":1.000,"voltage":0.124,"voltage_ry":320.000,"voltage_yb":260.000,"voltage_br":420.000,"voltage_ln":430.000,"voltage_r":230.000,"voltage_y":540.000,"voltage_b":330.000,"current":202.000,"current_r":730.000,"current_y":367.000,"current_b":200.000,"frequency":50.000,"energy-eb":123.456,"energy-dg":0.830},{"id":"ZBEID0097","power":0.123,"powerfactor":1.000,"voltage":0.124,"voltage_ry":320.000,"voltage_yb":260.000,"voltage_br":420.000,"voltage_ln":430.000,"voltage_r":230.000,"voltage_y":540.000,"voltage_b":330.000,"current":202.000,"current_r":730.000,"current_y":367.000,"current_b":200.000,"frequency":50.000,"energy-eb":123.456,"energy-dg":0.830},{"id":"ZBEID0098","power":0.123,"powerfactor":1.000,"voltage":0.124,"voltage_ry":320.000,"voltage_yb":260.000,"voltage_br":420.000,"voltage_ln":430.000,"voltage_r":230.000,"voltage_y":540.000,"voltage_b":330.000,"current":202.000,"current_r":730.000,"current_y":367.000,"current_b":200.000,"frequency":50.000,"energy-eb":123.456,"energy-dg":0.830}]}
+
+Published successfully to /BZHEZISEWY/device/ZBDID7E8A7A49430C/msgs/Gateway/1/101
+====================================================
+ Energy Meter Readings - 2026-05-21 17:10:15
+====================================================
+
+----------------------------------------------------
+Slave ID : 1 | IP: 192.168.0.206
+----------------------------------------------------
+power           : 147.000
+powerfactor     : 1.000
+voltage         : 128.000
+voltage_ry      : 654.000
+voltage_yb      : 145.000
+voltage_br      : 323.000
+voltage_in      : 223.000
+voltage_r       : 240.000
+voltage_y       : 213.000
+voltage_b       : 523.000
+current         : 142.000
+current_r       : 157.000
+current_y       : 673.000
+current_b       : 234.000
+^Z
+[12]+  Stopped                 sudo ./energymeter_reader

@@ -1,0 +1,147 @@
+[2026-02-05 00:10:52]
+Published to topic '/BZHEZISEWY/device/ZBDID02BAD2F5FA6A/msgs/Gateway/1/104': {"timestamp":"1770230452000","customerid":"ZBCID00012","tenantid":"ZBTID0001","deviceid":"ZBDID02BAD2F5FA6A","datatype":"metadata","datamode":"monitoring","cpu":58.3,"mem":20.2,"srv":79851,"ver":"2.3.1","Btemp":38.2,"strg":4,"upt":5091,"rssi":0,"ssid":"","pbs":0,"rlogp":0,"mrt":0,"setc":1768217314000,"stat":1,"str":0}
+
+[2026-02-05 00:40:34]
+Published to topic '/BZHEZISEWY/device/ZBDID02BAD2F5FA6A/msgs/Gateway/1/104': {"timestamp":"1770232234000","customerid":"ZBCID00012","tenantid":"ZBTID0001","deviceid":"ZBDID02BAD2F5FA6A","datatype":"metadata","datamode":"monitoring","cpu":50,"mem":20.3,"srv":81633,"ver":"2.3.1","Btemp":39.8,"strg":4,"upt":5121,"rssi":0,"ssid":"","pbs":0,"rlogp":0,"mrt":0,"setc":1768217314000,"stat":1,"str":0}
+
+[2026-02-05 01:10:17]
+Published to topic '/BZHEZISEWY/device/ZBDID02BAD2F5FA6A/msgs/Gateway/1/104': {"timestamp":"1770234017000","customerid":"ZBCID00012","tenantid":"ZBTID0001","deviceid":"ZBDID02BAD2F5FA6A","datatype":"metadata","datamode":"monitoring","cpu":50,"mem":20.6,"srv":83416,"ver":"2.3.1","Btemp":39.6,"strg":4,"upt":5151,"rssi":0,"ssid":"","pbs":0,"rlogp":0,"mrt":0,"setc":1768217314000,"stat":1,"str":0}
+
+[2026-02-05 01:40:04]
+Published to topic '/BZHEZISEWY/device/ZBDID02BAD2F5FA6A/msgs/Gateway/1/104': {"timestamp":"1770235804000","customerid":"ZBCID00012","tenantid":"ZBTID0001","deviceid":"ZBDID02BAD2F5FA6A","datatype":"metadata","datamode":"monitoring","cpu":45.5,"mem":20.9,"srv":85203,"ver":"2.3.1","Btemp":39.2,"strg":4,"upt":5181,"rssi":0,"ssid":"","pbs":0,"rlogp":0,"mrt":0,"setc":1768217314000,"stat":1,"str":0}
+
+[2026-02-05 02:09:49]
+Published to topic '/BZHEZISEWY/device/ZBDID02BAD2F5FA6A/msgs/Gateway/1/104': {"timestamp":"1770237589000","customerid":"ZBCID00012","tenantid":"ZBTID0001","deviceid":"ZBDID02BAD2F5FA6A","datatype":"metadata","datamode":"monitoring","cpu":50,"mem":21.4,"srv":588,"ver":"2.3.1","Btemp":38.7,"strg":4,"upt":5210,"rssi":0,"ssid":"","pbs":0,"rlogp":0,"mrt":0,"setc":1768217314000,"stat":1,"str":0}
+
+[2026-02-05 02:39:31]
+Published to topic '/BZHEZISEWY/device/ZBDID02BAD2F5FA6A/msgs/Gateway/1/104': {"timestamp":"1770239371000","customerid":"ZBCID00012","tenantid":"ZBTID0001","deviceid":"ZBDID02BAD2F5FA6A","datatype":"metadata","datamode":"monitoring","cpu":42.9,"mem":20.7,"srv":2370,"ver":"2.3.1","Btemp":39.4,"strg":4,"upt":5240,"rssi":0,"ssid":"","pbs":0,"rlogp":0,"mrt":0,"setc":1768217314000,"stat":1,"str":0}
+
+[2026-02-05 03:09:16]
+Published to topic '/BZHEZISEWY/device/ZBDID02BAD2F5FA6A/msgs/Gateway/1/104': {"timestamp":"1770241156000","customerid":"ZBCID00012","tenantid":"ZBTID0001","deviceid":"ZBDID02BAD2F5FA6A","datatype":"metadata","datamode":"monitoring","cpu":42.9,"mem":21.1,"srv":4155,"ver":"2.3.1","Btemp":38.5,"strg":4,"upt":5270,"rssi":0,"ssid":"","pbs":0,"rlogp":0,"mrt":0,"setc":1768217314000,"stat":1,"str":0}
+
+[2026-02-05 03:38:59]
+Published to topic '/BZHEZISEWY/device/ZBDID02BAD2F5FA6A/msgs/Gateway/1/104': {"timestamp":"1770242939000","customerid":"ZBCID00012","tenantid":"ZBTID0001","deviceid":"ZBDID02BAD2F5FA6A","datatype":"metadata","datamode":"monitoring","cpu":66.7,"mem":20.6,"srv":5938,"ver":"2.3.1","Btemp":37.9,"strg":4,"upt":5300,"rssi":0,"ssid":"","pbs":0,"rlogp":0,"mrt":0,"setc":1768217314000,"stat":1,"str":0}
+
+[2026-02-05 04:08:40]
+Published to topic '/BZHEZISEWY/device/ZBDID02BAD2F5FA6A/msgs/Gateway/1/104': {"timestamp":"1770244720000","customerid":"ZBCID00012","tenantid":"ZBTID0001","deviceid":"ZBDID02BAD2F5FA6A","datatype":"metadata","datamode":"monitoring","cpu":50,"mem":21.2,"srv":7719,"ver":"2.3.1","Btemp":40.5,"strg":4,"upt":5329,"rssi":0,"ssid":"","pbs":0,"rlogp":0,"mrt":0,"setc":1768217314000,"stat":1,"str":0}
+
+[2026-02-05 04:38:19]
+Published to topic '/BZHEZISEWY/device/ZBDID02BAD2F5FA6A/msgs/Gateway/1/104': {"timestamp":"1770246499000","customerid":"ZBCID00012","tenantid":"ZBTID0001","deviceid":"ZBDID02BAD2F5FA6A","datatype":"metadata","datamode":"monitoring","cpu":50,"mem":20.7,"srv":9498,"ver":"2.3.1","Btemp":38.2,"strg":4,"upt":5359,"rssi":0,"ssid":"","pbs":0,"rlogp":0,"mrt":0,"setc":1768217314000,"stat":1,"str":0}
+
+[2026-02-05 05:08:02]
+Published to topic '/BZHEZISEWY/device/ZBDID02BAD2F5FA6A/msgs/Gateway/1/104': {"timestamp":"1770248282000","customerid":"ZBCID00012","tenantid":"ZBTID0001","deviceid":"ZBDID02BAD2F5FA6A","datatype":"metadata","datamode":"monitoring","cpu":55.6,"mem":21.2,"srv":11281,"ver":"2.3.1","Btemp":42,"strg":4,"upt":5389,"rssi":0,"ssid":"","pbs":0,"rlogp":0,"mrt":0,"setc":1768217314000,"stat":1,"str":0}
+
+[2026-02-05 05:37:41]
+Published to topic '/BZHEZISEWY/device/ZBDID02BAD2F5FA6A/msgs/Gateway/1/104': {"timestamp":"1770250061000","customerid":"ZBCID00012","tenantid":"ZBTID0001","deviceid":"ZBDID02BAD2F5FA6A","datatype":"metadata","datamode":"monitoring","cpu":42.9,"mem":20.5,"srv":13060,"ver":"2.3.1","Btemp":38.6,"strg":4,"upt":5418,"rssi":0,"ssid":"","pbs":0,"rlogp":0,"mrt":0,"setc":1768217314000,"stat":1,"str":0}
+
+[2026-02-05 06:07:31]
+Published to topic '/BZHEZISEWY/device/ZBDID02BAD2F5FA6A/msgs/Gateway/1/104': {"timestamp":"1770251851000","customerid":"ZBCID00012","tenantid":"ZBTID0001","deviceid":"ZBDID02BAD2F5FA6A","datatype":"metadata","datamode":"monitoring","cpu":42.9,"mem":21.4,"srv":14850,"ver":"2.3.1","Btemp":37.9,"strg":4,"upt":5448,"rssi":0,"ssid":"","pbs":0,"rlogp":0,"mrt":0,"setc":1768217314000,"stat":1,"str":0}
+
+[2026-02-05 06:37:13]
+Published to topic '/BZHEZISEWY/device/ZBDID02BAD2F5FA6A/msgs/Gateway/1/104': {"timestamp":"1770253633000","customerid":"ZBCID00012","tenantid":"ZBTID0001","deviceid":"ZBDID02BAD2F5FA6A","datatype":"metadata","datamode":"monitoring","cpu":42.9,"mem":20.9,"srv":16632,"ver":"2.3.1","Btemp":37.7,"strg":4,"upt":5478,"rssi":0,"ssid":"","pbs":0,"rlogp":0,"mrt":0,"setc":1768217314000,"stat":1,"str":0}
+
+[2026-02-05 07:06:58]
+Published to topic '/BZHEZISEWY/device/ZBDID02BAD2F5FA6A/msgs/Gateway/1/104': {"timestamp":"1770255418000","customerid":"ZBCID00012","tenantid":"ZBTID0001","deviceid":"ZBDID02BAD2F5FA6A","datatype":"metadata","datamode":"monitoring","cpu":50,"mem":19.3,"srv":18417,"ver":"2.3.1","Btemp":38.4,"strg":4,"upt":5508,"rssi":0,"ssid":"","pbs":0,"rlogp":0,"mrt":0,"setc":1768217314000,"stat":1,"str":0}
+
+[2026-02-05 07:36:41]
+Published to topic '/BZHEZISEWY/device/ZBDID02BAD2F5FA6A/msgs/Gateway/1/104': {"timestamp":"1770257201000","customerid":"ZBCID00012","tenantid":"ZBTID0001","deviceid":"ZBDID02BAD2F5FA6A","datatype":"metadata","datamode":"monitoring","cpu":55.6,"mem":19.7,"srv":20200,"ver":"2.3.1","Btemp":38.6,"strg":4,"upt":5537,"rssi":0,"ssid":"","pbs":0,"rlogp":0,"mrt":0,"setc":1768217314000,"stat":1,"str":0}
+
+[2026-02-05 08:06:23]
+Published to topic '/BZHEZISEWY/device/ZBDID02BAD2F5FA6A/msgs/Gateway/1/104': {"timestamp":"1770258983000","customerid":"ZBCID00012","tenantid":"ZBTID0001","deviceid":"ZBDID02BAD2F5FA6A","datatype":"metadata","datamode":"monitoring","cpu":50,"mem":19.9,"srv":21982,"ver":"2.3.1","Btemp":38.8,"strg":4,"upt":5567,"rssi":0,"ssid":"","pbs":0,"rlogp":0,"mrt":0,"setc":1768217314000,"stat":1,"str":0}
+
+[2026-02-05 08:36:08]
+Published to topic '/BZHEZISEWY/device/ZBDID02BAD2F5FA6A/msgs/Gateway/1/104': {"timestamp":"1770260768000","customerid":"ZBCID00012","tenantid":"ZBTID0001","deviceid":"ZBDID02BAD2F5FA6A","datatype":"metadata","datamode":"monitoring","cpu":25,"mem":20.4,"srv":23767,"ver":"2.3.1","Btemp":34.1,"strg":4,"upt":5597,"rssi":0,"ssid":"","pbs":0,"rlogp":0,"mrt":0,"setc":1768217314000,"stat":1,"str":0}
+
+[2026-02-05 09:05:53]
+Published to topic '/BZHEZISEWY/device/ZBDID02BAD2F5FA6A/msgs/Gateway/1/104': {"timestamp":"1770262553000","customerid":"ZBCID00012","tenantid":"ZBTID0001","deviceid":"ZBDID02BAD2F5FA6A","datatype":"metadata","datamode":"monitoring","cpu":50,"mem":20.5,"srv":25552,"ver":"2.3.1","Btemp":37.9,"strg":4,"upt":5627,"rssi":0,"ssid":"","pbs":0,"rlogp":0,"mrt":0,"setc":1768217314000,"stat":1,"str":0}
+
+[2026-02-05 09:35:42]
+Published to topic '/BZHEZISEWY/device/ZBDID02BAD2F5FA6A/msgs/Gateway/1/104': {"timestamp":"1770264342000","customerid":"ZBCID00012","tenantid":"ZBTID0001","deviceid":"ZBDID02BAD2F5FA6A","datatype":"metadata","datamode":"monitoring","cpu":50,"mem":20.7,"srv":27341,"ver":"2.3.1","Btemp":38.1,"strg":4,"upt":5656,"rssi":0,"ssid":"","pbs":0,"rlogp":0,"mrt":0,"setc":1768217314000,"stat":1,"str":0}
+
+[2026-02-05 10:05:29]
+Published to topic '/BZHEZISEWY/device/ZBDID02BAD2F5FA6A/msgs/Gateway/1/104': {"timestamp":"1770266129000","customerid":"ZBCID00012","tenantid":"ZBTID0001","deviceid":"ZBDID02BAD2F5FA6A","datatype":"metadata","datamode":"monitoring","cpu":53.8,"mem":19.9,"srv":29128,"ver":"2.3.1","Btemp":38.5,"strg":4,"upt":5686,"rssi":0,"ssid":"","pbs":0,"rlogp":0,"mrt":0,"setc":1768217314000,"stat":1,"str":0}
+
+[2026-02-05 10:35:17]
+Published to topic '/BZHEZISEWY/device/ZBDID02BAD2F5FA6A/msgs/Gateway/1/104': {"timestamp":"1770267917000","customerid":"ZBCID00012","tenantid":"ZBTID0001","deviceid":"ZBDID02BAD2F5FA6A","datatype":"metadata","datamode":"monitoring","cpu":42.9,"mem":20.5,"srv":30916,"ver":"2.3.1","Btemp":37.7,"strg":4,"upt":5716,"rssi":0,"ssid":"","pbs":0,"rlogp":0,"mrt":0,"setc":1768217314000,"stat":1,"str":0}
+
+[2026-02-05 11:04:58]
+Published to topic '/BZHEZISEWY/device/ZBDID02BAD2F5FA6A/msgs/Gateway/1/104': {"timestamp":"1770269698000","customerid":"ZBCID00012","tenantid":"ZBTID0001","deviceid":"ZBDID02BAD2F5FA6A","datatype":"metadata","datamode":"monitoring","cpu":55.6,"mem":20.9,"srv":32697,"ver":"2.3.1","Btemp":38.9,"strg":4,"upt":5746,"rssi":0,"ssid":"","pbs":0,"rlogp":0,"mrt":0,"setc":1768217314000,"stat":1,"str":0}
+
+[2026-02-05 11:34:40]
+Published to topic '/BZHEZISEWY/device/ZBDID02BAD2F5FA6A/msgs/Gateway/1/104': {"timestamp":"1770271480000","customerid":"ZBCID00012","tenantid":"ZBTID0001","deviceid":"ZBDID02BAD2F5FA6A","datatype":"metadata","datamode":"monitoring","cpu":50,"mem":21,"srv":34479,"ver":"2.3.1","Btemp":37,"strg":4,"upt":5775,"rssi":0,"ssid":"","pbs":0,"rlogp":0,"mrt":0,"setc":1768217314000,"stat":1,"str":0}
+
+[2026-02-05 12:04:30]
+Published to topic '/BZHEZISEWY/device/ZBDID02BAD2F5FA6A/msgs/Gateway/1/104': {"timestamp":"1770273270000","customerid":"ZBCID00012","tenantid":"ZBTID0001","deviceid":"ZBDID02BAD2F5FA6A","datatype":"metadata","datamode":"monitoring","cpu":50,"mem":20.6,"srv":36269,"ver":"2.3.1","Btemp":38.7,"strg":4,"upt":5805,"rssi":0,"ssid":"","pbs":0,"rlogp":0,"mrt":0,"setc":1768217314000,"stat":1,"str":0}
+
+[2026-02-05 12:34:12]
+Published to topic '/BZHEZISEWY/device/ZBDID02BAD2F5FA6A/msgs/Gateway/1/104': {"timestamp":"1770275052000","customerid":"ZBCID00012","tenantid":"ZBTID0001","deviceid":"ZBDID02BAD2F5FA6A","datatype":"metadata","datamode":"monitoring","cpu":50,"mem":20.8,"srv":38051,"ver":"2.3.1","Btemp":38.5,"strg":4,"upt":5835,"rssi":0,"ssid":"","pbs":0,"rlogp":0,"mrt":0,"setc":1768217314000,"stat":1,"str":0}
+
+[2026-02-05 13:03:55]
+Published to topic '/BZHEZISEWY/device/ZBDID02BAD2F5FA6A/msgs/Gateway/1/104': {"timestamp":"1770276835000","customerid":"ZBCID00012","tenantid":"ZBTID0001","deviceid":"ZBDID02BAD2F5FA6A","datatype":"metadata","datamode":"monitoring","cpu":50,"mem":21,"srv":39834,"ver":"2.3.1","Btemp":38.7,"strg":4,"upt":5865,"rssi":0,"ssid":"","pbs":0,"rlogp":0,"mrt":0,"setc":1768217314000,"stat":1,"str":0}
+
+[2026-02-05 13:33:43]
+Published to topic '/BZHEZISEWY/device/ZBDID02BAD2F5FA6A/msgs/Gateway/1/104': {"timestamp":"1770278623000","customerid":"ZBCID00012","tenantid":"ZBTID0001","deviceid":"ZBDID02BAD2F5FA6A","datatype":"metadata","datamode":"monitoring","cpu":50,"mem":20.2,"srv":41622,"ver":"2.3.1","Btemp":38.2,"strg":4,"upt":5894,"rssi":0,"ssid":"","pbs":0,"rlogp":0,"mrt":0,"setc":1768217314000,"stat":1,"str":0}
+
+[2026-02-05 14:03:25]
+Published to topic '/BZHEZISEWY/device/ZBDID02BAD2F5FA6A/msgs/Gateway/1/104': {"timestamp":"1770280405000","customerid":"ZBCID00012","tenantid":"ZBTID0001","deviceid":"ZBDID02BAD2F5FA6A","datatype":"metadata","datamode":"monitoring","cpu":50,"mem":20.3,"srv":43404,"ver":"2.3.1","Btemp":39.5,"strg":4,"upt":5924,"rssi":0,"ssid":"","pbs":0,"rlogp":0,"mrt":0,"setc":1768217314000,"stat":1,"str":0}
+
+[2026-02-05 14:33:09]
+Published to topic '/BZHEZISEWY/device/ZBDID02BAD2F5FA6A/msgs/Gateway/1/104': {"timestamp":"1770282189000","customerid":"ZBCID00012","tenantid":"ZBTID0001","deviceid":"ZBDID02BAD2F5FA6A","datatype":"metadata","datamode":"monitoring","cpu":50,"mem":20.7,"srv":45188,"ver":"2.3.1","Btemp":37.4,"strg":4,"upt":5954,"rssi":0,"ssid":"","pbs":0,"rlogp":0,"mrt":0,"setc":1768217314000,"stat":1,"str":0}
+
+[2026-02-05 15:02:56]
+Published to topic '/BZHEZISEWY/device/ZBDID02BAD2F5FA6A/msgs/Gateway/1/104': {"timestamp":"1770283976000","customerid":"ZBCID00012","tenantid":"ZBTID0001","deviceid":"ZBDID02BAD2F5FA6A","datatype":"metadata","datamode":"monitoring","cpu":50,"mem":20.3,"srv":46975,"ver":"2.3.1","Btemp":38.7,"strg":4,"upt":5984,"rssi":0,"ssid":"","pbs":0,"rlogp":0,"mrt":0,"setc":1768217314000,"stat":1,"str":0}
+
+[2026-02-05 15:32:42]
+Published to topic '/BZHEZISEWY/device/ZBDID02BAD2F5FA6A/msgs/Gateway/1/104': {"timestamp":"1770285762000","customerid":"ZBCID00012","tenantid":"ZBTID0001","deviceid":"ZBDID02BAD2F5FA6A","datatype":"metadata","datamode":"monitoring","cpu":53.8,"mem":20.6,"srv":48761,"ver":"2.3.1","Btemp":39.4,"strg":4,"upt":6013,"rssi":0,"ssid":"","pbs":0,"rlogp":0,"mrt":0,"setc":1768217314000,"stat":1,"str":0}
+
+[2026-02-05 16:02:28]
+Published to topic '/BZHEZISEWY/device/ZBDID02BAD2F5FA6A/msgs/Gateway/1/104': {"timestamp":"1770287548000","customerid":"ZBCID00012","tenantid":"ZBTID0001","deviceid":"ZBDID02BAD2F5FA6A","datatype":"metadata","datamode":"monitoring","cpu":42.9,"mem":21.2,"srv":50547,"ver":"2.3.1","Btemp":39.2,"strg":4,"upt":6043,"rssi":0,"ssid":"","pbs":0,"rlogp":0,"mrt":0,"setc":1768217314000,"stat":1,"str":0}
+
+[2026-02-05 16:32:11]
+Published to topic '/BZHEZISEWY/device/ZBDID02BAD2F5FA6A/msgs/Gateway/1/104': {"timestamp":"1770289331000","customerid":"ZBCID00012","tenantid":"ZBTID0001","deviceid":"ZBDID02BAD2F5FA6A","datatype":"metadata","datamode":"monitoring","cpu":50,"mem":20.6,"srv":52330,"ver":"2.3.1","Btemp":38.5,"strg":4,"upt":6073,"rssi":0,"ssid":"","pbs":0,"rlogp":0,"mrt":0,"setc":1768217314000,"stat":1,"str":0}
+
+[2026-02-05 17:02:00]
+Published to topic '/BZHEZISEWY/device/ZBDID02BAD2F5FA6A/msgs/Gateway/1/104': {"timestamp":"1770291120000","customerid":"ZBCID00012","tenantid":"ZBTID0001","deviceid":"ZBDID02BAD2F5FA6A","datatype":"metadata","datamode":"monitoring","cpu":62.5,"mem":21.2,"srv":54119,"ver":"2.3.1","Btemp":38.6,"strg":4,"upt":6103,"rssi":0,"ssid":"","pbs":0,"rlogp":0,"mrt":0,"setc":1768217314000,"stat":1,"str":0}
+
+[2026-02-05 17:31:46]
+Published to topic '/BZHEZISEWY/device/ZBDID02BAD2F5FA6A/msgs/Gateway/1/104': {"timestamp":"1770292906000","customerid":"ZBCID00012","tenantid":"ZBTID0001","deviceid":"ZBDID02BAD2F5FA6A","datatype":"metadata","datamode":"monitoring","cpu":50,"mem":20.8,"srv":55905,"ver":"2.3.1","Btemp":39.2,"strg":4,"upt":6132,"rssi":0,"ssid":"","pbs":0,"rlogp":0,"mrt":0,"setc":1768217314000,"stat":1,"str":0}
+
+[2026-02-05 18:01:33]
+Published to topic '/BZHEZISEWY/device/ZBDID02BAD2F5FA6A/msgs/Gateway/1/104': {"timestamp":"1770294693000","customerid":"ZBCID00012","tenantid":"ZBTID0001","deviceid":"ZBDID02BAD2F5FA6A","datatype":"metadata","datamode":"monitoring","cpu":42.9,"mem":20.6,"srv":57692,"ver":"2.3.1","Btemp":38.5,"strg":4,"upt":6162,"rssi":0,"ssid":"","pbs":0,"rlogp":0,"mrt":0,"setc":1768217314000,"stat":1,"str":0}
+
+[2026-02-05 18:31:17]
+Published to topic '/BZHEZISEWY/device/ZBDID02BAD2F5FA6A/msgs/Gateway/1/104': {"timestamp":"1770296477000","customerid":"ZBCID00012","tenantid":"ZBTID0001","deviceid":"ZBDID02BAD2F5FA6A","datatype":"metadata","datamode":"monitoring","cpu":50,"mem":20.5,"srv":59476,"ver":"2.3.1","Btemp":39.8,"strg":4,"upt":6192,"rssi":0,"ssid":"","pbs":0,"rlogp":0,"mrt":0,"setc":1768217314000,"stat":1,"str":0}
+
+[2026-02-05 19:01:05]
+Published to topic '/BZHEZISEWY/device/ZBDID02BAD2F5FA6A/msgs/Gateway/1/104': {"timestamp":"1770298265000","customerid":"ZBCID00012","tenantid":"ZBTID0001","deviceid":"ZBDID02BAD2F5FA6A","datatype":"metadata","datamode":"monitoring","cpu":44.4,"mem":20.8,"srv":61264,"ver":"2.3.1","Btemp":39.1,"strg":4,"upt":6222,"rssi":0,"ssid":"","pbs":0,"rlogp":0,"mrt":0,"setc":1768217314000,"stat":1,"str":0}
+
+[2026-02-05 19:30:50]
+Published to topic '/BZHEZISEWY/device/ZBDID02BAD2F5FA6A/msgs/Gateway/1/104': {"timestamp":"1770300050000","customerid":"ZBCID00012","tenantid":"ZBTID0001","deviceid":"ZBDID02BAD2F5FA6A","datatype":"metadata","datamode":"monitoring","cpu":50,"mem":20.9,"srv":63049,"ver":"2.3.1","Btemp":38.6,"strg":4,"upt":6251,"rssi":0,"ssid":"","pbs":0,"rlogp":0,"mrt":0,"setc":1768217314000,"stat":1,"str":0}
+
+[2026-02-05 20:00:34]
+Published to topic '/BZHEZISEWY/device/ZBDID02BAD2F5FA6A/msgs/Gateway/1/104': {"timestamp":"1770301834000","customerid":"ZBCID00012","tenantid":"ZBTID0001","deviceid":"ZBDID02BAD2F5FA6A","datatype":"metadata","datamode":"monitoring","cpu":53.8,"mem":20.9,"srv":64833,"ver":"2.3.1","Btemp":38.8,"strg":4,"upt":6281,"rssi":0,"ssid":"","pbs":0,"rlogp":0,"mrt":0,"setc":1768217314000,"stat":1,"str":0}
+
+[2026-02-05 20:30:20]
+Published to topic '/BZHEZISEWY/device/ZBDID02BAD2F5FA6A/msgs/Gateway/1/104': {"timestamp":"1770303620000","customerid":"ZBCID00012","tenantid":"ZBTID0001","deviceid":"ZBDID02BAD2F5FA6A","datatype":"metadata","datamode":"monitoring","cpu":55.6,"mem":21,"srv":66619,"ver":"2.3.1","Btemp":39.5,"strg":4,"upt":6311,"rssi":0,"ssid":"","pbs":0,"rlogp":0,"mrt":0,"setc":1768217314000,"stat":1,"str":0}
+
+[2026-02-05 21:00:06]
+Published to topic '/BZHEZISEWY/device/ZBDID02BAD2F5FA6A/msgs/Gateway/1/104': {"timestamp":"1770305406000","customerid":"ZBCID00012","tenantid":"ZBTID0001","deviceid":"ZBDID02BAD2F5FA6A","datatype":"metadata","datamode":"monitoring","cpu":25,"mem":20.9,"srv":68405,"ver":"2.3.1","Btemp":35.8,"strg":4,"upt":6341,"rssi":0,"ssid":"","pbs":0,"rlogp":0,"mrt":0,"setc":1768217314000,"stat":1,"str":0}
+
+[2026-02-05 21:29:48]
+Published to topic '/BZHEZISEWY/device/ZBDID02BAD2F5FA6A/msgs/Gateway/1/104': {"timestamp":"1770307188000","customerid":"ZBCID00012","tenantid":"ZBTID0001","deviceid":"ZBDID02BAD2F5FA6A","datatype":"metadata","datamode":"monitoring","cpu":42.9,"mem":20.9,"srv":70187,"ver":"2.3.1","Btemp":37.9,"strg":4,"upt":6370,"rssi":0,"ssid":"","pbs":0,"rlogp":0,"mrt":0,"setc":1768217314000,"stat":1,"str":0}
+
+[2026-02-05 21:59:35]
+Published to topic '/BZHEZISEWY/device/ZBDID02BAD2F5FA6A/msgs/Gateway/1/104': {"timestamp":"1770308975000","customerid":"ZBCID00012","tenantid":"ZBTID0001","deviceid":"ZBDID02BAD2F5FA6A","datatype":"metadata","datamode":"monitoring","cpu":53.8,"mem":21.1,"srv":71974,"ver":"2.3.1","Btemp":39.9,"strg":4,"upt":6400,"rssi":0,"ssid":"","pbs":0,"rlogp":0,"mrt":0,"setc":1768217314000,"stat":1,"str":0}
+
+[2026-02-05 22:29:16]
+Published to topic '/BZHEZISEWY/device/ZBDID02BAD2F5FA6A/msgs/Gateway/1/104': {"timestamp":"1770310756000","customerid":"ZBCID00012","tenantid":"ZBTID0001","deviceid":"ZBDID02BAD2F5FA6A","datatype":"metadata","datamode":"monitoring","cpu":50,"mem":21.4,"srv":73755,"ver":"2.3.1","Btemp":39.6,"strg":4,"upt":6430,"rssi":0,"ssid":"","pbs":0,"rlogp":0,"mrt":0,"setc":1768217314000,"stat":1,"str":0}
+
+[2026-02-05 22:59:04]
+Published to topic '/BZHEZISEWY/device/ZBDID02BAD2F5FA6A/msgs/Gateway/1/104': {"timestamp":"1770312544000","customerid":"ZBCID00012","tenantid":"ZBTID0001","deviceid":"ZBDID02BAD2F5FA6A","datatype":"metadata","datamode":"monitoring","cpu":53.8,"mem":21.1,"srv":75543,"ver":"2.3.1","Btemp":39.1,"strg":4,"upt":6460,"rssi":0,"ssid":"","pbs":0,"rlogp":0,"mrt":0,"setc":1768217314000,"stat":1,"str":0}
+
+[2026-02-05 23:28:50]
+Published to topic '/BZHEZISEWY/device/ZBDID02BAD2F5FA6A/msgs/Gateway/1/104': {"timestamp":"1770314330000","customerid":"ZBCID00012","tenantid":"ZBTID0001","deviceid":"ZBDID02BAD2F5FA6A","datatype":"metadata","datamode":"monitoring","cpu":53.8,"mem":20.5,"srv":77329,"ver":"2.3.1","Btemp":40.2,"strg":4,"upt":6489,"rssi":0,"ssid":"","pbs":0,"rlogp":0,"mrt":0,"setc":1768217314000,"stat":1,"str":0}
+
+[2026-02-05 23:58:36]
+Published to topic '/BZHEZISEWY/device/ZBDID02BAD2F5FA6A/msgs/Gateway/1/104': {"timestamp":"1770316116000","customerid":"ZBCID00012","tenantid":"ZBTID0001","deviceid":"ZBDID02BAD2F5FA6A","datatype":"metadata","datamode":"monitoring","cpu":50,"mem":21.7,"srv":79115,"ver":"2.3.1","Btemp":39.3,"strg":4,"upt":6519,"rssi":0,"ssid":"","pbs":0,"rlogp":0,"mrt":0,"setc":1768217314000,"stat":1,"str":0}
+

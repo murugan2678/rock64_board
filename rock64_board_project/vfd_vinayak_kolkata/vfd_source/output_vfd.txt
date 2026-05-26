@@ -1,0 +1,257 @@
+
+											
+				VFD device data is read through Modbus registers and addresses using a Waveshare TCP/IP module, and the data is published to MQTT in JSON format.
+			    ===========================================================================================================================================================
+				
+								
+vfd source code output
+==========================
+
+
+zedbee@rock64:~/vfd_source$ ========> ls
+
+boodskap.c  boodskap.h  config.c  config.h  configuration  jsonify.c  jsonify.h  main.c  Makefile  mqtt.c  mqtt.h  mqtt_store_data.txt  vfd_data_read.c  vfd_data_read.h  vfd_reader
+
+
+
+zedbee@rock64:~/vfd_source$  ========> sudo make clean 
+rm -f vfd_reader
+
+
+
+zedbee@rock64:~/vfd_source$  ========> sudo make 
+
+gcc -o vfd_reader main.c config.c mqtt.c jsonify.c boodskap.c vfd_data_read.c -Wall -lmodbus -lpthread -lcjson -lpaho-mqtt3c
+
+
+
+
+zedbee@rock64:~/vfd_source$  ========> sudo ./vfd_reader 
+
+=======================================
+   VFD Modbus Reader (Console Mode)
+   Started: 14:45:46
+=======================================
+
+Total VFD Devices loaded: 10
+
+VFD 0  | IP: 192.168.2.100   | Slave: 1   | Addr: 8    | FC: 3 | Qty: 3
+VFD 1  | IP: 192.168.2.100   | Slave: 1   | Addr: 13   | FC: 3 | Qty: 1
+VFD 2  | IP: 192.168.2.100   | Slave: 1   | Addr: 785  | FC: 3 | Qty: 1
+VFD 3  | IP: 192.168.2.100   | Slave: 1   | Addr: 789  | FC: 3 | Qty: 2
+VFD 4  | IP: 192.168.2.100   | Slave: 3   | Addr: 8    | FC: 3 | Qty: 3
+VFD 5  | IP: 192.168.2.100   | Slave: 3   | Addr: 13   | FC: 3 | Qty: 1
+VFD 6  | IP: 192.168.2.100   | Slave: 3   | Addr: 785  | FC: 3 | Qty: 1
+VFD 7  | IP: 192.168.2.100   | Slave: 3   | Addr: 789  | FC: 3 | Qty: 2
+VFD 8  | IP: 192.168.2.100   | Slave: 2   | Addr: 34   | FC: 3 | Qty: 1
+VFD 9  | IP: 192.168.2.100   | Slave: 2   | Addr: 340  | FC: 3 | Qty: 8
+
+MQTT Connected Successfully
+Forwarding stored messages...
+Forward summary: 0 success, 0 failed
+[VFD Reader] Started - Reading every 10 seconds | Publishing every 3 minutes
+
+===========================================
+ VFD Readings ─ 2026-05-09 14:45:58
+===========================================
+
+Slave 1  | Addr 8    | Qty 3  | FC 3 ...
+Success: Read 3 registers
+ Raw Data: reg[0]=149 reg[1]=679 reg[2]=64 
+
+------- slave id 1 -------
+ Current : 14.9 A
+ Freq : 6.79 Hz
+ Voltage : 64 V
+-----------------------------------
+
+Slave 1  | Addr 13   | Qty 1  | FC 3 ...
+Success: Read 1 registers
+ Raw Data: reg[0]=2082 
+
+------- slave id 1 -------
+ operation status : 2082
+-----------------------------------
+
+Slave 1  | Addr 785  | Qty 1  | FC 3 ...
+Success: Read 1 registers
+ Raw Data: reg[0]=204 
+
+------- slave id 1 -------
+ RPM : 204
+-----------------------------------
+
+Slave 1  | Addr 789  | Qty 2  | FC 3 ...
+Success: Read 2 registers
+ Raw Data: reg[0]=2 reg[1]=0 
+
+------- slave id 1 -------
+ output power : 0.2
+ output torque : 0.0
+-----------------------------------
+
+Slave 3  | Addr 8    | Qty 3  | FC 3 ...
+Success: Read 3 registers
+ Raw Data: reg[0]=179 reg[1]=5000 reg[2]=385 
+
+++++++++ slave id 3 ++++++++
+ Current : 17.9 A
+ Freq : 50.00 Hz
+ Voltage : 385 V
+++++++++++++++++++++++++++++++++++++
+
+Slave 3  | Addr 13   | Qty 1  | FC 3 ...
+Success: Read 1 registers
+ Raw Data: reg[0]=2114 
+
+++++++++ slave id 3 ++++++++
+ operation status : 2114
+++++++++++++++++++++++++++++++++++++
+
+Slave 3  | Addr 785  | Qty 1  | FC 3 ...
+Success: Read 1 registers
+ Raw Data: reg[0]=1500 
+
+++++++++ slave id 3 ++++++++
+ RPM : 1500
+++++++++++++++++++++++++++++++++++++
+
+Slave 3  | Addr 789  | Qty 2  | FC 3 ...
+Success: Read 2 registers
+ Raw Data: reg[0]=97 reg[1]=0 
+
+++++++++ slave id 3 ++++++++
+ output power : 9.7
+ output torque : 0.0
+++++++++++++++++++++++++++++++++++++
+
+Slave 2  | Addr 34   | Qty 1  | FC 3 ...
+Success: Read 1 registers
+ Raw Data: reg[0]=1 
+
+******* slave id 2 *******
+ Run Status : 1
+*********************************
+
+Slave 2  | Addr 340  | Qty 8  | FC 3 ...
+Success: Read 8 registers
+ Raw Data: reg[0]=1499 reg[1]=4999 reg[2]=407 reg[3]=545 reg[4]=1866 reg[5]=6160 reg[6]=961 reg[7]=25370 
+
+******* slave id 2 *******
+ RPM : 4999
+ Frequency : 14.99 Hz
+ Output Voltage : 407 V
+ Bus voltage : 545 V
+ Current : 186.6 A
+ Torque : 616.0 %
+ Power : 96.1
+ kwh : 25370
+*********************************
+
+Success: 10 / 10 VFDs
+===========================================
+
+>>> Publishing Data (Every 3 Minutes)...
+Topic: /BZHEZISEWY/device/ZBDID7AC0724C13D0/msgs/Gateway/1/101
+JSON: {"timestamp":"1778318158000","customerid":"ZBCID00016","tenantid":"ZBTID0001","deviceid":"ZBDID7AC0724C13D0","datatype":"metadata","datamode":"monitoring","equipment":[{"id":"ZBEID0118","current":14.9,"frequency":6.79,"voltage":64,"rpm":204,"power":0.2,"trq":0,"status":2082},{"id":"ZBEID0119","current":186.6,"frequency":14.99,"voltage":407,"rpm":4999,"power":96.1,"trq":616,"status":0,"dcv":545,"energy-eb":25370,"run_status":1},{"id":"ZBEID0120","current":17.9,"frequency":50,"voltage":385,"rpm":1500,"power":9.7,"trq":0,"status":2114}]}
+
+Published successfully to /BZHEZISEWY/device/ZBDID7AC0724C13D0/msgs/Gateway/1/101
+
+^C^Z
+[7]+  Stopped                 sudo ./vfd_reader
+
+
+zedbee@rock64:~/vfd_source$  ========> cd /etc/systemd/system/
+
+
+zedbee@rock64:/etc/systemd/system$  ========> ls
+
+appaswamy.service                      dbus-org.freedesktop.nm-dispatcher.service  getty.target.wants           serial-getty@.service.d  syslog.service             vfd_kolkata.service
+basic.target.wants                     dbus-org.freedesktop.resolve1.service       logrotate.service            sockets.target.wants     systemd-firstboot.service
+dbus-fi.w1.wpa_supplicant1.service     dbus-org.freedesktop.timesync1.service      multi-user.target.wants      sshd.service             timers.target.wants
+dbus-org.freedesktop.network1.service  getty@.service.d                            network-online.target.wants  sysinit.target.wants     tunnel.service
+
+
+zedbee@rock64:/etc/systemd/system$  ========> sudo systemctl stop vfd_kolkata.service 
+
+ 
+zedbee@rock64:/etc/systemd/system$  ========> sudo systemctl restart vfd_kolkata.service 
+
+
+
+zedbee@rock64:/etc/systemd/system$  ========> sudo systemctl status vfd_kolkata.service 
+
+● vfd_kolkata.service - Gateway by Zedbee Technologies
+     Loaded: loaded (/etc/systemd/system/vfd_kolkata.service; enabled; preset: enabled)
+     Active: active (running) since Sat 2026-05-09 14:46:34 IST; 7s ago
+   Main PID: 9776 (vfd_reader)
+      Tasks: 3 (limit: 2187)
+     Memory: 520.0K
+        CPU: 38ms
+     CGroup: /system.slice/vfd_kolkata.service
+             └─9776 /home/zedbee/vfd_source/vfd_reader
+
+May 09 14:46:35 rock64 vfd_reader[9776]:  Current : 184.2 A
+May 09 14:46:35 rock64 vfd_reader[9776]:  Torque : 616.6 %
+May 09 14:46:35 rock64 vfd_reader[9776]:  Power : 96.2
+May 09 14:46:35 rock64 vfd_reader[9776]:  kwh : 25370
+May 09 14:46:35 rock64 vfd_reader[9776]: *********************************
+May 09 14:46:35 rock64 vfd_reader[9776]: Success: 10 / 10 VFDs
+May 09 14:46:35 rock64 vfd_reader[9776]: ===========================================
+May 09 14:46:35 rock64 vfd_reader[9776]: >>> Publishing Data (Every 3 Minutes)...
+May 09 14:46:35 rock64 vfd_reader[9776]: Topic: /BZHEZISEWY/device/ZBDID7AC0724C13D0/msgs/Gateway/1/101
+May 09 14:46:35 rock64 vfd_reader[9776]: JSON: {"timestamp":"1778318195000","customerid":"ZBCID00016","tenantid":"ZBTID0001","deviceid":"ZBDID7AC0724C13D0","datatype":"metadata","datamode":"monitoring",">
+
+
+
+
+zedbee@rock64:/etc/systemd/system$  ========> sudo systemctl status vfd_kolkata.service 
+
+● vfd_kolkata.service - Gateway by Zedbee Technologies
+     Loaded: loaded (/etc/systemd/system/vfd_kolkata.service; enabled; preset: enabled)
+     Active: active (running) since Sat 2026-05-09 14:46:34 IST; 10s ago
+   Main PID: 9776 (vfd_reader)
+      Tasks: 3 (limit: 2187)
+     Memory: 520.0K
+        CPU: 41ms
+     CGroup: /system.slice/vfd_kolkata.service
+             └─9776 /home/zedbee/vfd_source/vfd_reader
+
+May 09 14:46:35 rock64 vfd_reader[9776]:  Current : 184.2 A
+May 09 14:46:35 rock64 vfd_reader[9776]:  Torque : 616.6 %
+May 09 14:46:35 rock64 vfd_reader[9776]:  Power : 96.2
+May 09 14:46:35 rock64 vfd_reader[9776]:  kwh : 25370
+May 09 14:46:35 rock64 vfd_reader[9776]: *********************************
+May 09 14:46:35 rock64 vfd_reader[9776]: Success: 10 / 10 VFDs
+May 09 14:46:35 rock64 vfd_reader[9776]: ===========================================
+May 09 14:46:35 rock64 vfd_reader[9776]: >>> Publishing Data (Every 3 Minutes)...
+May 09 14:46:35 rock64 vfd_reader[9776]: Topic: /BZHEZISEWY/device/ZBDID7AC0724C13D0/msgs/Gateway/1/101
+May 09 14:46:35 rock64 vfd_reader[9776]: JSON: {"timestamp":"1778318195000","customerid":"ZBCID00016","tenantid":"ZBTID0001","deviceid":"ZBDID7AC0724C13D0","datatype":"metadata","datamode":"monitoring",">
+
+
+
+
+
+zedbee@rock64:/etc/systemd/system$  ========> sudo systemctl status vfd_kolkata.service 
+
+● vfd_kolkata.service - Gateway by Zedbee Technologies
+     Loaded: loaded (/etc/systemd/system/vfd_kolkata.service; enabled; preset: enabled)
+     Active: active (running) since Sat 2026-05-09 14:46:34 IST; 13s ago
+   Main PID: 9776 (vfd_reader)
+      Tasks: 3 (limit: 2187)
+     Memory: 528.0K
+        CPU: 60ms
+     CGroup: /system.slice/vfd_kolkata.service
+             └─9776 /home/zedbee/vfd_source/vfd_reader
+
+May 09 14:46:35 rock64 vfd_reader[9776]:  Current : 184.2 A
+May 09 14:46:35 rock64 vfd_reader[9776]:  Torque : 616.6 %
+May 09 14:46:35 rock64 vfd_reader[9776]:  Power : 96.2
+May 09 14:46:35 rock64 vfd_reader[9776]:  kwh : 25370
+May 09 14:46:35 rock64 vfd_reader[9776]: *********************************
+May 09 14:46:35 rock64 vfd_reader[9776]: Success: 10 / 10 VFDs
+May 09 14:46:35 rock64 vfd_reader[9776]: ===========================================
+May 09 14:46:35 rock64 vfd_reader[9776]: >>> Publishing Data (Every 3 Minutes)...
+May 09 14:46:35 rock64 vfd_reader[9776]: Topic: /BZHEZISEWY/device/ZBDID7AC0724C13D0/msgs/Gateway/1/101
+May 09 14:46:35 rock64 vfd_reader[9776]: JSON: {"timestamp":"1778318195000","customerid":"ZBCID00016","tenantid":"ZBTID0001","deviceid":"ZBDID7AC0724C13D0","datatype":"metadata","datamode":"monitoring",">
+

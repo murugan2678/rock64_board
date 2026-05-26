@@ -1,0 +1,14 @@
+[Unit]
+Description=Maintain Tunnel
+After=network.target
+
+[Service]
+User=zedbee
+Group=zedbee
+ExecStart=/usr/bin/ssh -o ServerAliveInterval=60 -o ExitOnForwardFailure=yes -gnNT -R 8096:localhost:22 -i /home/zedbee/.ssh/tunnel tunnel@gway.zedbee.in vmstat 5
+RestartSec=15
+Restart=always
+KillMode=mixed
+
+[Install]
+WantedBy=multi-user.target

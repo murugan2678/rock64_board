@@ -1,0 +1,270 @@
+[Thu Nov 13 23:55:18 2025] Published to topic '/BZHEZISEWY/device/ZBDID02BA2CA259E4/msgs/Gateway/1/101': {"timestamp":"1763058318000","customerid":"ZBCID00012","tenantid":"ZBTID0001","deviceid":"ZBDID02BA2CA259E4","datatype":"metadata","datamode":"monitoring","equipment":[{"id":"ZBEID0245","cotwo":"522","temp":"24.22","hum":"81","pmtwofive":"0","pmten":"0"},{"id":"ZBEID0246","cotwo":"0","temp":"0.00","hum":"0","pmtwofive":"0","pmten":"0"}]}
+
+
+
+
+slave id 1
+===============
+
+
+register for modbus poll for vfd device
+========================================
+
+8		output current  ===> 241
+9		frequency		===> 5000
+10		output voltage  ===> 390
+
+mbpoll
+785    		 RPM 			===> 1495
+
+
+mbpoll
+789		output power	===> 137
+790		output Torque	===> 0
+
+
+mbpoll
+
+13		Operation status	===>	2082
+
+----------------------------------------------------------------
+
+
+
+Slave ID	Parameter		Register Address	Mnemonics
+1		Output Current		00008			current
+1		Frequency		00009			frequency
+1		Output Voltage		00010			voltage
+1		RPM			00785			rpm
+1		Output Power		00789			power
+1		Output Torque		00790			trq
+1		Operation Status	00013			status
+
+
+publish topic '/BZHEZISEWY/device/ZBDID7AC0724C13D0/msgs/Gateway/1/101': {"timestamp":"1778240635000","customerid":"ZBCID00016","tenantid":"ZBTID0001","deviceid":"ZBDID02BA86068689","datatype":"metadata","datamode":"monitoring","equipment":
+[{"id":"ZBEID118","current":237,"frequency":5000,"voltage":390,"rpm":1495,"power":137,"trq":0,"status":2082},
+{"id":"ZBEID119","rpm":1499, "frequency":4999,"voltage":406,"dcv":544,"current":1858,"trq":6149,"power":960,"energy-eb":24875,"status":1},
+{"id":"ZBEID120","current":245,"frequency":5002,"voltage":380,"rpm":1500,"power":128,"trq":0,"status":2073}]}
+
+
+
+
+slave id 2
+===========
+
+register for modbus poll for vfd device
+========================================
+
+2	RPM				00340	rpm
+2	Frequency (/100)		00341	frequency
+2	Output Voltage			00342	voltage
+2	Bus Voltage			00343	dcv
+2	Current (/100)			00344	current
+2	Torque (/100)			00345	trq
+2	Power (/100)			00346	power
+2	kWh				00347	energy-eb
+2	Run Status (On=1, Off=0)	00030	status
+
+mbpoll
+
+34		run status 0n-1,off-0 ===> 1
+
+
+mbpoll
+
+340		rpm ===> 1499
+341		frequency/100 ==> 4999
+342		o/p vol ===> 406
+343   		bus vol ===> 544
+344		current/100 ===> 1858
+345		torque/100	===> 6149
+346     	power/100	===> 960
+347		kwh 		===> 24875
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+zedbee@rock64:~/vfd$ ./vfd_reader 
+
+=======================================
+   VFD Modbus Reader (Console Mode)
+   Started: 16:54:07
+=======================================
+
+Total VFD Devices loaded: 10
+
+VFD 0  | IP: 192.168.2.100   | Slave: 1   | Addr: 8    | FC: 3 | Qty: 3
+VFD 1  | IP: 192.168.2.100   | Slave: 1   | Addr: 13   | FC: 3 | Qty: 1
+VFD 2  | IP: 192.168.2.100   | Slave: 1   | Addr: 785  | FC: 3 | Qty: 1
+VFD 3  | IP: 192.168.2.100   | Slave: 1   | Addr: 789  | FC: 3 | Qty: 2
+VFD 4  | IP: 192.168.2.100   | Slave: 3   | Addr: 8    | FC: 3 | Qty: 3
+VFD 5  | IP: 192.168.2.100   | Slave: 3   | Addr: 13   | FC: 3 | Qty: 1
+VFD 6  | IP: 192.168.2.100   | Slave: 3   | Addr: 785  | FC: 3 | Qty: 1
+VFD 7  | IP: 192.168.2.100   | Slave: 3   | Addr: 789  | FC: 3 | Qty: 2
+VFD 8  | IP: 192.168.2.100   | Slave: 2   | Addr: 34   | FC: 3 | Qty: 1
+VFD 9  | IP: 192.168.2.100   | Slave: 2   | Addr: 340  | FC: 3 | Qty: 8
+
+[VFD Reader] Started - Reading every 10 seconds
+
+===========================================
+ VFD Readings ─ 2026-05-08 16:54:12
+===========================================
+
+Slave 1  | Addr 8    | Qty 3  | FC 3 ...
+Success: Read 3 registers
+Raw data
+
+reg [0]=234   
+reg [1]=5000  
+reg [2]=394   
+
+
+------- slave id 1 -------
+   Current : 234 A
+   Freq    : 5000 Hz
+   Voltage : 394 V
+-----------------------------------
+
+
+Slave 1  | Addr 13   | Qty 1  | FC 3 ...
+Success: Read 1 registers
+
+Raw Data: 
+reg  [0]=2114  
+
+
+operation status : 2114
+
+-----------------------------------
+
+
+Slave 1  | Addr 785  | Qty 1  | FC 3 ...
+Success: Read 1 registers
+
+Raw Data: 
+reg [0]=1500  
+
+
+RPM     : 1500
+-----------------------------------
+
+
+Slave 1  | Addr 789  | Qty 2  | FC 3 ...
+Success: Read 2 registers
+
+Raw Data: 
+
+reg[0]=133   
+reg[1]=0     
+
+
+output power     : 133
+output torque    : 0
+-----------------------------------
+
+
+Slave 3  | Addr 8    | Qty 3  | FC 3 ...
+Success: Read 3 registers
+
+Raw Data: 
+reg[0]=174   
+reg[1]=5000  
+reg[2]=390   
+
+
+
+++++++++ slave id 3 ++++++++
+Current : 174 A
+Freq    : 5000 Hz
+Voltage : 390 V
+++++++++++++++++++++++++++++++++++++
+
+Slave 3  | Addr 13   | Qty 1  | FC 3 ...
+Success: Read 1 registers
+ 
+Raw Data: 
+reg [0]=2114  
+
+
+
+operation status : 2114
+
+++++++++++++++++++++++++++++++++++++
+
+Slave 3  | Addr 785  | Qty 1  | FC 3 ...
+Success: Read 1 registers
+
+Raw Data: 
+reg[0]=1500  
+
+
+
+RPM     : 1500
+
+++++++++++++++++++++++++++++++++++++
+
+Slave 3  | Addr 789  | Qty 2  | FC 3 ...
+Success: Read 2 registers
+Raw Data: 
+reg[0]=99    
+reg[1]=0     
+
+
+
+output power     : 99
+output torque    : 0
+
+++++++++++++++++++++++++++++++++++++
+
+Slave 2  | Addr 34   | Qty 1  | FC 3 ...
+Success: Read 1 registers
+Raw Data:
+reg[0]=1     
+
+******* slave id 2 *******
+   Run Status : 1
+*********************************
+
+
+Slave 2  | Addr 340  | Qty 8  | FC 3 ...
+Success: Read 8 registers
+Raw Data: 
+reg[0]=1499  
+reg[1]=4999  
+reg[2]=413   
+reg[3]=554   
+reg[4]=1836  
+reg[5]=6158  
+reg[6]=961   
+reg[7]=25163 
+
+
+
+******* slave id 2 *******
+   RPM        : 1499
+   Frequency  : 4999 Hz
+   Output Voltage    : 413 V
+   Bus voltage : 554 V
+   Current    : 1836 A
+   Torque     : 6158 %
+   Power      : 961
+   kwh	      : 25163
+*********************************
+
+Success: 10 / 10 VFDs
+
+
+
+
+02BA87EF7FB2

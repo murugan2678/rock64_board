@@ -1,0 +1,397 @@
+[Thu May 21 10:15:26 2026] MQTT Connected Successfully
+
+[Thu May 21 10:15:26 2026] Forwarding stored messages...
+
+[Thu May 21 10:16:28 2026] MQTT Connected Successfully
+
+[Thu May 21 10:16:28 2026] Forwarding stored messages...
+
+[Thu May 21 10:16:30 2026] Slave=1 Addr=100 Param=power Value=0.123
+
+[Thu May 21 10:16:42 2026] FAILED -> Slave=2 Addr=100
+
+[Thu May 21 10:16:55 2026] FAILED -> Slave=3 Addr=100
+
+[Thu May 21 10:17:08 2026] FAILED -> Slave=4 Addr=100
+
+[Thu May 21 10:17:20 2026] FAILED -> Slave=5 Addr=100
+
+[Thu May 21 10:17:33 2026] FAILED -> Slave=6 Addr=100
+
+[Thu May 21 10:17:47 2026] FAILED -> Slave=7 Addr=100
+
+[Thu May 21 10:17:59 2026] FAILED -> Slave=8 Addr=100
+
+[Thu May 21 10:17:59 2026] MQTT Publish
+
+[Thu May 21 10:17:59 2026] Topic : /BZHEZISEWY/device/ZBDID7AC0724C13D0/msgs/Gateway/1/101
+
+[Thu May 21 10:17:59 2026] JSON  : {"timestamp":"1779338788000","customerid":"ZBCID00016","tenantid":"ZBTID0001","deviceid":"ZBDID7AC0724C13D0","datatype":"metadata","datamode":"monitoring","equipment":[{"id":"ZBEID0118","power":0.000,"powerfactor":0.000,"voltage":0.000,"voltage_ry":0.000,"voltage_yb":0.000,"voltage_br":0.000,"voltage_In":0.000,"voltage_r":0.000,"voltage_y":0.000,"voltage_b":0.000,"current":0.000,"current_r":0.000,"current_y":0.000,"current_b":0.000,"frequency":0.000,"energy-eb":0.000,"energy-dg":0.000},{"id":"ZBEID0119","power":0.000,"powerfactor":0.000,"voltage":0.000,"voltage_ry":0.000,"voltage_yb":0.000,"voltage_br":0.000,"voltage_In":0.000,"voltage_r":0.000,"voltage_y":0.000,"voltage_b":0.000,"current":0.000,"current_r":0.000,"current_y":0.000,"current_b":0.000,"frequency":0.000,"energy-eb":0.000,"energy-dg":0.000},{"id":"ZBEID0120","power":0.000,"powerfactor":0.000,"voltage":0.000,"voltage_ry":0.000,"voltage_yb":0.000,"voltage_br":0.000,"voltage_In":0.000,"voltage_r":0.000,"voltage_y":0.000,"voltage_b":0.000,"cu
+[Thu May 21 10:17:59 2026] Published successfully to /BZHEZISEWY/device/ZBDID7AC0724C13D0/msgs/Gateway/1/101
+
+[Thu May 21 10:18:10 2026] Slave=1 Addr=100 Param=power Value=0.123
+
+[Thu May 21 11:02:53 2026] MQTT Connected Successfully
+
+[Thu May 21 11:02:53 2026] Forwarding stored messages...
+
+[Thu May 21 11:02:53 2026] Slave=1 Addr=100 Param=power Value=0.147
+
+[Thu May 21 11:02:56 2026] Slave=2 Addr=100 Param=power Value=0.123
+
+[Thu May 21 11:03:08 2026] FAILED -> Slave=3 Addr=100
+
+[Thu May 21 11:03:21 2026] FAILED -> Slave=4 Addr=100
+
+[Thu May 21 11:03:34 2026] FAILED -> Slave=5 Addr=100
+
+[Thu May 21 11:03:46 2026] FAILED -> Slave=6 Addr=100
+
+[Thu May 21 11:03:59 2026] FAILED -> Slave=7 Addr=100
+
+[Thu May 21 11:04:12 2026] FAILED -> Slave=8 Addr=100
+
+[Thu May 21 11:04:12 2026] MQTT Publish
+
+[Thu May 21 11:04:12 2026] Topic : /BZHEZISEWY/device/ZBDID7AC0724C13D0/msgs/Gateway/1/101
+
+[Thu May 21 11:04:12 2026] JSON  : {"timestamp":"1779341573000","customerid":"ZBCID00016","tenantid":"ZBTID0001","deviceid":"ZBDID7AC0724C13D0","datatype":"metadata","datamode":"monitoring","equipment":[{"id":"ZBEID0118","power":0.000,"powerfactor":0.000,"voltage":0.000,"voltage_ry":0.000,"voltage_yb":0.000,"voltage_br":0.000,"voltage_In":0.000,"voltage_r":0.000,"voltage_y":0.000,"voltage_b":0.000,"current":0.000,"current_r":0.000,"current_y":0.000,"current_b":0.000,"frequency":0.000,"energy-eb":0.000,"energy-dg":0.000},{"id":"ZBEID0119","power":0.000,"powerfactor":0.000,"voltage":0.000,"voltage_ry":0.000,"voltage_yb":0.000,"voltage_br":0.000,"voltage_In":0.000,"voltage_r":0.000,"voltage_y":0.000,"voltage_b":0.000,"current":0.000,"current_r":0.000,"current_y":0.000,"current_b":0.000,"frequency":0.000,"energy-eb":0.000,"energy-dg":0.000},{"id":"ZBEID0120","power":0.000,"powerfactor":0.000,"voltage":0.000,"voltage_ry":0.000,"voltage_yb":0.000,"voltage_br":0.000,"voltage_In":0.000,"voltage_r":0.000,"voltage_y":0.000,"voltage_b":0.000,"cu
+[Thu May 21 11:04:12 2026] Published successfully to /BZHEZISEWY/device/ZBDID7AC0724C13D0/msgs/Gateway/1/101
+
+[Thu May 21 11:17:40 2026] MQTT Connected Successfully
+
+[Thu May 21 11:17:40 2026] Forwarding stored messages...
+
+[Thu May 21 11:17:40 2026] FAILED -> Slave=1 Addr=100
+
+[Thu May 21 11:17:40 2026] FAILED -> Slave=2 Addr=100
+
+[Thu May 21 11:17:41 2026] FAILED -> Slave=3 Addr=100
+
+[Thu May 21 11:17:41 2026] FAILED -> Slave=4 Addr=100
+
+[Thu May 21 11:17:41 2026] FAILED -> Slave=5 Addr=100
+
+[Thu May 21 11:17:41 2026] FAILED -> Slave=6 Addr=100
+
+[Thu May 21 11:17:41 2026] FAILED -> Slave=7 Addr=100
+
+[Thu May 21 11:17:42 2026] FAILED -> Slave=8 Addr=100
+
+[Thu May 21 11:17:42 2026] MQTT Publish
+
+[Thu May 21 11:17:42 2026] Topic : /BZHEZISEWY/device/ZBDID7AC0724C13D0/msgs/Gateway/1/101
+
+[Thu May 21 11:17:42 2026] JSON  : {"timestamp":"1779342460000","customerid":"ZBCID00016","tenantid":"ZBTID0001","deviceid":"ZBDID7AC0724C13D0","datatype":"metadata","datamode":"monitoring","equipment":[{"id":"ZBEID0118","power":0.000,"powerfactor":0.000,"voltage":0.000,"voltage_ry":0.000,"voltage_yb":0.000,"voltage_br":0.000,"voltage_In":0.000,"voltage_r":0.000,"voltage_y":0.000,"voltage_b":0.000,"current":0.000,"current_r":0.000,"current_y":0.000,"current_b":0.000,"frequency":0.000,"energy-eb":0.000,"energy-dg":0.000},{"id":"ZBEID0119","power":0.000,"powerfactor":0.000,"voltage":0.000,"voltage_ry":0.000,"voltage_yb":0.000,"voltage_br":0.000,"voltage_In":0.000,"voltage_r":0.000,"voltage_y":0.000,"voltage_b":0.000,"current":0.000,"current_r":0.000,"current_y":0.000,"current_b":0.000,"frequency":0.000,"energy-eb":0.000,"energy-dg":0.000},{"id":"ZBEID0120","power":0.000,"powerfactor":0.000,"voltage":0.000,"voltage_ry":0.000,"voltage_yb":0.000,"voltage_br":0.000,"voltage_In":0.000,"voltage_r":0.000,"voltage_y":0.000,"voltage_b":0.000,"cu
+[Thu May 21 11:17:42 2026] Published successfully to /BZHEZISEWY/device/ZBDID7AC0724C13D0/msgs/Gateway/1/101
+
+[Thu May 21 11:17:52 2026] FAILED -> Slave=1 Addr=100
+
+[Thu May 21 11:17:52 2026] FAILED -> Slave=2 Addr=100
+
+[Thu May 21 11:17:52 2026] FAILED -> Slave=3 Addr=100
+
+[Thu May 21 11:17:52 2026] FAILED -> Slave=4 Addr=100
+
+[Thu May 21 11:17:53 2026] FAILED -> Slave=5 Addr=100
+
+[Thu May 21 11:17:53 2026] FAILED -> Slave=6 Addr=100
+
+[Thu May 21 11:17:53 2026] FAILED -> Slave=7 Addr=100
+
+[Thu May 21 11:17:53 2026] FAILED -> Slave=8 Addr=100
+
+[Thu May 21 11:27:46 2026] MQTT Connected Successfully
+
+[Thu May 21 11:27:46 2026] Forwarding stored messages...
+
+[Thu May 21 11:27:49 2026] MQTT Publish
+
+[Thu May 21 11:27:49 2026] Topic : /BZHEZISEWY/device/ZBDID7AC0724C13D0/msgs/Gateway/1/101
+
+[Thu May 21 11:27:49 2026] JSON  : {"timestamp":"1779343066000","customerid":"ZBCID00016","tenantid":"ZBTID0001","deviceid":"ZBDID7AC0724C13D0","datatype":"metadata","datamode":"monitoring","equipment":[{"id":"ZBEID0118","power":0.000,"powerfactor":0.000,"voltage":0.000,"voltage_ry":0.000,"voltage_yb":0.000,"voltage_br":0.000,"voltage_In":0.000,"voltage_r":0.000,"voltage_y":0.000,"voltage_b":0.000,"current":0.000,"current_r":0.000,"current_y":0.000,"current_b":0.000,"frequency":0.000,"energy-eb":0.000,"energy-dg":0.000},{"id":"ZBEID0119","power":0.000,"powerfactor":0.000,"voltage":0.000,"voltage_ry":0.000,"voltage_yb":0.000,"voltage_br":0.000,"voltage_In":0.000,"voltage_r":0.000,"voltage_y":0.000,"voltage_b":0.000,"current":0.000,"current_r":0.000,"current_y":0.000,"current_b":0.000,"frequency":0.000,"energy-eb":0.000,"energy-dg":0.000},{"id":"ZBEID0120","power":0.000,"powerfactor":0.000,"voltage":0.000,"voltage_ry":0.000,"voltage_yb":0.000,"voltage_br":0.000,"voltage_In":0.000,"voltage_r":0.000,"voltage_y":0.000,"voltage_b":0.000,"cu
+[Thu May 21 11:27:49 2026] Published successfully to /BZHEZISEWY/device/ZBDID7AC0724C13D0/msgs/Gateway/1/101
+
+[Thu May 21 11:30:12 2026] MQTT Connected Successfully
+
+[Thu May 21 11:30:12 2026] Forwarding stored messages...
+
+[Thu May 21 11:38:26 2026] MQTT Connected Successfully
+
+[Thu May 21 11:38:26 2026] Forwarding stored messages...
+
+[Thu May 21 11:51:28 2026] MQTT Connected Successfully
+
+[Thu May 21 11:51:28 2026] Forwarding stored messages...
+
+[Thu May 21 11:53:59 2026] MQTT Connected Successfully
+
+[Thu May 21 11:53:59 2026] Forwarding stored messages...
+
+[Thu May 21 11:59:17 2026] MQTT Connected Successfully
+
+[Thu May 21 11:59:17 2026] Forwarding stored messages...
+
+[Thu May 21 11:59:30 2026] MQTT Connected Successfully
+
+[Thu May 21 11:59:30 2026] Forwarding stored messages...
+
+[Thu May 21 12:02:17 2026] MQTT Connected Successfully
+
+[Thu May 21 12:02:17 2026] Forwarding stored messages...
+
+[Thu May 21 12:30:17 2026] MQTT Connected Successfully
+
+[Thu May 21 12:30:17 2026] Forwarding stored messages...
+
+[Thu May 21 12:32:03 2026] MQTT Connected Successfully
+
+[Thu May 21 12:32:03 2026] Forwarding stored messages...
+
+[Thu May 21 12:32:36 2026] MQTT Publish
+
+[Thu May 21 12:32:36 2026] Topic : /BZHEZISEWY/device/ZBDID7AC0724C13D0/msgs/Gateway/1/101
+
+[Thu May 21 12:32:36 2026] JSON  : {"timestamp":"1779346923000","customerid":"ZBCID00016","tenantid":"ZBTID0001","deviceid":"ZBDID7AC0724C13D0","datatype":"metadata","datamode":"monitoring","equipment":[{"id":"ZBEID0118","power":0.000,"powerfactor":-243.000,"voltage":0.000,"voltage_ry":0.654,"voltage_yb":0.145,"voltage_br":0.323,"voltage_In":0.223,"voltage_r":0.240,"voltage_y":0.213,"voltage_b":0.523,"current":0.142,"current_r":0.157,"current_y":0.673,"current_b":0.234,"frequency":5000.000,"energy-eb":0.001,"energy-dg":0.001},{"id":"ZBEID0119","power":0.000,"powerfactor":-134.000,"voltage":0.000,"voltage_ry":0.320,"voltage_yb":0.260,"voltage_br":0.420,"voltage_In":0.430,"voltage_r":0.230,"voltage_y":0.540,"voltage_b":0.330,"current":0.202,"current_r":0.730,"current_y":0.367,"current_b":0.200,"frequency":50.000,"energy-eb":0.001,"energy-dg":0.001},{"id":"ZBEID0120","power":0.000,"powerfactor":-134.000,"voltage":0.000,"voltage_ry":0.320,"voltage_yb":0.260,"voltage_br":0.420,"voltage_In":0.430,"voltage_r":0.230,"voltage_y":0.540,"voltage
+[Thu May 21 12:32:36 2026] Published successfully to /BZHEZISEWY/device/ZBDID7AC0724C13D0/msgs/Gateway/1/101
+
+[Thu May 21 12:35:47 2026] MQTT Connected Successfully
+
+[Thu May 21 12:35:47 2026] Forwarding stored messages...
+
+[Thu May 21 12:40:25 2026] MQTT Connected Successfully
+
+[Thu May 21 12:40:25 2026] Forwarding stored messages...
+
+[Thu May 21 12:40:56 2026] MQTT Publish
+
+[Thu May 21 12:40:56 2026] Topic : /BZHEZISEWY/device/ZBDID7AC0724C13D0/msgs/Gateway/1/101
+
+[Thu May 21 12:40:56 2026] JSON  : {"timestamp":"1779347425000","customerid":"ZBCID00016","tenantid":"ZBTID0001","deviceid":"ZBDID7AC0724C13D0","datatype":"metadata","datamode":"monitoring","equipment":[{"id":"ZBEID0118","power":0.000,"powerfactor":-243.000,"voltage":0.000,"voltage_ry":0.654,"voltage_yb":0.145,"voltage_br":0.323,"voltage_In":0.223,"voltage_r":0.240,"voltage_y":0.213,"voltage_b":0.523,"current":0.142,"current_r":0.157,"current_y":0.673,"current_b":0.234,"frequency":5000.000,"energy-eb":0.001,"energy-dg":0.001},{"id":"ZBEID0119","power":0.000,"powerfactor":-134.000,"voltage":0.000,"voltage_ry":0.320,"voltage_yb":0.260,"voltage_br":0.420,"voltage_In":0.430,"voltage_r":0.230,"voltage_y":0.540,"voltage_b":0.330,"current":0.202,"current_r":0.730,"current_y":0.367,"current_b":0.200,"frequency":50.000,"energy-eb":0.001,"energy-dg":0.001},{"id":"ZBEID0120","power":0.000,"powerfactor":-134.000,"voltage":0.000,"voltage_ry":0.320,"voltage_yb":0.260,"voltage_br":0.420,"voltage_In":0.430,"voltage_r":0.230,"voltage_y":0.540,"voltage
+[Thu May 21 12:40:56 2026] Published successfully to /BZHEZISEWY/device/ZBDID7AC0724C13D0/msgs/Gateway/1/101
+
+[Thu May 21 12:47:55 2026] MQTT Connected Successfully
+
+[Thu May 21 12:47:55 2026] Forwarding stored messages...
+
+[Thu May 21 12:48:26 2026] MQTT Publish
+
+[Thu May 21 12:48:26 2026] Topic : /BZHEZISEWY/device/ZBDID7AC0724C13D0/msgs/Gateway/1/101
+
+[Thu May 21 12:48:26 2026] JSON  : {"timestamp":"1779347875000","customerid":"ZBCID00016","tenantid":"ZBTID0001","deviceid":"ZBDID7AC0724C13D0","datatype":"metadata","datamode":"monitoring","equipment":[{"id":"ZBEID0118","power":0.14699999988079071,"powerfactor":243,"voltage":0.12800000607967377,"voltage_ry":654,"voltage_yb":145,"voltage_br":323,"voltage_In":223,"voltage_r":240,"voltage_y":213,"voltage_b":523,"current":142,"current_r":157,"current_y":673,"current_b":234,"frequency":5000,"energy-eb":0.5429999828338623,"energy-dg":0.8399999737739563},{"id":"ZBEID0119","power":0.12300000339746475,"powerfactor":134,"voltage":0.12399999797344208,"voltage_ry":320,"voltage_yb":260,"voltage_br":420,"voltage_In":430,"voltage_r":230,"voltage_y":540,"voltage_b":330,"current":202,"current_r":730,"current_y":367,"current_b":200,"frequency":50,"energy-eb":0.600000023841858,"energy-dg":0.82999998331069946},{"id":"ZBEID0120","power":0.12300000339746475,"powerfactor":134,"voltage":0.12399999797344208,"voltage_ry":320,"voltage_yb":260,"voltage_br":420,
+[Thu May 21 12:48:26 2026] Published successfully to /BZHEZISEWY/device/ZBDID7AC0724C13D0/msgs/Gateway/1/101
+
+[Thu May 21 12:51:13 2026] MQTT Connected Successfully
+
+[Thu May 21 12:51:13 2026] Forwarding stored messages...
+
+[Thu May 21 12:51:43 2026] MQTT Publish
+
+[Thu May 21 12:51:43 2026] Topic : /BZHEZISEWY/device/ZBDID7AC0724C13D0/msgs/Gateway/1/101
+
+[Thu May 21 12:51:43 2026] JSON  : {"timestamp":"1779348073000","customerid":"ZBCID00016","tenantid":"ZBTID0001","deviceid":"ZBDID7AC0724C13D0","datatype":"metadata","datamode":"monitoring","equipment":[{"id":"ZBEID0118","power":0.147,"powerfactor":243.000,"voltage":0.128,"voltage_ry":654.000,"voltage_yb":145.000,"voltage_br":323.000,"voltage_In":223.000,"voltage_r":240.000,"voltage_y":213.000,"voltage_b":523.000,"current":142.000,"current_r":157.000,"current_y":673.000,"current_b":234.000,"frequency":5000.000,"energy-eb":0.543,"energy-dg":0.840},{"id":"ZBEID0119","power":0.123,"powerfactor":134.000,"voltage":0.124,"voltage_ry":320.000,"voltage_yb":260.000,"voltage_br":420.000,"voltage_In":430.000,"voltage_r":230.000,"voltage_y":540.000,"voltage_b":330.000,"current":202.000,"current_r":730.000,"current_y":367.000,"current_b":200.000,"frequency":50.000,"energy-eb":0.600,"energy-dg":0.830},{"id":"ZBEID0120","power":0.123,"powerfactor":134.000,"voltage":0.124,"voltage_ry":320.000,"voltage_yb":260.000,"voltage_br":420.000,"voltage_In":430
+[Thu May 21 12:51:43 2026] Published successfully to /BZHEZISEWY/device/ZBDID7AC0724C13D0/msgs/Gateway/1/101
+
+[Thu May 21 13:01:05 2026] MQTT Connected Successfully
+
+[Thu May 21 13:01:05 2026] Forwarding stored messages...
+
+[Thu May 21 13:01:39 2026] MQTT Publish
+
+[Thu May 21 13:01:39 2026] Topic : /BZHEZISEWY/device/ZBDID7AC0724C13D0/msgs/Gateway/1/101
+
+[Thu May 21 13:01:39 2026] JSON  : {"timestamp":"1779348665000","customerid":"ZBCID00016","tenantid":"ZBTID0001","deviceid":"ZBDID7AC0724C13D0","datatype":"metadata","datamode":"monitoring","equipment":[{"id":"ZBEID0118","power":0.147,"powerfactor":123456.000,"voltage":0.128,"voltage_ry":654.000,"voltage_yb":145.000,"voltage_br":323.000,"voltage_In":223.000,"voltage_r":240.000,"voltage_y":213.000,"voltage_b":523.000,"current":142.000,"current_r":157.000,"current_y":673.000,"current_b":234.000,"frequency":5000.000,"energy-eb":0.543,"energy-dg":0.840},{"id":"ZBEID0119","power":0.123,"powerfactor":134.000,"voltage":0.124,"voltage_ry":320.000,"voltage_yb":260.000,"voltage_br":420.000,"voltage_In":430.000,"voltage_r":230.000,"voltage_y":540.000,"voltage_b":330.000,"current":202.000,"current_r":730.000,"current_y":367.000,"current_b":200.000,"frequency":50.000,"energy-eb":0.600,"energy-dg":0.830},{"id":"ZBEID0120","power":0.123,"powerfactor":134.000,"voltage":0.124,"voltage_ry":320.000,"voltage_yb":260.000,"voltage_br":420.000,"voltage_In":
+[Thu May 21 13:01:39 2026] Published successfully to /BZHEZISEWY/device/ZBDID7AC0724C13D0/msgs/Gateway/1/101
+
+[Thu May 21 13:14:47 2026] MQTT Connected Successfully
+
+[Thu May 21 13:14:47 2026] Forwarding stored messages...
+
+[Thu May 21 13:15:18 2026] MQTT Publish
+
+[Thu May 21 13:15:18 2026] Topic : /BZHEZISEWY/device/ZBDID7E8A7A49430C/msgs/Gateway/1/101
+
+[Thu May 21 13:15:18 2026] JSON  : {"timestamp":"1779349487000","customerid":"ZBCID00016","tenantid":"ZBTID0001","deviceid":"ZBDID7E8A7A49430C","datatype":"metadata","datamode":"monitoring","equipment":[{"id":"ZBEID0118","power":0.147,"powerfactor":123456.000,"voltage":0.128,"voltage_ry":654.000,"voltage_yb":145.000,"voltage_br":323.000,"voltage_In":223.000,"voltage_r":240.000,"voltage_y":213.000,"voltage_b":523.000,"current":142.000,"current_r":157.000,"current_y":673.000,"current_b":234.000,"frequency":5000.000,"energy-eb":0.543,"energy-dg":0.840},{"id":"ZBEID0119","power":0.123,"powerfactor":134.000,"voltage":0.124,"voltage_ry":320.000,"voltage_yb":260.000,"voltage_br":420.000,"voltage_In":430.000,"voltage_r":230.000,"voltage_y":540.000,"voltage_b":330.000,"current":202.000,"current_r":730.000,"current_y":367.000,"current_b":200.000,"frequency":50.000,"energy-eb":0.600,"energy-dg":0.830},{"id":"ZBEID0120","power":0.123,"powerfactor":134.000,"voltage":0.124,"voltage_ry":320.000,"voltage_yb":260.000,"voltage_br":420.000,"voltage_In":
+[Thu May 21 13:15:18 2026] Published successfully to /BZHEZISEWY/device/ZBDID7E8A7A49430C/msgs/Gateway/1/101
+
+[Thu May 21 15:44:14 2026] MQTT Connected Successfully
+
+[Thu May 21 15:44:14 2026] Forwarding stored messages...
+
+[Thu May 21 15:47:06 2026] MQTT Connected Successfully
+
+[Thu May 21 15:47:06 2026] Forwarding stored messages...
+
+[Thu May 21 15:47:43 2026] MQTT Publish
+
+[Thu May 21 15:47:43 2026] Topic : /BZHEZISEWY/device/ZBDID7E8A7A49430C/msgs/Gateway/1/101
+
+[Thu May 21 15:47:43 2026] JSON  : {"timestamp":"1779358626000","customerid":"ZBCID00016","tenantid":"ZBTID0001","deviceid":"ZBDID7E8A7A49430C","datatype":"metadata","datamode":"monitoring","equipment":[{"id":"ZBEID0118","power":0.147,"powerfactor":123456.000,"voltage":0.128,"voltage_ry":654.000,"voltage_yb":145.000,"voltage_br":323.000,"voltage_In":223.000,"voltage_r":240.000,"voltage_y":213.000,"voltage_b":523.000,"current":142.000,"current_r":157.000,"current_y":673.000,"current_b":234.000,"frequency":5000.000,"energy-eb":0.543,"energy-dg":0.840},{"id":"ZBEID0119","power":0.123,"powerfactor":134.000,"voltage":0.124,"voltage_ry":320.000,"voltage_yb":260.000,"voltage_br":420.000,"voltage_In":430.000,"voltage_r":230.000,"voltage_y":540.000,"voltage_b":330.000,"current":202.000,"current_r":730.000,"current_y":367.000,"current_b":200.000,"frequency":50.000,"energy-eb":0.600,"energy-dg":0.830},{"id":"ZBEID0120","power":0.123,"powerfactor":134.000,"voltage":0.124,"voltage_ry":320.000,"voltage_yb":260.000,"voltage_br":420.000,"voltage_In":
+[Thu May 21 15:47:43 2026] Published successfully to /BZHEZISEWY/device/ZBDID7E8A7A49430C/msgs/Gateway/1/101
+
+[Thu May 21 15:51:12 2026] MQTT Connected Successfully
+
+[Thu May 21 15:51:12 2026] Forwarding stored messages...
+
+[Thu May 21 15:51:53 2026] MQTT Publish
+
+[Thu May 21 15:51:53 2026] Topic : /BZHEZISEWY/device/ZBDID7E8A7A49430C/msgs/Gateway/1/101
+
+[Thu May 21 15:51:53 2026] JSON  : {"timestamp":"1779358872000","customerid":"ZBCID00016","tenantid":"ZBTID0001","deviceid":"ZBDID7E8A7A49430C","datatype":"metadata","datamode":"monitoring","equipment":[{"id":"ZBEID00091","power":0.147,"powerfactor":123456.000,"voltage":0.128,"voltage_ry":654.000,"voltage_yb":145.000,"voltage_br":323.000,"voltage_In":223.000,"voltage_r":240.000,"voltage_y":213.000,"voltage_b":523.000,"current":142.000,"current_r":157.000,"current_y":673.000,"current_b":234.000,"frequency":5000.000,"energy-eb":0.543,"energy-dg":0.840},{"id":"ZBEID00092","power":0.123,"powerfactor":134.000,"voltage":0.124,"voltage_ry":320.000,"voltage_yb":260.000,"voltage_br":420.000,"voltage_In":430.000,"voltage_r":230.000,"voltage_y":540.000,"voltage_b":330.000,"current":202.000,"current_r":730.000,"current_y":367.000,"current_b":200.000,"frequency":50.000,"energy-eb":0.600,"energy-dg":0.830},{"id":"ZBEID00093","power":0.123,"powerfactor":134.000,"voltage":0.124,"voltage_ry":320.000,"voltage_yb":260.000,"voltage_br":420.000,"voltage_I
+[Thu May 21 15:51:53 2026] Published successfully to /BZHEZISEWY/device/ZBDID7E8A7A49430C/msgs/Gateway/1/101
+
+[Thu May 21 15:53:00 2026] MQTT Connected Successfully
+
+[Thu May 21 15:53:00 2026] Forwarding stored messages...
+
+[Thu May 21 15:53:43 2026] MQTT Publish
+
+[Thu May 21 15:53:43 2026] Topic : /BZHEZISEWY/device/ZBDID7E8A7A49430C/msgs/Gateway/1/101
+
+[Thu May 21 15:53:43 2026] JSON  : {"timestamp":"1779358980000","customerid":"ZBCID00016","tenantid":"ZBTID0001","deviceid":"ZBDID7E8A7A49430C","datatype":"metadata","datamode":"monitoring","equipment":[{"id":"ZBEID0091","power":0.147,"powerfactor":123456.000,"voltage":0.128,"voltage_ry":654.000,"voltage_yb":145.000,"voltage_br":323.000,"voltage_In":223.000,"voltage_r":240.000,"voltage_y":213.000,"voltage_b":523.000,"current":142.000,"current_r":157.000,"current_y":673.000,"current_b":234.000,"frequency":5000.000,"energy-eb":0.543,"energy-dg":0.840},{"id":"ZBEID0092","power":0.123,"powerfactor":134.000,"voltage":0.124,"voltage_ry":320.000,"voltage_yb":260.000,"voltage_br":420.000,"voltage_In":430.000,"voltage_r":230.000,"voltage_y":540.000,"voltage_b":330.000,"current":202.000,"current_r":730.000,"current_y":367.000,"current_b":200.000,"frequency":50.000,"energy-eb":0.600,"energy-dg":0.830},{"id":"ZBEID0093","power":0.123,"powerfactor":134.000,"voltage":0.124,"voltage_ry":320.000,"voltage_yb":260.000,"voltage_br":420.000,"voltage_In":
+[Thu May 21 15:53:43 2026] Published successfully to /BZHEZISEWY/device/ZBDID7E8A7A49430C/msgs/Gateway/1/101
+
+[Thu May 21 15:58:04 2026] MQTT Connected Successfully
+
+[Thu May 21 15:58:04 2026] Forwarding stored messages...
+
+[Thu May 21 15:58:45 2026] MQTT Publish
+
+[Thu May 21 15:58:45 2026] Topic : /BZHEZISEWY/device/ZBDID7E8A7A49430C/msgs/Gateway/1/101
+
+[Thu May 21 15:58:45 2026] JSON  : {"timestamp":"1779359284000","customerid":"ZBCID00016","tenantid":"ZBTID0001","deviceid":"ZBDID7E8A7A49430C","datatype":"metadata","datamode":"monitoring","equipment":[{"id":"ZBEID0091","power":0.147,"powerfactor":123456.000,"voltage":0.128,"voltage_ry":654.000,"voltage_yb":145.000,"voltage_br":323.000,"voltage_In":223.000,"voltage_r":240.000,"voltage_y":213.000,"voltage_b":523.000,"current":142.000,"current_r":157.000,"current_y":673.000,"current_b":234.000,"frequency":5000.000,"energy-eb":0.543,"energy-dg":0.840},{"id":"ZBEID0092","power":0.123,"powerfactor":134.000,"voltage":0.124,"voltage_ry":320.000,"voltage_yb":260.000,"voltage_br":420.000,"voltage_In":430.000,"voltage_r":230.000,"voltage_y":540.000,"voltage_b":330.000,"current":202.000,"current_r":730.000,"current_y":367.000,"current_b":200.000,"frequency":50.000,"energy-eb":0.600,"energy-dg":0.830},{"id":"ZBEID0093","power":0.123,"powerfactor":134.000,"voltage":0.124,"voltage_ry":320.000,"voltage_yb":260.000,"voltage_br":420.000,"voltage_In":
+[Thu May 21 15:58:45 2026] Published successfully to /BZHEZISEWY/device/ZBDID7E8A7A49430C/msgs/Gateway/1/101
+
+[Thu May 21 16:02:00 2026] MQTT Publish
+
+[Thu May 21 16:02:00 2026] Topic : /BZHEZISEWY/device/ZBDID7E8A7A49430C/msgs/Gateway/1/101
+
+[Thu May 21 16:02:00 2026] JSON  : {"timestamp":"1779359485000","customerid":"ZBCID00016","tenantid":"ZBTID0001","deviceid":"ZBDID7E8A7A49430C","datatype":"metadata","datamode":"monitoring","equipment":[{"id":"ZBEID0091","power":0.147,"powerfactor":123456.000,"voltage":0.128,"voltage_ry":654.000,"voltage_yb":145.000,"voltage_br":323.000,"voltage_In":223.000,"voltage_r":240.000,"voltage_y":213.000,"voltage_b":523.000,"current":142.000,"current_r":157.000,"current_y":673.000,"current_b":234.000,"frequency":5000.000,"energy-eb":0.543,"energy-dg":0.840},{"id":"ZBEID0092","power":0.123,"powerfactor":134.000,"voltage":0.124,"voltage_ry":320.000,"voltage_yb":260.000,"voltage_br":420.000,"voltage_In":430.000,"voltage_r":230.000,"voltage_y":540.000,"voltage_b":330.000,"current":202.000,"current_r":730.000,"current_y":367.000,"current_b":200.000,"frequency":50.000,"energy-eb":0.600,"energy-dg":0.830},{"id":"ZBEID0093","power":0.123,"powerfactor":134.000,"voltage":0.124,"voltage_ry":320.000,"voltage_yb":260.000,"voltage_br":420.000,"voltage_In":
+[Thu May 21 16:02:00 2026] Published successfully to /BZHEZISEWY/device/ZBDID7E8A7A49430C/msgs/Gateway/1/101
+
+[Thu May 21 16:09:00 2026] MQTT Connected Successfully
+
+[Thu May 21 16:09:00 2026] Forwarding stored messages...
+
+[Thu May 21 16:09:38 2026] MQTT Publish
+
+[Thu May 21 16:09:38 2026] Topic : /BZHEZISEWY/device/ZBDID7E8A7A49430C/msgs/Gateway/1/101
+
+[Thu May 21 16:09:38 2026] JSON  : {"timestamp":"1779359940000","customerid":"ZBCID00016","tenantid":"ZBTID0001","deviceid":"ZBDID7E8A7A49430C","datatype":"metadata","datamode":"monitoring","equipment":[{"id":"ZBEID0091","power":0.147,"powerfactor":123456.000,"voltage":0.128,"voltage_ry":654.000,"voltage_yb":145.000,"voltage_br":323.000,"voltage_In":223.000,"voltage_r":240.000,"voltage_y":213.000,"voltage_b":523.000,"current":142.000,"current_r":157.000,"current_y":673.000,"current_b":234.000,"frequency":5000.000,"energy-eb":123.567,"energy-dg":0.840},{"id":"ZBEID0092","power":0.123,"powerfactor":134.000,"voltage":0.124,"voltage_ry":320.000,"voltage_yb":260.000,"voltage_br":420.000,"voltage_In":430.000,"voltage_r":230.000,"voltage_y":540.000,"voltage_b":330.000,"current":202.000,"current_r":730.000,"current_y":367.000,"current_b":200.000,"frequency":50.000,"energy-eb":123.456,"energy-dg":0.830},{"id":"ZBEID0093","power":0.123,"powerfactor":134.000,"voltage":0.124,"voltage_ry":320.000,"voltage_yb":260.000,"voltage_br":420.000,"voltage_
+[Thu May 21 16:09:38 2026] Published successfully to /BZHEZISEWY/device/ZBDID7E8A7A49430C/msgs/Gateway/1/101
+
+[Thu May 21 16:13:47 2026] MQTT Connected Successfully
+
+[Thu May 21 16:13:47 2026] Forwarding stored messages...
+
+[Thu May 21 16:14:30 2026] MQTT Publish
+
+[Thu May 21 16:14:30 2026] Topic : /BZHEZISEWY/device/ZBDID7E8A7A49430C/msgs/Gateway/1/101
+
+[Thu May 21 16:14:30 2026] JSON  : {"timestamp":"1779360227000","customerid":"ZBCID00016","tenantid":"ZBTID0001","deviceid":"ZBDID7E8A7A49430C","datatype":"metadata","datamode":"monitoring","equipment":[{"id":"ZBEID0091","power":0.147,"powerfactor":123456.000,"voltage":0.128,"voltage_ry":654.000,"voltage_yb":145.000,"voltage_br":323.000,"voltage_In":223.000,"voltage_r":240.000,"voltage_y":213.000,"voltage_b":523.000,"current":142.000,"current_r":157.000,"current_y":673.000,"current_b":234.000,"frequency":5000.000,"energy-eb":123.567,"energy-dg":176.968},{"id":"ZBEID0092","power":0.123,"powerfactor":134.000,"voltage":0.124,"voltage_ry":320.000,"voltage_yb":260.000,"voltage_br":420.000,"voltage_In":430.000,"voltage_r":230.000,"voltage_y":540.000,"voltage_b":330.000,"current":202.000,"current_r":730.000,"current_y":367.000,"current_b":200.000,"frequency":50.000,"energy-eb":123.456,"energy-dg":0.830},{"id":"ZBEID0093","power":0.123,"powerfactor":134.000,"voltage":0.124,"voltage_ry":320.000,"voltage_yb":260.000,"voltage_br":420.000,"voltag
+[Thu May 21 16:14:31 2026] Published successfully to /BZHEZISEWY/device/ZBDID7E8A7A49430C/msgs/Gateway/1/101
+
+[Thu May 21 16:17:04 2026] MQTT Connected Successfully
+
+[Thu May 21 16:17:04 2026] Forwarding stored messages...
+
+[Thu May 21 16:17:09 2026] MQTT Publish
+
+[Thu May 21 16:17:09 2026] Topic : /BZHEZISEWY/device/ZBDID7E8A7A49430C/msgs/Gateway/1/101
+
+[Thu May 21 16:17:09 2026] JSON  : {"timestamp":"1779360424000","customerid":"ZBCID00016","tenantid":"ZBTID0001","deviceid":"ZBDID7E8A7A49430C","datatype":"metadata","datamode":"monitoring","equipment":[{"id":"ZBEID0091","power":0.147,"powerfactor":123456.000,"voltage":0.128,"voltage_ry":654.000,"voltage_yb":145.000,"voltage_br":323.000,"voltage_In":223.000,"voltage_r":240.000,"voltage_y":213.000,"voltage_b":523.000,"current":142.000,"current_r":157.000,"current_y":673.000,"current_b":234.000,"frequency":5000.000,"energy-eb":123.567,"energy-dg":176.968},{"id":"ZBEID0092","power":0.000,"powerfactor":0.000,"voltage":0.000,"voltage_ry":0.000,"voltage_yb":0.000,"voltage_br":0.000,"voltage_In":0.000,"voltage_r":0.000,"voltage_y":0.000,"voltage_b":0.000,"current":0.000,"current_r":0.000,"current_y":0.000,"current_b":0.000,"frequency":0.000,"energy-eb":0.000,"energy-dg":0.000},{"id":"ZBEID0093","power":0.000,"powerfactor":0.000,"voltage":0.000,"voltage_ry":0.000,"voltage_yb":0.000,"voltage_br":0.000,"voltage_In":0.000,"voltage_r":0.000,"volt
+[Thu May 21 16:17:09 2026] Published successfully to /BZHEZISEWY/device/ZBDID7E8A7A49430C/msgs/Gateway/1/101
+
+[Thu May 21 16:33:08 2026] MQTT Connected Successfully
+
+[Thu May 21 16:33:08 2026] Forwarding stored messages...
+
+[Thu May 21 16:33:47 2026] MQTT Publish
+
+[Thu May 21 16:33:47 2026] Topic : /BZHEZISEWY/device/ZBDID7E8A7A49430C/msgs/Gateway/1/101
+
+[Thu May 21 16:33:47 2026] JSON  : {"timestamp":"1779361388000","customerid":"ZBCID00016","tenantid":"ZBTID0001","deviceid":"ZBDID7E8A7A49430C","datatype":"metadata","datamode":"monitoring","equipment":[{"id":"ZBEID0091","power":0.147,"powerfactor":123456.000,"voltage":0.128,"voltage_ry":654.000,"voltage_yb":145.000,"voltage_br":323.000,"voltage_In":223.000,"voltage_r":240.000,"voltage_y":213.000,"voltage_b":523.000,"current":142.000,"current_r":157.000,"current_y":673.000,"current_b":234.000,"frequency":5000.000,"energy-eb":123.567,"energy-dg":176.968},{"id":"ZBEID0092","power":0.123,"powerfactor":134.000,"voltage":0.124,"voltage_ry":320.000,"voltage_yb":260.000,"voltage_br":420.000,"voltage_In":430.000,"voltage_r":230.000,"voltage_y":540.000,"voltage_b":330.000,"current":202.000,"current_r":730.000,"current_y":367.000,"current_b":200.000,"frequency":50.000,"energy-eb":123.456,"energy-dg":0.830},{"id":"ZBEID0093","power":0.123,"powerfactor":134.000,"voltage":0.124,"voltage_ry":320.000,"voltage_yb":260.000,"voltage_br":420.000,"voltag
+[Thu May 21 16:33:47 2026] Published successfully to /BZHEZISEWY/device/ZBDID7E8A7A49430C/msgs/Gateway/1/101
+
+[Thu May 21 16:37:13 2026] MQTT Publish
+
+[Thu May 21 16:37:13 2026] Topic : /BZHEZISEWY/device/ZBDID7E8A7A49430C/msgs/Gateway/1/101
+
+[Thu May 21 16:37:13 2026] JSON  : {"timestamp":"1779361594000","customerid":"ZBCID00016","tenantid":"ZBTID0001","deviceid":"ZBDID7E8A7A49430C","datatype":"metadata","datamode":"monitoring","equipment":[{"id":"ZBEID0091","power":0.147,"powerfactor":123456.000,"voltage":0.128,"voltage_ry":654.000,"voltage_yb":145.000,"voltage_br":323.000,"voltage_In":223.000,"voltage_r":240.000,"voltage_y":213.000,"voltage_b":523.000,"current":142.000,"current_r":157.000,"current_y":673.000,"current_b":234.000,"frequency":5000.000,"energy-eb":123.567,"energy-dg":176.968},{"id":"ZBEID0092","power":0.123,"powerfactor":134.000,"voltage":0.124,"voltage_ry":320.000,"voltage_yb":260.000,"voltage_br":420.000,"voltage_In":430.000,"voltage_r":230.000,"voltage_y":540.000,"voltage_b":330.000,"current":202.000,"current_r":730.000,"current_y":367.000,"current_b":200.000,"frequency":50.000,"energy-eb":123.456,"energy-dg":0.830},{"id":"ZBEID0093","power":0.123,"powerfactor":134.000,"voltage":0.124,"voltage_ry":320.000,"voltage_yb":260.000,"voltage_br":420.000,"voltag
+[Thu May 21 16:37:13 2026] Published successfully to /BZHEZISEWY/device/ZBDID7E8A7A49430C/msgs/Gateway/1/101
+
+[Thu May 21 16:40:45 2026] MQTT Publish
+
+[Thu May 21 16:40:45 2026] Topic : /BZHEZISEWY/device/ZBDID7E8A7A49430C/msgs/Gateway/1/101
+
+[Thu May 21 16:40:45 2026] JSON  : {"timestamp":"1779361799000","customerid":"ZBCID00016","tenantid":"ZBTID0001","deviceid":"ZBDID7E8A7A49430C","datatype":"metadata","datamode":"monitoring","equipment":[{"id":"ZBEID0091","power":0.147,"powerfactor":123456.000,"voltage":0.128,"voltage_ry":654.000,"voltage_yb":145.000,"voltage_br":323.000,"voltage_In":223.000,"voltage_r":240.000,"voltage_y":213.000,"voltage_b":523.000,"current":142.000,"current_r":157.000,"current_y":673.000,"current_b":234.000,"frequency":5000.000,"energy-eb":123.567,"energy-dg":176.968},{"id":"ZBEID0092","power":0.123,"powerfactor":134.000,"voltage":0.124,"voltage_ry":320.000,"voltage_yb":260.000,"voltage_br":420.000,"voltage_In":430.000,"voltage_r":230.000,"voltage_y":540.000,"voltage_b":330.000,"current":202.000,"current_r":730.000,"current_y":367.000,"current_b":200.000,"frequency":50.000,"energy-eb":123.456,"energy-dg":0.830},{"id":"ZBEID0093","power":0.123,"powerfactor":134.000,"voltage":0.124,"voltage_ry":320.000,"voltage_yb":260.000,"voltage_br":420.000,"voltag
+[Thu May 21 16:40:45 2026] Published successfully to /BZHEZISEWY/device/ZBDID7E8A7A49430C/msgs/Gateway/1/101
+
+[Thu May 21 16:46:18 2026] MQTT Connected Successfully
+
+[Thu May 21 16:46:18 2026] Forwarding stored messages...
+
+[Thu May 21 16:46:56 2026] MQTT Publish
+
+[Thu May 21 16:46:56 2026] Topic : /BZHEZISEWY/device/ZBDID7E8A7A49430C/msgs/Gateway/1/101
+
+[Thu May 21 16:46:56 2026] JSON  : {"timestamp":"1779362178000","customerid":"ZBCID00016","tenantid":"ZBTID0001","deviceid":"ZBDID7E8A7A49430C","datatype":"metadata","datamode":"monitoring","equipment":[{"id":"ZBEID0091","power":0.147,"powerfactor":1.000,"voltage":0.128,"voltage_ry":654.000,"voltage_yb":145.000,"voltage_br":323.000,"voltage_In":223.000,"voltage_r":240.000,"voltage_y":213.000,"voltage_b":523.000,"current":142.000,"current_r":157.000,"current_y":673.000,"current_b":234.000,"frequency":5000.000,"energy-eb":123.567,"energy-dg":176.968},{"id":"ZBEID0092","power":0.123,"powerfactor":1.000,"voltage":0.124,"voltage_ry":320.000,"voltage_yb":260.000,"voltage_br":420.000,"voltage_In":430.000,"voltage_r":230.000,"voltage_y":540.000,"voltage_b":330.000,"current":202.000,"current_r":730.000,"current_y":367.000,"current_b":200.000,"frequency":50.000,"energy-eb":123.456,"energy-dg":0.830},{"id":"ZBEID0093","power":0.123,"powerfactor":1.000,"voltage":0.124,"voltage_ry":320.000,"voltage_yb":260.000,"voltage_br":420.000,"voltage_In":430
+[Thu May 21 16:46:56 2026] Published successfully to /BZHEZISEWY/device/ZBDID7E8A7A49430C/msgs/Gateway/1/101
+
+[Thu May 21 16:50:00 2026] MQTT Publish
+
+[Thu May 21 16:50:00 2026] Topic : /BZHEZISEWY/device/ZBDID7E8A7A49430C/msgs/Gateway/1/101
+
+[Thu May 21 16:50:00 2026] JSON  : {"timestamp":"1779362364000","customerid":"ZBCID00016","tenantid":"ZBTID0001","deviceid":"ZBDID7E8A7A49430C","datatype":"metadata","datamode":"monitoring","equipment":[{"id":"ZBEID0091","power":0.147,"powerfactor":1.000,"voltage":0.128,"voltage_ry":654.000,"voltage_yb":145.000,"voltage_br":323.000,"voltage_In":223.000,"voltage_r":240.000,"voltage_y":213.000,"voltage_b":523.000,"current":142.000,"current_r":157.000,"current_y":673.000,"current_b":234.000,"frequency":5000.000,"energy-eb":123.567,"energy-dg":176.968},{"id":"ZBEID0092","power":0.123,"powerfactor":1.000,"voltage":0.124,"voltage_ry":320.000,"voltage_yb":260.000,"voltage_br":420.000,"voltage_In":430.000,"voltage_r":230.000,"voltage_y":540.000,"voltage_b":330.000,"current":202.000,"current_r":730.000,"current_y":367.000,"current_b":200.000,"frequency":50.000,"energy-eb":123.456,"energy-dg":0.830},{"id":"ZBEID0093","power":0.123,"powerfactor":1.000,"voltage":0.124,"voltage_ry":320.000,"voltage_yb":260.000,"voltage_br":420.000,"voltage_In":430
+[Thu May 21 16:50:00 2026] Published successfully to /BZHEZISEWY/device/ZBDID7E8A7A49430C/msgs/Gateway/1/101
+
+[Thu May 21 16:53:18 2026] MQTT Publish
+
+[Thu May 21 16:53:18 2026] Topic : /BZHEZISEWY/device/ZBDID7E8A7A49430C/msgs/Gateway/1/101
+
+[Thu May 21 16:53:18 2026] JSON  : {"timestamp":"1779362559000","customerid":"ZBCID00016","tenantid":"ZBTID0001","deviceid":"ZBDID7E8A7A49430C","datatype":"metadata","datamode":"monitoring","equipment":[{"id":"ZBEID0091","power":0.147,"powerfactor":1.000,"voltage":0.128,"voltage_ry":654.000,"voltage_yb":145.000,"voltage_br":323.000,"voltage_In":223.000,"voltage_r":240.000,"voltage_y":213.000,"voltage_b":523.000,"current":142.000,"current_r":157.000,"current_y":673.000,"current_b":234.000,"frequency":5000.000,"energy-eb":123.567,"energy-dg":176.968},{"id":"ZBEID0092","power":0.123,"powerfactor":1.000,"voltage":0.124,"voltage_ry":320.000,"voltage_yb":260.000,"voltage_br":420.000,"voltage_In":430.000,"voltage_r":230.000,"voltage_y":540.000,"voltage_b":330.000,"current":202.000,"current_r":730.000,"current_y":367.000,"current_b":200.000,"frequency":50.000,"energy-eb":123.456,"energy-dg":0.830},{"id":"ZBEID0093","power":0.123,"powerfactor":1.000,"voltage":0.124,"voltage_ry":320.000,"voltage_yb":260.000,"voltage_br":420.000,"voltage_In":430
+[Thu May 21 16:53:18 2026] Published successfully to /BZHEZISEWY/device/ZBDID7E8A7A49430C/msgs/Gateway/1/101
+
+[Thu May 21 16:56:39 2026] MQTT Connected Successfully
+
+[Thu May 21 16:56:39 2026] Forwarding stored messages...
+
+[Thu May 21 16:57:18 2026] MQTT Publish
+
+[Thu May 21 16:57:18 2026] Topic : /BZHEZISEWY/device/ZBDID7E8A7A49430C/msgs/Gateway/1/101
+
+[Thu May 21 16:57:18 2026] JSON  : {"timestamp":"1779362799000","customerid":"ZBCID00016","tenantid":"ZBTID0001","deviceid":"ZBDID7E8A7A49430C","datatype":"metadata","datamode":"monitoring","equipment":[{"id":"ZBEID0091","power":0.147,"powerfactor":1.000,"voltage":0.128,"voltage_ry":654.000,"voltage_yb":145.000,"voltage_br":323.000,"voltage_ln":223.000,"voltage_r":240.000,"voltage_y":213.000,"voltage_b":523.000,"current":142.000,"current_r":157.000,"current_y":673.000,"current_b":234.000,"frequency":5000.000,"energy-eb":123.567,"energy-dg":176.968},{"id":"ZBEID0092","power":0.123,"powerfactor":1.000,"voltage":0.124,"voltage_ry":320.000,"voltage_yb":260.000,"voltage_br":420.000,"voltage_ln":430.000,"voltage_r":230.000,"voltage_y":540.000,"voltage_b":330.000,"current":202.000,"current_r":730.000,"current_y":367.000,"current_b":200.000,"frequency":50.000,"energy-eb":123.456,"energy-dg":0.830},{"id":"ZBEID0093","power":0.123,"powerfactor":1.000,"voltage":0.124,"voltage_ry":320.000,"voltage_yb":260.000,"voltage_br":420.000,"voltage_ln":430
+[Thu May 21 16:57:18 2026] Published successfully to /BZHEZISEWY/device/ZBDID7E8A7A49430C/msgs/Gateway/1/101
+
+[Thu May 21 17:00:45 2026] MQTT Publish
+
+[Thu May 21 17:00:45 2026] Topic : /BZHEZISEWY/device/ZBDID7E8A7A49430C/msgs/Gateway/1/101
+
+[Thu May 21 17:00:45 2026] JSON  : {"timestamp":"1779362996000","customerid":"ZBCID00016","tenantid":"ZBTID0001","deviceid":"ZBDID7E8A7A49430C","datatype":"metadata","datamode":"monitoring","equipment":[{"id":"ZBEID0091","power":0.147,"powerfactor":1.000,"voltage":0.128,"voltage_ry":654.000,"voltage_yb":145.000,"voltage_br":323.000,"voltage_ln":223.000,"voltage_r":240.000,"voltage_y":213.000,"voltage_b":523.000,"current":142.000,"current_r":157.000,"current_y":673.000,"current_b":234.000,"frequency":5000.000,"energy-eb":123.567,"energy-dg":176.968},{"id":"ZBEID0092","power":0.123,"powerfactor":1.000,"voltage":0.124,"voltage_ry":320.000,"voltage_yb":260.000,"voltage_br":420.000,"voltage_ln":430.000,"voltage_r":230.000,"voltage_y":540.000,"voltage_b":330.000,"current":202.000,"current_r":730.000,"current_y":367.000,"current_b":200.000,"frequency":50.000,"energy-eb":123.456,"energy-dg":0.830},{"id":"ZBEID0093","power":0.123,"powerfactor":1.000,"voltage":0.124,"voltage_ry":320.000,"voltage_yb":260.000,"voltage_br":420.000,"voltage_ln":430
+[Thu May 21 17:00:45 2026] Published successfully to /BZHEZISEWY/device/ZBDID7E8A7A49430C/msgs/Gateway/1/101
+
+[Thu May 21 17:03:51 2026] MQTT Publish
+
+[Thu May 21 17:03:51 2026] Topic : /BZHEZISEWY/device/ZBDID7E8A7A49430C/msgs/Gateway/1/101
+
+[Thu May 21 17:03:51 2026] JSON  : {"timestamp":"1779363190000","customerid":"ZBCID00016","tenantid":"ZBTID0001","deviceid":"ZBDID7E8A7A49430C","datatype":"metadata","datamode":"monitoring","equipment":[{"id":"ZBEID0091","power":0.147,"powerfactor":1.000,"voltage":0.128,"voltage_ry":654.000,"voltage_yb":145.000,"voltage_br":323.000,"voltage_ln":223.000,"voltage_r":240.000,"voltage_y":213.000,"voltage_b":523.000,"current":142.000,"current_r":157.000,"current_y":673.000,"current_b":234.000,"frequency":5000.000,"energy-eb":123.567,"energy-dg":176.968},{"id":"ZBEID0092","power":0.123,"powerfactor":1.000,"voltage":0.124,"voltage_ry":320.000,"voltage_yb":260.000,"voltage_br":420.000,"voltage_ln":430.000,"voltage_r":230.000,"voltage_y":540.000,"voltage_b":330.000,"current":202.000,"current_r":730.000,"current_y":367.000,"current_b":200.000,"frequency":50.000,"energy-eb":123.456,"energy-dg":0.830},{"id":"ZBEID0093","power":0.123,"powerfactor":1.000,"voltage":0.124,"voltage_ry":320.000,"voltage_yb":260.000,"voltage_br":420.000,"voltage_ln":430
+[Thu May 21 17:03:51 2026] Published successfully to /BZHEZISEWY/device/ZBDID7E8A7A49430C/msgs/Gateway/1/101
+
+[Thu May 21 17:06:07 2026] MQTT Connected Successfully
+
+[Thu May 21 17:06:07 2026] Forwarding stored messages...
+
+[Thu May 21 17:06:54 2026] MQTT Publish
+
+[Thu May 21 17:06:54 2026] Topic : /BZHEZISEWY/device/ZBDID7E8A7A49430C/msgs/Gateway/1/101
+
+[Thu May 21 17:06:54 2026] JSON  : {"timestamp":"1779363367000","customerid":"ZBCID00016","tenantid":"ZBTID0001","deviceid":"ZBDID7E8A7A49430C","datatype":"metadata","datamode":"monitoring","equipment":[{"id":"ZBEID0091","power":0.147,"powerfactor":1.000,"voltage":0.128,"voltage_ry":654.000,"voltage_yb":145.000,"voltage_br":323.000,"voltage_ln":223.000,"voltage_r":240.000,"voltage_y":213.000,"voltage_b":523.000,"current":142.000,"current_r":157.000,"current_y":673.000,"current_b":234.000,"frequency":50.000,"energy-eb":123.567,"energy-dg":176.968},{"id":"ZBEID0092","power":0.123,"powerfactor":1.000,"voltage":0.124,"voltage_ry":320.000,"voltage_yb":260.000,"voltage_br":420.000,"voltage_ln":430.000,"voltage_r":230.000,"voltage_y":540.000,"voltage_b":330.000,"current":202.000,"current_r":730.000,"current_y":367.000,"current_b":200.000,"frequency":50.000,"energy-eb":123.456,"energy-dg":0.830},{"id":"ZBEID0093","power":0.123,"powerfactor":1.000,"voltage":0.124,"voltage_ry":320.000,"voltage_yb":260.000,"voltage_br":420.000,"voltage_ln":430.0
+[Thu May 21 17:06:54 2026] Published successfully to /BZHEZISEWY/device/ZBDID7E8A7A49430C/msgs/Gateway/1/101
+
+[Thu May 21 17:10:05 2026] MQTT Publish
+
+[Thu May 21 17:10:05 2026] Topic : /BZHEZISEWY/device/ZBDID7E8A7A49430C/msgs/Gateway/1/101
+
+[Thu May 21 17:10:05 2026] JSON  : {"timestamp":"1779363564000","customerid":"ZBCID00016","tenantid":"ZBTID0001","deviceid":"ZBDID7E8A7A49430C","datatype":"metadata","datamode":"monitoring","equipment":[{"id":"ZBEID0091","power":0.147,"powerfactor":1.000,"voltage":0.128,"voltage_ry":654.000,"voltage_yb":145.000,"voltage_br":323.000,"voltage_ln":223.000,"voltage_r":240.000,"voltage_y":213.000,"voltage_b":523.000,"current":142.000,"current_r":157.000,"current_y":673.000,"current_b":234.000,"frequency":50.000,"energy-eb":123.567,"energy-dg":176.968},{"id":"ZBEID0092","power":0.123,"powerfactor":1.000,"voltage":0.124,"voltage_ry":320.000,"voltage_yb":260.000,"voltage_br":420.000,"voltage_ln":430.000,"voltage_r":230.000,"voltage_y":540.000,"voltage_b":330.000,"current":202.000,"current_r":730.000,"current_y":367.000,"current_b":200.000,"frequency":50.000,"energy-eb":123.456,"energy-dg":0.830},{"id":"ZBEID0093","power":0.123,"powerfactor":1.000,"voltage":0.124,"voltage_ry":320.000,"voltage_yb":260.000,"voltage_br":420.000,"voltage_ln":430.0
+[Thu May 21 17:10:05 2026] Published successfully to /BZHEZISEWY/device/ZBDID7E8A7A49430C/msgs/Gateway/1/101
+

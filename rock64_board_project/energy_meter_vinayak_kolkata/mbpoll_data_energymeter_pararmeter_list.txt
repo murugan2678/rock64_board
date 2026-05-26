@@ -1,0 +1,271 @@
+
+
+
+
+energy meter poll register 
+=============================
+
+
+Sno	IP		Port	Address		slave ID	FunctionCode	Quantity	Poll Time
+
+0	192.168.2.138	502	100		29		3		2		5
+1	192.168.2.138	502	116		29		3		2		5
+2	192.168.2.138	502	132		29		3		2		5
+3	192.168.2.138	502	148		29		3		2		5
+4	192.168.2.138	502	156		29		3		2		5
+5	192.168.2.138	502	158		29		3		2		5
+
+
+
+
+
+The following parameters need to read from TCP/IP and publish to BMS,
+
+    Paramters - Mnemonics - Register address
+    =========================================
+
+S.no	Pararmeter     	Mnemonics	Register address
+   
+1) 	Voltage		voltage 	40133
+2) 	Current		current		40149
+3) 	Power		power		40101
+4) 	Power factor	powerfactor	40117
+5) 	Frequency	frequency	40157
+6) 	Energy EB 	energy-eb		40159
+
+
+Register address oreder wise list 
+==================================
+
+S.no	Pararmeter     	Mnemonics	Register address
+
+1) 	Power		power 		40101
+2) 	Power factor	powerfactor 	40117
+3) 	Voltage		voltage		40133
+4) 	Current  	current		40149
+5) 	Frequency 	frequency 	40157
+6) 	Energy EB 	energy-eb 	40159
+
+
+
+  //  Slave id 29
+  uint16_t power;
+  uint16_t powerfactor;
+  uint16_t voltage;
+  uint16_t current;
+  uint16_t frequency;
+  uint16_t energy_eb;
+
+EnergyMeter_Data *enm = &enemt[slave_id];
+
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Register address oreder wise list  mbpoll
+==========================================
+
+
+1) Power - power - 40101
+============================
+
+zedbee@rock64:~/energy$ ========> mbpoll -m tcp 192.168.2.138 -p 502 -a 29  -r 101  -c 2
+
+mbpoll 1.0-0 - FieldTalk(tm) Modbus(R) Master Simulator
+Copyright © 2015-2019 Pascal JEAN, https://github.com/epsilonrt/mbpoll
+This program comes with ABSOLUTELY NO WARRANTY.
+This is free software, and you are welcome to redistribute it
+under certain conditions; type 'mbpoll -w' for details.
+
+Protocol configuration: Modbus TCP
+Slave configuration...: address = [29]
+                        start reference = 101, count = 2
+Communication.........: 192.168.2.138, port 502, t/o 1.00 s, poll rate 1000 ms
+Data type.............: 16-bit register, output (holding) register table
+
+-- Polling slave 29... Ctrl-C to stop)
+[101]: 	5984
+[102]: 	19400
+-- Polling slave 29... Ctrl-C to stop)
+[101]: 	3628
+[102]: 	19400
+-- Polling slave 29... Ctrl-C to stop)
+[101]: 	3924
+[102]: 	19400
+^C--- 192.168.2.138 poll statistics ---
+3 frames transmitted, 3 received, 0 errors, 0.0% frame loss
+
+everything was closed.
+Have a nice day !
+
+
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+2) Power factor - powerfactor - 40117
+=======================================
+
+
+zedbee@rock64:~/energy$ ========> mbpoll -m tcp 192.168.2.138 -p 502 -a 29  -r 117  -c 2
+
+mbpoll 1.0-0 - FieldTalk(tm) Modbus(R) Master Simulator
+Copyright © 2015-2019 Pascal JEAN, https://github.com/epsilonrt/mbpoll
+This program comes with ABSOLUTELY NO WARRANTY.
+This is free software, and you are welcome to redistribute it
+under certain conditions; type 'mbpoll -w' for details.
+
+Protocol configuration: Modbus TCP
+Slave configuration...: address = [29]
+                        start reference = 117, count = 2
+Communication.........: 192.168.2.138, port 502, t/o 1.00 s, poll rate 1000 ms
+Data type.............: 16-bit register, output (holding) register table
+
+-- Polling slave 29... Ctrl-C to stop)
+[117]: 	53642 (-11894)
+[118]: 	49004 (-16532)
+-- Polling slave 29... Ctrl-C to stop)
+[117]: 	59334 (-6202)
+[118]: 	49004 (-16532)
+-- Polling slave 29... Ctrl-C to stop)
+[117]: 	59641 (-5895)
+[118]: 	49004 (-16532)
+^C--- 192.168.2.138 poll statistics ---
+3 frames transmitted, 3 received, 0 errors, 0.0% frame loss
+
+everything was closed.
+Have a nice day !
+
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+3) Voltage - voltage - 40133
+================================
+
+
+zedbee@rock64:~/energy$ ========> mbpoll -m tcp 192.168.2.138 -p 502 -a 29  -r 133  -c 2
+
+mbpoll 1.0-0 - FieldTalk(tm) Modbus(R) Master Simulator
+Copyright © 2015-2019 Pascal JEAN, https://github.com/epsilonrt/mbpoll
+This program comes with ABSOLUTELY NO WARRANTY.
+This is free software, and you are welcome to redistribute it
+under certain conditions; type 'mbpoll -w' for details.
+
+Protocol configuration: Modbus TCP
+Slave configuration...: address = [29]
+                        start reference = 133, count = 2
+Communication.........: 192.168.2.138, port 502, t/o 1.00 s, poll rate 1000 ms
+Data type.............: 16-bit register, output (holding) register table
+
+-- Polling slave 29... Ctrl-C to stop)
+[133]: 	2408
+[134]: 	18621
+-- Polling slave 29... Ctrl-C to stop)
+[133]: 	65040 (-496)
+[134]: 	18620
+^C--- 192.168.2.138 poll statistics ---
+2 frames transmitted, 2 received, 0 errors, 0.0% frame loss
+
+everything was closed.
+Have a nice day !
+
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+4) Current - current - 40149
+================================
+
+
+zedbee@rock64:~/energy$ ========> mbpoll -m tcp 192.168.2.138 -p 502 -a 29  -r 149  -c 2
+
+mbpoll 1.0-0 - FieldTalk(tm) Modbus(R) Master Simulator
+Copyright © 2015-2019 Pascal JEAN, https://github.com/epsilonrt/mbpoll
+This program comes with ABSOLUTELY NO WARRANTY.
+This is free software, and you are welcome to redistribute it
+under certain conditions; type 'mbpoll -w' for details.
+
+Protocol configuration: Modbus TCP
+Slave configuration...: address = [29]
+                        start reference = 149, count = 2
+Communication.........: 192.168.2.138, port 502, t/o 1.00 s, poll rate 1000 ms
+Data type.............: 16-bit register, output (holding) register table
+
+-- Polling slave 29... Ctrl-C to stop)
+[149]: 	45467 (-20069)
+[150]: 	16936
+-- Polling slave 29... Ctrl-C to stop)
+[149]: 	47883 (-17653)
+[150]: 	16936
+-- Polling slave 29... Ctrl-C to stop)
+[149]: 	47185 (-18351)
+[150]: 	16936
+^C--- 192.168.2.138 poll statistics ---
+3 frames transmitted, 3 received, 0 errors, 0.0% frame loss
+
+everything was closed.
+Have a nice day !
+
+
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ 
+5) Frequency - frequency - 40157
+===================================
+ 
+ 
+zedbee@rock64:~/energy$ ========> mbpoll -m tcp 192.168.2.138 -p 502 -a 29  -r 157  -c 2
+
+mbpoll 1.0-0 - FieldTalk(tm) Modbus(R) Master Simulator
+Copyright © 2015-2019 Pascal JEAN, https://github.com/epsilonrt/mbpoll
+This program comes with ABSOLUTELY NO WARRANTY.
+This is free software, and you are welcome to redistribute it
+under certain conditions; type 'mbpoll -w' for details.
+
+Protocol configuration: Modbus TCP
+Slave configuration...: address = [29]
+                        start reference = 157, count = 2
+Communication.........: 192.168.2.138, port 502, t/o 1.00 s, poll rate 1000 ms
+Data type.............: 16-bit register, output (holding) register table
+
+-- Polling slave 29... Ctrl-C to stop)
+[157]: 	60759 (-4777)
+[158]: 	16968
+-- Polling slave 29... Ctrl-C to stop)
+[157]: 	59157 (-6379)
+[158]: 	16968
+-- Polling slave 29... Ctrl-C to stop)
+[157]: 	59963 (-5573)
+[158]: 	16968
+^C--- 192.168.2.138 poll statistics ---
+3 frames transmitted, 3 received, 0 errors, 0.0% frame loss
+
+everything was closed.
+Have a nice day !
+ 
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+6) Energy EB - energy-eb - 40159
+=====================================
+ 
+zedbee@rock64:~/energy$ ========> mbpoll -m tcp 192.168.2.138 -p 502 -a 29  -r 159  -c 2
+
+mbpoll 1.0-0 - FieldTalk(tm) Modbus(R) Master Simulator
+Copyright © 2015-2019 Pascal JEAN, https://github.com/epsilonrt/mbpoll
+This program comes with ABSOLUTELY NO WARRANTY.
+This is free software, and you are welcome to redistribute it
+under certain conditions; type 'mbpoll -w' for details.
+
+Protocol configuration: Modbus TCP
+Slave configuration...: address = [29]
+                        start reference = 159, count = 2
+Communication.........: 192.168.2.138, port 502, t/o 1.00 s, poll rate 1000 ms
+Data type.............: 16-bit register, output (holding) register table
+
+-- Polling slave 29... Ctrl-C to stop)
+[159]: 	29572
+[160]: 	20186
+-- Polling slave 29... Ctrl-C to stop)
+[159]: 	29629
+[160]: 	20186
+-- Polling slave 29... Ctrl-C to stop)
+[159]: 	29686
+[160]: 	20186
+^C--- 192.168.2.138 poll statistics ---
+3 frames transmitted, 3 received, 0 errors, 0.0% frame loss
+
+everything was closed.
+Have a nice day !
+zedbee@rock64:~/energy$ 

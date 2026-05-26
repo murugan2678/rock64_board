@@ -1,0 +1,350 @@
+							flow meter for kolkata site vinyaga project
+						   ======================================================
+
+
+
+
+mbpoll	PARAMETER							MODBUS REGISTER			DATA TYPE		ACCESS
+
+1. 	Mass flow on process condition					2007				Floating		READ
+2.	Corr. Density / Density @15  deg C/29.5 Deg C Selectable	2015				Floating		READ
+3.	Temperature on process condition				2017				Floating		READ
+4.	Reset All Totalizer						2609				Floating		READ
+
+========================================================================================================================================================================================================
+
+
+converstion
+=============
+
+
+  Density     : 65535
+  Density     : 24744
+
+
+// =================  This correct converstion for flow meter float cdab ============ 
+
+float float_cdab(uint16_t r1, uint16_t r2)
+{
+    uint32_t temp = ((uint32_t)r2 << 16) | r1;
+    float f;
+    memcpy(&f, &temp, 4);
+    return f;
+}
+
+
+printf("   Density     : %d\n", regs[0]);
+printf("   Density     : %d\n", regs[1]);
+
+float density = float_cdab(regs[0], regs[1]);
+printf("   Density float value : %.3f\n", density);
+
+printf("CDAB : %.3f\n", float_cdab(regs[0], regs[1]));
+
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+
+i want sent this float value in bms
+ 
+Mass Flow float value ===>0.000
+Density float value ===> 0.911
+Temperature float value ===> 33.712
+all total float value ===> 261995.578
+
+
+
+
+slave id : 201
+=================
+
+
+1.	mbpoll -m tcp 192.168.2.138 -p 502 -a 201 -r 2008 -c 2
+
+
+zedbee@rock64:~$ ========> mbpoll -m tcp 192.168.2.138 -p 502 -a 201 -r 2008 -c 2
+
+mbpoll 1.0-0 - FieldTalk(tm) Modbus(R) Master Simulator
+Copyright © 2015-2019 Pascal JEAN, https://github.com/epsilonrt/mbpoll
+This program comes with ABSOLUTELY NO WARRANTY.
+This is free software, and you are welcome to redistribute it
+under certain conditions; type 'mbpoll -w' for details.
+
+Protocol configuration: Modbus TCP
+Slave configuration...: address = [201]
+                        start reference = 2008, count = 2
+Communication.........: 192.168.2.138, port 502, t/o 1.00 s, poll rate 1000 ms
+Data type.............: 16-bit register, output (holding) register table
+
+-- Polling slave 201... Ctrl-C to stop)
+[2008]: 	65535 (-1)
+[2009]: 	19539
+-- Polling slave 201... Ctrl-C to stop)
+[2008]: 	65535 (-1)
+[2009]: 	15247
+-- Polling slave 201... Ctrl-C to stop)
+[2008]: 	65535 (-1)
+[2009]: 	40310 (-25226)
+-- Polling slave 201... Ctrl-C to stop)
+[2008]: 	65535 (-1)
+[2009]: 	44573 (-20963)
+-- Polling slave 201... Ctrl-C to stop)
+[2008]: 	65535 (-1)
+[2009]: 	44605 (-20931)
+-- Polling slave 201... Ctrl-C to stop)
+[2008]: 	65535 (-1)
+[2009]: 	57708 (-7828)
+
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+
+slave id : 201
+=================
+
+2.	mbpoll -m tcp 192.168.2.138 -p 502 -a 201 -r 2016 -c 2
+
+
+zedbee@rock64:~$ ========> mbpoll -m tcp 192.168.2.138 -p 502 -a 201 -r 2016 -c 2
+
+mbpoll 1.0-0 - FieldTalk(tm) Modbus(R) Master Simulator
+Copyright © 2015-2019 Pascal JEAN, https://github.com/epsilonrt/mbpoll
+This program comes with ABSOLUTELY NO WARRANTY.
+This is free software, and you are welcome to redistribute it
+under certain conditions; type 'mbpoll -w' for details.
+
+Protocol configuration: Modbus TCP
+Slave configuration...: address = [201]
+                        start reference = 2016, count = 2
+Communication.........: 192.168.2.138, port 502, t/o 1.00 s, poll rate 1000 ms
+Data type.............: 16-bit register, output (holding) register table
+
+-- Polling slave 201... Ctrl-C to stop)
+[2016]: 	65535 (-1)
+[2017]: 	65248 (-288)
+-- Polling slave 201... Ctrl-C to stop)
+[2016]: 	65535 (-1)
+[2017]: 	2616
+-- Polling slave 201... Ctrl-C to stop)
+[2016]: 	65535 (-1)
+[2017]: 	65248 (-288)
+-- Polling slave 201... Ctrl-C to stop)
+[2016]: 	65535 (-1)
+[2017]: 	65248 (-288)
+
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+slave id : 201
+=================
+
+3.	mbpoll -m tcp 192.168.2.138 -p 502 -a 201 -r 2018 -c 2
+
+zedbee@rock64:~$ ========> mbpoll -m tcp 192.168.2.138 -p 502 -a 201 -r 2018 -c 2
+
+mbpoll 1.0-0 - FieldTalk(tm) Modbus(R) Master Simulator
+Copyright © 2015-2019 Pascal JEAN, https://github.com/epsilonrt/mbpoll
+This program comes with ABSOLUTELY NO WARRANTY.
+This is free software, and you are welcome to redistribute it
+under certain conditions; type 'mbpoll -w' for details.
+
+Protocol configuration: Modbus TCP
+Slave configuration...: address = [201]
+                        start reference = 2018, count = 2
+Communication.........: 192.168.2.138, port 502, t/o 1.00 s, poll rate 1000 ms
+Data type.............: 16-bit register, output (holding) register table
+
+-- Polling slave 201... Ctrl-C to stop)
+[2018]: 	65535 (-1)
+[2019]: 	18419
+-- Polling slave 201... Ctrl-C to stop)
+[2018]: 	65535 (-1)
+[2019]: 	29224
+-- Polling slave 201... Ctrl-C to stop)
+[2018]: 	65535 (-1)
+[2019]: 	32350
+^C--- 192.168.2.138 poll statistics ---
+3 frames transmitted, 3 received, 0 errors, 0.0% frame loss
+
+everything was closed.
+Have a nice day !
+
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+slave id : 201
+=================
+
+4.	mbpoll -m tcp 192.168.2.138 -p 502 -a 201 -r 2010 -c 2
+
+zedbee@rock64:~$  ========> mbpoll -m tcp 192.168.2.138 -p 502 -a 201 -r 2010 -c 2
+
+mbpoll 1.0-0 - FieldTalk(tm) Modbus(R) Master Simulator
+Copyright © 2015-2019 Pascal JEAN, https://github.com/epsilonrt/mbpoll
+This program comes with ABSOLUTELY NO WARRANTY.
+This is free software, and you are welcome to redistribute it
+under certain conditions; type 'mbpoll -w' for details.
+
+Protocol configuration: Modbus TCP
+Slave configuration...: address = [201]
+                        start reference = 2010, count = 2
+Communication.........: 192.168.2.138, port 502, t/o 1.00 s, poll rate 1000 ms
+Data type.............: 16-bit register, output (holding) register table
+
+-- Polling slave 201... Ctrl-C to stop)
+[2010]: 	65535 (-1)
+[2011]: 	3041
+-- Polling slave 201... Ctrl-C to stop)
+[2010]: 	65535 (-1)
+[2011]: 	56432 (-9104)
+-- Polling slave 201... Ctrl-C to stop)
+[2010]: 	65535 (-1)
+[2011]: 	32255
+^C--- 192.168.2.138 poll statistics ---
+3 frames transmitted, 3 received, 0 errors, 0.0% frame loss
+
+everything was closed.
+Have a nice day !
+
+
+========================================================================================================================================================================================================
+
+
+slave id : 202
+=================
+
+1.
+
+zedbee@rock64:~$ ========> mbpoll -m tcp 192.168.2.138 -p 502 -a 202 -r 2008 -c 2
+
+mbpoll 1.0-0 - FieldTalk(tm) Modbus(R) Master Simulator
+Copyright © 2015-2019 Pascal JEAN, https://github.com/epsilonrt/mbpoll
+This program comes with ABSOLUTELY NO WARRANTY.
+This is free software, and you are welcome to redistribute it
+under certain conditions; type 'mbpoll -w' for details.
+
+Protocol configuration: Modbus TCP
+Slave configuration...: address = [202]
+                        start reference = 2008, count = 2
+Communication.........: 192.168.2.138, port 502, t/o 1.00 s, poll rate 1000 ms
+Data type.............: 16-bit register, output (holding) register table
+
+-- Polling slave 202... Ctrl-C to stop)
+[2008]: 	65535 (-1)
+[2009]: 	0
+-- Polling slave 202... Ctrl-C to stop)
+[2008]: 	65535 (-1)
+[2009]: 	0
+-- Polling slave 202... Ctrl-C to stop)
+[2008]: 	65535 (-1)
+[2009]: 	0
+^C--- 192.168.2.138 poll statistics ---
+3 frames transmitted, 3 received, 0 errors, 0.0% frame loss
+
+everything was closed.
+Have a nice day !
+
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+slave id : 202
+=================
+
+2. 
+
+zedbee@rock64:~$ ========> mbpoll -m tcp 192.168.2.138 -p 502 -a 202 -r 2016 -c 2
+
+mbpoll 1.0-0 - FieldTalk(tm) Modbus(R) Master Simulator
+Copyright © 2015-2019 Pascal JEAN, https://github.com/epsilonrt/mbpoll
+This program comes with ABSOLUTELY NO WARRANTY.
+This is free software, and you are welcome to redistribute it
+under certain conditions; type 'mbpoll -w' for details.
+
+Protocol configuration: Modbus TCP
+Slave configuration...: address = [202]
+                        start reference = 2016, count = 2
+Communication.........: 192.168.2.138, port 502, t/o 1.00 s, poll rate 1000 ms
+Data type.............: 16-bit register, output (holding) register table
+
+-- Polling slave 202... Ctrl-C to stop)
+[2016]: 	65535 (-1)
+[2017]: 	2080
+-- Polling slave 202... Ctrl-C to stop)
+[2016]: 	65535 (-1)
+[2017]: 	61824 (-3712)
+-- Polling slave 202... Ctrl-C to stop)
+[2016]: 	65535 (-1)
+[2017]: 	61824 (-3712)
+-- Polling slave 202... Ctrl-C to stop)
+[2016]: 	65535 (-1)
+[2017]: 	64720 (-816)
+^C--- 192.168.2.138 poll statistics ---
+4 frames transmitted, 4 received, 0 errors, 0.0% frame loss
+
+everything was closed.
+Have a nice day !
+
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+slave id : 202
+================
+
+
+3.
+
+zedbee@rock64:~$ ========> mbpoll -m tcp 192.168.2.138 -p 502 -a 202 -r 2018 -c 2
+
+mbpoll 1.0-0 - FieldTalk(tm) Modbus(R) Master Simulator
+Copyright © 2015-2019 Pascal JEAN, https://github.com/epsilonrt/mbpoll
+This program comes with ABSOLUTELY NO WARRANTY.
+This is free software, and you are welcome to redistribute it
+under certain conditions; type 'mbpoll -w' for details.
+
+Protocol configuration: Modbus TCP
+Slave configuration...: address = [202]
+                        start reference = 2018, count = 2
+Communication.........: 192.168.2.138, port 502, t/o 1.00 s, poll rate 1000 ms
+Data type.............: 16-bit register, output (holding) register table
+
+-- Polling slave 202... Ctrl-C to stop)
+[2018]: 	65535 (-1)
+[2019]: 	18190
+-- Polling slave 202... Ctrl-C to stop)
+[2018]: 	65535 (-1)
+[2019]: 	18664
+^C--- 192.168.2.138 poll statistics ---
+2 frames transmitted, 2 received, 0 errors, 0.0% frame loss
+
+everything was closed.
+Have a nice day !
+
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+slave id : 202
+=================
+
+4.
+
+zedbee@rock64:~$ ========> mbpoll -m tcp 192.168.2.138 -p 502 -a 202 -r 2010 -c 2
+
+mbpoll 1.0-0 - FieldTalk(tm) Modbus(R) Master Simulator
+Copyright © 2015-2019 Pascal JEAN, https://github.com/epsilonrt/mbpoll
+This program comes with ABSOLUTELY NO WARRANTY.
+This is free software, and you are welcome to redistribute it
+under certain conditions; type 'mbpoll -w' for details.
+
+Protocol configuration: Modbus TCP
+Slave configuration...: address = [202]
+                        start reference = 2010, count = 2
+Communication.........: 192.168.2.138, port 502, t/o 1.00 s, poll rate 1000 ms
+Data type.............: 16-bit register, output (holding) register table
+
+-- Polling slave 202... Ctrl-C to stop)
+[2010]: 	65535 (-1)
+[2011]: 	0
+-- Polling slave 202... Ctrl-C to stop)
+[2010]: 	65535 (-1)
+[2011]: 	0
+^C--- 192.168.2.138 poll statistics ---
+2 frames transmitted, 2 received, 0 errors, 0.0% frame loss
+
+everything was closed.
+Have a nice day !
+
+
+========================================================================================================================================================================================================

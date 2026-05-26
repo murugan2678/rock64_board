@@ -1,0 +1,1 @@
+1764742618|/BZHEZISEWY/device/ZBDID02BA2CA259E4/msgs/Gateway/1/104|{"timestamp":"1764742618000","customerid":"ZBCID00012","tenantid":"ZBTID0001","deviceid":"ZBDID02BA2CA259E4","datatype":"metadata","datamode":"health","Device":[{"code":401},{"code":1202}]}

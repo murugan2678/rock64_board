@@ -1,0 +1,43 @@
+
+												
+												BSL Bangalore site
+
+
+Bangalore net zero belimo_iaq, energy_meter, flow meter
+
+BSL Bangalore site
+
+
+Rock board
+
+IP = 192.168.0.166
+
+MAC ID = 32:62:1C:17:78:6C
+
+tunnel port : 8212
+
+
+
+
+
+
+
+pusr 
+
+default pusr ip =======> 10.10.100.254
+
+
+
+serial port and 
+
+
+
+pusr ip and mac id
+
+192.168.0.200		D4:AD:20:CF:9A:A0
+192.168.0.201		D4:AD:20:CF:9D:84
+192.168.0.202		D4:AD:20:CF:9B:30
+192.168.0.203		D4:AD:20:D6:C7:B8
+192.168.0.204		D4:AD:20:D6:CF:C4
+192.168.0.205		D4:AD:20:D6:C8:1C
+192.168.0.206		D4:AD:20:CF:A0:60

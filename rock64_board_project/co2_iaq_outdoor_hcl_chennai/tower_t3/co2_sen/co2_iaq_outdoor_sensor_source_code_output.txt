@@ -1,0 +1,250 @@
+
+
+									hcl cehnnai site co2 iaq outdoor sensor source code output							
+								     =================================================================									  
+											
+co2 tower 3 source code
+===========================
+
+
+
+
+murugan@linux:~$ ========> ssh -L 8101:localhost:8101 tunnel@gway.zedbee.in
+
+tunnel@gway.zedbee.in's password: 
+
+tunnel password ========> 5Zmv8fEJhM~^L#eHPx
+
+
+
+Welcome to Ubuntu 20.04.4 LTS (GNU/Linux 5.4.0-205-generic x86_64)
+
+ * Documentation:  https://help.ubuntu.com
+ * Management:     https://landscape.canonical.com
+ * Support:        https://ubuntu.com/advantage
+
+  System information as of Tue May 26 05:38:01 UTC 2026
+
+  System load:  0.0               Users logged in:       1
+  Usage of /:   38.7% of 9.51GB   IPv4 address for eth0: 165.22.77.142
+  Memory usage: 80%               IPv4 address for eth0: 10.19.0.5
+  Swap usage:   0%                IPv4 address for eth1: 10.114.0.2
+  Processes:    203
+
+81 updates can be applied immediately.
+To see these additional updates run: apt list --upgradable
+
+Ubuntu comes with ABSOLUTELY NO WARRANTY, to the extent permitted by
+applicable law.
+
+New release '22.04.5 LTS' available.
+Run 'do-release-upgrade' to upgrade to it.
+
+
+*** System restart required ***
+Last login: Tue May 26 04:52:26 2026 from 27.4.237.106
+
+
+tunnel@ubuntu-s-1vcpu-512mb-10gb-fra1-01:~$ 
+tunnel@ubuntu-s-1vcpu-512mb-10gb-fra1-01:~$ ========> ssh zedbee@localhost -p8101
+
+zedbee@localhost's password: 
+
+    _             _    _           
+   /_\  _ _ _ __ | |__(_)__ _ _ _  
+  / _ \| '_| '  \| '_ \ / _` | ' \ 
+ /_/ \_\_| |_|_|_|_.__/_\__,_|_||_|
+                                   
+ v25.11.2 for Rock 64 running Armbian Linux 6.12.58-current-rockchip64
+
+ Packages:     Debian rolling (bookworm)
+ Support:      DIY (community maintained)
+ IPv4:         (LAN) 10.9.3.243 (WAN) 115.247.87.134 
+
+ Performance:  
+
+ Load:         36%           	 Uptime:       1 week, 3 days, 19 hours, 2 minutes	
+ Memory usage: 11% of 1.93G  	
+ CPU temp:     44°C           	 Usage of /:   2% of 111G   	
+
+ Tips:
+
+ What’s new in Armbian v26.2? https://tinyurl.com/4a4ktj3u
+
+ Commands: 
+
+ Configuration : armbian-config
+ Monitoring    : htop
+
+Last login: Tue May 26 09:56:01 2026 from ::1
+
+
+
+
+zedbee@rock64:~$ ========> ls
+
+co2_sen  device  device_health_error  HCL_chennai_BTU_meter  log  pine_device_health  service  start.sh
+
+
+zedbee@rock64:~$ ========> cd co2_sen/
+
+zedbee@rock64:~/co2_sen$ ========> ls
+
+boodskap.c  boodskap.o    co2_client.h  config.c  config.o        data.h     jsonify.c  jsonify.o  main.o    mqtt.c  mqtt.o    server.c  server.o
+boodskap.h  co2_client.c  co2_client.o  config.h  configurations  error.bin  jsonify.h  main.c     Makefile  mqtt.h  renu_sen  server.h
+
+zedbee@rock64:~/co2_sen$ ========> sudo make clean 
+[sudo] password for zedbee: 
+rm -f main.o config.o server.o co2_client.o mqtt.o jsonify.o boodskap.o renu_sen
+
+
+zedbee@rock64:~/co2_sen$ ========> sudo make
+
+gcc -Wall -g -I. -c main.c -o main.o
+gcc -Wall -g -I. -c config.c -o config.o
+gcc -Wall -g -I. -c server.c -o server.o
+gcc -Wall -g -I. -c co2_client.c -o co2_client.o
+co2_client.c: In function ‘co2_client_thread’:
+co2_client.c:10:9: warning: unused variable ‘ppm’ [-Wunused-variable]
+   10 |   float ppm;
+      |         ^~~
+gcc -Wall -g -I. -c mqtt.c -o mqtt.o
+gcc -Wall -g -I. -c jsonify.c -o jsonify.o
+gcc -Wall -g -I. -c boodskap.c -o boodskap.o
+gcc main.o config.o server.o co2_client.o mqtt.o jsonify.o boodskap.o -o renu_sen -lmodbus -lpaho-mqtt3c -lcjson -pthread -lm
+
+
+zedbee@rock64:~/co2_sen$ ========> sudo ./renu_sen 
+total devices : 4
+
+
+MQTT thread started
+Connected to client device 1
+Connected to client device 2
+Connected to client device 3
+Connected to client device 4
+Co2  device1 : raw 0 = 824, Co2  0 = 402.44
+Pm2 device1 : raw 1 = 0, Pm2 1 = 0.00
+Pm10 device1 : raw 2 = 0, Pm10 2 = 0.00
+Some device1 : raw 3 = 0, Some 3 = 0.00
+Temp device1 : raw 4 = 2227, Temp 4 = 2719.17
+RH device1 : raw 5 = 2256, RH 5 = 55.09
+
+
+Co2  device2 : raw 6 = 9070, Co2  6 = 0.00
+Pm2 device2 : raw 7 = 33, Pm2 7 = 33.00
+Pm10 device2 : raw 8 = 38, Pm10 8 = 38.00
+Some device2 : raw 9 = 0, Some 9 = 0.00
+Temp device2 : raw 10 = 0, Temp 10 = 0.00
+RH device2 : raw 11 = 0, RH 11 = 0.00
+
+
+Co2  device3 : raw 10 = 938, Co2  10 = 458.12
+Pm2 device3 : raw 11 = 0, Pm2 11 = 0.00
+Pm10 device3 : raw 12 = 0, Pm10 12 = 0.00
+Some device3 : raw 13 = 0, Some 13 = 0.00
+Temp device3 : raw 14 = 1802, Temp 14 = 2200.24
+RH device3 : raw 15 = 2412, RH 15 = 58.90
+
+
+MQTT connection success
+Attempting to forward stored messages
+
+************ No stored messages to forward (file does not exist)*************
+
+MQTT connection successful
+MQTT thread loop iteration
+Attempting to forward stored messages
+
+************ No stored messages to forward (file does not exist)*************
+
+main.c mqtt send data buffer reg[0] = 402
+main.c mqtt send data buffer reg[1] = 0
+main.c mqtt send data buffer reg[2] = 0
+main.c mqtt send data buffer reg[3] = 0
+main.c mqtt send data buffer reg[4] = 2719
+main.c mqtt send data buffer reg[5] = 55
+main.c mqtt send data buffer reg[6] = 0
+main.c mqtt send data buffer reg[7] = 33
+main.c mqtt send data buffer reg[8] = 38
+main.c mqtt send data buffer reg[9] = 0
+main.c mqtt send data buffer reg[10] = 458
+main.c mqtt send data buffer reg[11] = 0
+main.c mqtt send data buffer reg[12] = 0
+main.c mqtt send data buffer reg[13] = 0
+main.c mqtt send data buffer reg[14] = 2200
+main.c mqtt send data buffer reg[15] = 58
+main.c mqtt send data buffer reg[16] = 0
+main.c mqtt send data buffer reg[17] = 0
+main.c mqtt send data buffer reg[18] = 0
+main.c mqtt send data buffer reg[19] = 0
+main.c mqtt send data buffer reg[20] = 0
+main.c mqtt send data buffer reg[21] = 0
+main.c mqtt send data buffer reg[22] = 0
+main.c mqtt send data buffer reg[23] = 0
+main.c mqtt send data buffer reg[24] = 0
+main.c mqtt send data buffer reg[25] = 0
+main.c mqtt send data buffer reg[26] = 0
+main.c mqtt send data buffer reg[27] = 0
+main.c mqtt send data buffer reg[28] = 0
+main.c mqtt send data buffer reg[29] = 0
+debug ---> B_sensor: id=0 (ZBEID1727), carbonDioxide=402, temperature=27.19, humidity=55, pressure2TempFive=33, pressure10Temp=38
+
+
+debug ---> B_sensor: id=1 (ZBEID1728), carbonDioxide=402, temperature=27.19, humidity=55, pressure2TempFive=33, pressure10Temp=38
+debug ---> B_sensor: id=2 (ZBEID1729), carbonDioxide=458, temperature=22.00, humidity=58, pressure2TempFive=0, pressure10Temp=0
+
+
+debug ---> B_sensor: id=3 (ZBEID1730), carbonDioxide=458, temperature=22.00, humidity=58, pressure2TempFive=0, pressure10Temp=0
+Published to topic '/BZHEZISEWY/device/ZBDID5ECBCDB9A9E0/msgs/Gateway/1/101': {"timestamp":"1779773672000","customerid":"ZBCID00016","tenantid":"ZBTID0001","deviceid":"ZBDID5ECBCDB9A9E0","datatype":"metadata","datamode":"monitoring","equipment":[{"id":"ZBEID1727","temperature":"27.19","hum":"55"},{"id":"ZBEID1728","cotwo":"402","pmtwofive":"33","pmten":"38"},{"id":"ZBEID1729","temperature":"22.00","hum":"58"},{"id":"ZBEID1730","cotwo":"458","pmtwofive":"0","pmten":"0"}]}
+CO2 Modbus read failed for device rc :-1
+CO2 Modbus read failed for device rc :-1
+CO2 Modbus read failed for device rc :-1
+CO2 Modbus read failed for device rc :-1
+Co2  device4 : raw 16 = 9070, Co2  16 = 0.00
+Pm2 device4 : raw 17 = 30, Pm2 17 = 30.00
+Pm10 device4 : raw 18 = 33, Pm10 18 = 33.00
+Some device4 : raw 19 = 0, Some 19 = 0.00
+Temp device4 : raw 20 = 0, Temp 20 = 0.00
+RH device4 : raw 21 = 0, RH 21 = 0.00
+
+
+Connection lost: unknown
+Co2  device1 : raw 0 = 827, Co2  0 = 403.91
+Pm2 device1 : raw 1 = 0, Pm2 1 = 0.00
+Pm10 device1 : raw 2 = 0, Pm10 2 = 0.00
+Some device1 : raw 3 = 0, Some 3 = 0.00
+Temp device1 : raw 4 = 2230, Temp 4 = 2722.83
+RH device1 : raw 5 = 2254, RH 5 = 55.04
+
+
+Co2  device2 : raw 6 = 9070, Co2  6 = 0.00
+Pm2 device2 : raw 7 = 33, Pm2 7 = 33.00
+Pm10 device2 : raw 8 = 38, Pm10 8 = 38.00
+Some device2 : raw 9 = 0, Some 9 = 0.00
+Temp device2 : raw 10 = 0, Temp 10 = 0.00
+RH device2 : raw 11 = 0, RH 11 = 0.00
+
+
+Co2  device3 : raw 10 = 935, Co2  10 = 456.65
+Pm2 device3 : raw 11 = 0, Pm2 11 = 0.00
+Pm10 device3 : raw 12 = 0, Pm10 12 = 0.00
+Some device3 : raw 13 = 0, Some 13 = 0.00
+Temp device3 : raw 14 = 1805, Temp 14 = 2203.91
+RH device3 : raw 15 = 2416, RH 15 = 59.00
+
+
+CO2 Modbus read failed for device rc :-1
+Co2  device4 : raw 16 = 9070, Co2  16 = 0.00
+Pm2 device4 : raw 17 = 30, Pm2 17 = 30.00
+Pm10 device4 : raw 18 = 33, Pm10 18 = 33.00
+Some device4 : raw 19 = 0, Some 19 = 0.00
+Temp device4 : raw 20 = 0, Temp 20 = 0.00
+RH device4 : raw 21 = 0, RH 21 = 0.00
+
+
+^Z
+[1]+  Stopped                 sudo ./renu_sen
+
+zedbee@rock64:~/co2_sen$ 
+

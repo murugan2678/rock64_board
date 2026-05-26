@@ -1,0 +1,9 @@
+#ifndef FLOW_METER_DATA_READ_H
+#define FLOW_METER_DATA_READ_H
+
+#include "config.h"
+
+int read_flowmeter_registers(const DeviceInfo *dev, uint16_t *regs, int max_regs);
+
+#endif
+

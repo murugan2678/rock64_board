@@ -1,0 +1,58 @@
+#ifndef  CONFIG_H
+#define CONFIG_H
+
+
+#include <unistd.h>
+#include <stdio.h>
+#include <stdlib.h>
+#include <stdint.h>
+#include <errno.h>
+#include <string.h>
+#include <pthread.h>
+#include <time.h>
+#include <modbus/modbus.h>
+
+#define MAX_DEVICES 16
+#define MAX_REGS    32
+#define MAX_COLS 8
+#define MAX_LINE_SIZE 512
+
+#define DEVICE_PATH "/home/zedbee/flow_meter/configuration/device.csv"
+
+
+typedef struct
+{
+  int id;
+  char *ip;
+  int port;
+  int slave_id;
+  int function_code;	// 2 or 3
+  int start_address;	// Important for Flow meter
+  int quantity;
+} DeviceInfo;
+
+
+extern DeviceInfo devices[MAX_DEVICES];
+extern int total_devices;
+
+
+int read_devices(void);
+
+//	=================== Flow Meter Structure =====================
+
+typedef struct 
+{
+
+  //  Slave id 201 and 202
+  uint16_t mass_flow;
+  uint16_t density;
+  uint16_t temp;
+  uint16_t reset_allToltal; 
+} FlowMeter_Data;
+
+extern FlowMeter_Data flow[MAX_DEVICES];
+extern int flow_count;
+
+extern pthread_mutex_t data_mutex;
+
+#endif

@@ -1,0 +1,118 @@
+
+
+Sub-energymeter
+
+datasheet
+
+Elmeasue_LG64XX_Modbus_register_address_User_Manual
+
+
+S.no	parameter		MNEMONICS		Read/Write
+
+1	Power			power			Read
+2	Voltage			voltage			Read
+3	Current			current			Read
+4	Power factor		powerfactor		Read
+5	Frequency		frequency		Read
+6	Energy-EB		energy-eb		Read
+7	Energy-DG		energy-dg		Read
+8	Contactor		contactor		Read/Write
+9	Voltage L1 (R)		voltage_r		Read
+10	Voltage L2 (Y)		voltage_y		Read
+11	Voltage L3 (B)		voltage_b		Read
+12	Voltage L-N Avg		voltage_In		Read
+13	Voltage (RY) :		voltage_ry		Read
+14	Voltage (YB) :		voltage_yb		Read
+15	Voltage (BR) :		voltage_br		Read
+16	Current R Ph :		current_r		Read
+17	Current Y Ph :		current_y		Read
+18	Current B Ph :		current_b		Read
+
+
+
+s.no	Address			Data Type			Parameter
+
+1. 	40101			float				Watts Total			===>	Power
+2.	40133			float				VLL average			===>	Voltage
+3.	40149			float				Avg Current			===>	Current
+4. 	40117			float				PF Ave. (Instantaneous) 	===> 	Power factor
+5. 	40157			float				Frequency			===>	Frequency
+6. 	400159			float				Wh received			===>    Energy-EB
+7. 	400167			float				Wh Delivered			===>	Energy-DG
+8. 	40143			float				V R phase			===>	Voltage L1 (R)
+9. 	40145			float				V Y phase			===>	Voltage L2 (Y)
+10. 	40147			float				V B phase			===>	Voltage L3 (B)
+11. 	40141			float				VLN average			===>	Voltage L-N Avg
+12. 	40135			float				Vry phase			===>	Voltage (RY)
+13. 	40137			float				Vyb phase			===>	Voltage (YB)
+14. 	40139			float				Vbr phase			===>	Voltage (BR)
+15. 	40151			float				Current R phase			===>	Current R Ph
+16. 	40153			float				Current Y phase			===>	Current Y Ph
+17.	40155			float				Current B phase			===>	Current B Ph
+
+
+
+Address order vise		Data Type			Parameter
+
+1.	40101			float				Watts Total			===>	Power
+2.	40117			float				PF Ave. (Instantaneous) 	===> 	Power factor
+3.	40133			float				VLL average			===>	Voltage
+4.	40135			float				Vry phase			===>	Voltage (RY)
+5.	40137			float				Vyb phase			===>	Voltage (YB)
+6.	40139			float				Vbr phase			===>	Voltage (BR)
+7.	40141			float				VLN average			===>	Voltage L-N Avg
+8.	40143			float				V R phase			===>	Voltage L1 (R)
+9.	40145			float				V Y phase			===>	Voltage L2 (Y)
+10.	40147			float				V B phase			===>	Voltage L3 (B)
+11.	40149			float				Avg Current			===>	Current
+12.	40151			float				Current R phase			===>	Current R Ph
+13.	40153			float				Current Y phase			===>	Current Y Ph
+14.	40155			float				Current B phase			===>	Current B Ph
+15.	40157			float				Frequency			===>	Frequency
+16.	400159			float				Wh received			===>    Energy-EB
+17.	400167			float				Wh Delivered			===>	Energy-DG
+
+
+
+
+
+in Bms send value float
+
+take 2 register convert for =======> CDAB
+
+
+
+pthread_mutex_lock(&data_mutex);
+
+int idx = dev->slave_id;
+
+if (idx >= 1 && idx <= 8)
+{
+    EnergyMeter_Data *enm = &enemt[idx];
+
+    enm->power         = float_cdab(regs[0],  regs[1]);     // 100
+    enm->powerfactor   = float_cdab(regs[16], regs[17]) * -1; // 116
+
+    enm->voltage       = float_cdab(regs[32], regs[33]); // 132
+    enm->voltage_ry    = float_cdab(regs[34], regs[35]); // 134
+    enm->voltage_yb    = float_cdab(regs[36], regs[37]); // 136
+    enm->voltage_br    = float_cdab(regs[38], regs[39]); // 138
+    enm->voltage_in    = float_cdab(regs[40], regs[41]); // 140
+
+    enm->voltage_r     = float_cdab(regs[42], regs[43]); // 142
+    enm->voltage_y     = float_cdab(regs[44], regs[45]); // 144
+    enm->voltage_b     = float_cdab(regs[46], regs[47]); // 146
+
+    enm->current       = float_cdab(regs[48], regs[49]); // 148
+    enm->current_r     = float_cdab(regs[50], regs[51]); // 150
+    enm->current_y     = float_cdab(regs[52], regs[53]); // 152
+    enm->current_b     = float_cdab(regs[54], regs[55]); // 154
+
+    enm->frequency     = float_cdab(regs[56], regs[57]); // 156
+
+    enm->energy_eb     = float_cdab(regs[58], regs[59]); // 158
+    enm->energy_dg     = float_cdab(regs[66], regs[67]); // 166
+}
+
+pthread_mutex_unlock(&data_mutex);
+

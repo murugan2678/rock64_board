@@ -1,0 +1,224 @@
+
+
+										Energy meter source program output
+									      ======================================
+
+
+zedbee@rock64:~$ =======> ls
+device  device_health_error  energy  energy_meter_source  flow_meter  flow_meter_source  log  pine_device_health  service  vfd  vfd_source
+
+
+
+zedbee@rock64:~/energy_meter_source$ =======> ls
+boodskap.c  boodskap.h  config.c  config.h  configuration  device.csv  energy_meter_data_read.c  energy_meter_data_read.h  energymeter_reader  jsonify.c  jsonify.h  main.c  Makefile  mqtt.c  mqtt.h
+
+
+
+zedbee@rock64:~/energy_meter_source$ =======> sudo make clean 
+rm -f energymeter_reader
+
+
+zedbee@rock64:~/energy_meter_source$ =======> sudo make
+gcc -o energymeter_reader main.c config.c mqtt.c jsonify.c boodskap.c energy_meter_data_read.c -Wall -lmodbus -lpthread -lcjson -lpaho-mqtt3c
+
+
+
+zedbee@rock64:~/energy_meter_source$ =======> sudo ./energymeter_reader 
+
+=======================================
+   Energy meter Modbus Reader (Console Mode)
+   Started: 17:17:56
+=======================================
+
+Total flow meter Devices loaded: 6
+
+Flow meter 0  | IP: 192.168.2.138   | Slave: 29  | Addr: 100  | FC: 3 | Qty: 2
+Flow meter 1  | IP: 192.168.2.138   | Slave: 29  | Addr: 116  | FC: 3 | Qty: 2
+Flow meter 2  | IP: 192.168.2.138   | Slave: 29  | Addr: 132  | FC: 3 | Qty: 2
+Flow meter 3  | IP: 192.168.2.138   | Slave: 29  | Addr: 148  | FC: 3 | Qty: 2
+Flow meter 4  | IP: 192.168.2.138   | Slave: 29  | Addr: 156  | FC: 3 | Qty: 2
+Flow meter 5  | IP: 192.168.2.138   | Slave: 29  | Addr: 158  | FC: 3 | Qty: 2
+
+MQTT Connected Successfully
+Forwarding stored messages...
+No stored messages to forward.
+[energymeter Reader] Started - Reading every 10 seconds
+
+===========================================
+ Energymeter Readings ─ 2026-05-18 17:18:03
+===========================================
+
+Slave 29 | Addr 100  | Qty 2  | FC 3 ...
+Success: Read 2 registers
+   Raw Data: [0]=41028 
+[1]=19499 
+
+
+------- slave id 201 -------
+   power    : 41028
+   power   : 19499
+   power float value : 44990.734
+CDAB : 44990736.000
+ABCD : -0.000
+BADC : 1281.353
+DCBA : 0.000
+-----------------------------------
+
+Slave 29 | Addr 116  | Qty 2  | FC 3 ...
+Success: Read 2 registers
+   Raw Data: [0]=50330 
+[1]=49002 
+
+
+   power factor     : 50330
+   power factor     : 49002
+   power factor float value : 4.711
+CDAB : 0.917
+-----------------------------------
+
+Slave 29 | Addr 132  | Qty 2  | FC 3 ...
+Success: Read 2 registers
+   Raw Data: [0]=30864 
+[1]=18625 
+
+
+   voltage    : 30864
+   voltage     : 18625
+   voltage float value : 396.228
+CDAB : 396228.500
+-----------------------------------
+
+Slave 29 | Addr 148  | Qty 2  | FC 3 ...
+Success: Read 2 registers
+   Raw Data: [0]=49884 
+[1]=17039 
+
+
+   current : 49884
+   current : 17039
+   current : 71.881
+CDAB : 0.072
+ABCD : -110.130
+BADC : -438109272899846144.000
+DCBA : -0.000
+-----------------------------------
+
+Slave 29 | Addr 156  | Qty 2  | FC 3 ...
+Success: Read 2 registers
+   Raw Data: [0]=37922 
+[1]=16968 
+
+
+   frequency : 37922
+   frequency : 16968
+   frequency : 50.145
+CDAB : 50.145
+-----------------------------------
+
+Slave 29 | Addr 158  | Qty 2  | FC 3 ...
+Success: Read 2 registers
+   Raw Data: [0]=18771 
+[1]=20200 
+
+
+  energy_eb: 18771
+  energy_eb : 20200
+   energy_eb : 1948559744.000
+CDAB : 1948559.750
+-----------------------------------
+
+Success: 6 / 6 energy meter
+===========================================
+
+>>> Publishing Data (Every 3 Minutes)...
+Topic: /BZHEZISEWY/device/ZBDID7AC0724C13D0/msgs/Gateway/1/101
+JSON: {"timestamp":"1779104883000","customerid":"ZBCID00016","tenantid":"ZBTID0001","deviceid":"ZBDID7AC0724C13D0","datatype":"metadata","datamode":"monitoring","equipment":[{"id":"ZBEID0114","power":44990.734,"powerfactor":0.917,"voltage":396.228,"current":0.072,"frequency":50.145,"energy-eb":1948559.750}]}
+
+Published successfully to /BZHEZISEWY/device/ZBDID7AC0724C13D0/msgs/Gateway/1/101
+
+===========================================
+ Energymeter Readings ─ 2026-05-18 17:18:13
+===========================================
+
+Slave 29 | Addr 100  | Qty 2  | FC 3 ...
+Success: Read 2 registers
+   Raw Data: [0]=53901 
+[1]=19469 
+
+
+------- slave id 201 -------
+   power    : 53901
+   power   : 19469
+   power float value : 37177.906
+CDAB : 37177908.000
+ABCD : -303433154560.000
+BADC : -0.000
+DCBA : 0.000
+-----------------------------------
+
+Slave 29 | Addr 116  | Qty 2  | FC 3 ...
+Success: Read 2 registers
+   Raw Data: [0]=17956 
+[1]=49004 
+
+
+   power factor     : 17956
+   power factor     : 49004
+   power factor float value : 4.634
+CDAB : 0.923
+-----------------------------------
+
+Slave 29 | Addr 132  | Qty 2  | FC 3 ...
+Success: Read 2 registers
+   Raw Data: [0]=38137 
+[1]=18627 
+
+
+   voltage    : 38137
+   voltage     : 18627
+   voltage float value : 400.552
+CDAB : 400551.781
+-----------------------------------
+
+Slave 29 | Addr 148  | Qty 2  | FC 3 ...
+Success: Read 2 registers
+   Raw Data: [0]=47739 
+[1]=16996 
+
+
+   current : 47739
+   current : 16996
+   current : 57.182
+CDAB : 0.057
+ABCD : -0.001
+BADC : 1935601371413138094790696432528523264.000
+DCBA : 14350335154847945326592.000
+-----------------------------------
+
+Slave 29 | Addr 156  | Qty 2  | FC 3 ...
+Success: Read 2 registers
+   Raw Data: [0]=35386 
+[1]=16968 
+
+
+   frequency : 35386
+   frequency : 16968
+   frequency : 50.135
+CDAB : 50.135
+-----------------------------------
+
+Slave 29 | Addr 158  | Qty 2  | FC 3 ...
+Success: Read 2 registers
+   Raw Data: [0]=19761 
+[1]=20200 
+
+
+  energy_eb: 19761
+  energy_eb : 20200
+   energy_eb : 1948686464.000
+CDAB : 1948686.500
+-----------------------------------
+
+Success: 6 / 6 energy meter
+===========================================
+

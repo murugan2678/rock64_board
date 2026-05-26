@@ -1,0 +1,438 @@
+tunnel@ubuntu-s-1vcpu-512mb-10gb-fra1-01:~$ 
+tunnel@ubuntu-s-1vcpu-512mb-10gb-fra1-01:~$ netstat -tulnp | grep 8101
+
+Command 'netstat' not found, but can be installed with:
+
+apt install net-tools
+
+tunnel@ubuntu-s-1vcpu-512mb-10gb-fra1-01:~$ ss -tulnp | grep 8101
+tcp    LISTEN  0       128          127.0.0.1:8101        0.0.0.0:*             
+tcp    LISTEN  0       128              [::1]:8101           [::]:*             
+tunnel@ubuntu-s-1vcpu-512mb-10gb-fra1-01:~$ ps aux | grep 8101
+tunnel    364817  0.0  0.1   8160   720 pts/0    S+   14:10   0:00 grep --color=auto 8101
+tunnel@ubuntu-s-1vcpu-512mb-10gb-fra1-01:~$ sudo lsof -i :8101
+[sudo] password for tunnel: 
+tunnel is not in the sudoers file.  This incident will be reported.
+tunnel@ubuntu-s-1vcpu-512mb-10gb-fra1-01:~$ 
+tunnel@ubuntu-s-1vcpu-512mb-10gb-fra1-01:~$ 
+tunnel@ubuntu-s-1vcpu-512mb-10gb-fra1-01:~$ 
+tunnel@ubuntu-s-1vcpu-512mb-10gb-fra1-01:~$ sudo lsof -i :8101
+[sudo] password for tunnel: 
+tunnel is not in the sudoers file.  This incident will be reported.
+tunnel@ubuntu-s-1vcpu-512mb-10gb-fra1-01:~$ sudo ss -ltnp | grep 8101
+[sudo] password for tunnel: 
+Sorry, try again.
+[sudo] password for tunnel: 
+sudo: 1 incorrect password attempt
+
+tunnel@ubuntu-s-1vcpu-512mb-10gb-fra1-01:~$ cd .ssh/
+tunnel@ubuntu-s-1vcpu-512mb-10gb-fra1-01:~/.ssh$ ls
+authorized_keys  known_hosts  known_hosts.old
+tunnel@ubuntu-s-1vcpu-512mb-10gb-fra1-01:~/.ssh$ pkill -f "ssh.*8101"
+tunnel@ubuntu-s-1vcpu-512mb-10gb-fra1-01:~/.ssh$ ps aux | grep ssh
+root        4148  0.0  0.4  13680  2072 ?        Ss   May11   0:00 sshd: tunnel [priv]
+tunnel      4236  0.0  0.3  13688  1456 ?        S    May11   0:00 sshd: tunnel
+root       26801  0.0  0.4  13676  2012 ?        Ss   May11   0:00 sshd: tunnel [priv]
+tunnel     26881  0.0  0.5  13684  2472 ?        S    May11   0:07 sshd: tunnel
+root      242209  0.0  0.4  13680  2016 ?        Ss   May12   0:00 sshd: tunnel [priv]
+tunnel    242332  0.0  0.3  13688  1456 ?        S    May12   0:00 sshd: tunnel
+root      247538  0.0  0.4  13676  2012 ?        Ss   May12   0:00 sshd: tunnel [priv]
+tunnel    247620  0.0  0.3  13684  1452 ?        S    May12   0:00 sshd: tunnel
+root      313666  0.0  0.4  13680  2088 ?        Ss   01:30   0:00 sshd: tunnel [priv]
+tunnel    313752  0.0  0.3  13688  1456 ?        S    01:30   0:00 sshd: tunnel
+root      315098  0.0  0.4  13680  2012 ?        Ss   01:34   0:00 sshd: tunnel [priv]
+tunnel    315178  0.0  0.4  13688  1968 ?        S    01:34   0:00 sshd: tunnel
+root      353867  0.0  0.7  13684  3444 ?        Ss   07:11   0:00 sshd: tunnel [priv]
+tunnel    353947  0.0  0.4  13692  2224 ?        S    07:11   0:00 sshd: tunnel
+root      356228  0.0  1.0  13940  5088 ?        Ss   09:54   0:00 sshd: tunnel [priv]
+tunnel    356308  0.0  0.8  14072  3784 ?        S    09:55   0:00 sshd: tunnel@pts/1
+tunnel    356317  0.0  0.3  12244  1828 pts/1    S+   09:55   0:00 ssh zedbee@localhost -p8208
+root      359556  0.0  1.6  13944  7904 ?        Ss   13:46   0:00 sshd: tunnel [priv]
+tunnel    359826  0.0  1.1  13944  5452 ?        S    13:47   0:00 sshd: tunnel@pts/0
+root      364696  0.0  1.6  13676  7792 ?        Ss   14:05   0:00 sshd: tunnel [priv]
+tunnel    364778  0.0  1.0  13684  4804 ?        S    14:05   0:00 sshd: tunnel
+tunnel    364848  0.0  0.1   8160   656 pts/0    S+   14:13   0:00 grep --color=auto ssh
+root     1284514  0.0  0.4  13680  2056 ?        Ss   Apr18   0:00 sshd: tunnel [priv]
+root     1284516  0.0  0.4  13676  2052 ?        Ss   Apr18   0:00 sshd: tunnel [priv]
+tunnel   1284656  0.0  0.3  13688  1456 ?        S    Apr18   0:06 sshd: tunnel
+tunnel   1284665  0.0  0.3  13684  1452 ?        S    Apr18   0:06 sshd: tunnel
+root     1620555  0.0  0.4  13684  2136 ?        Ss   Apr22   0:00 sshd: tunnel [priv]
+tunnel   1620657  0.0  0.3  13692  1464 ?        S    Apr22   0:06 sshd: tunnel
+root     1757664  0.0  0.4  13680  2044 ?        Ss   Apr25   0:00 sshd: tunnel [priv]
+tunnel   1757741  0.0  0.3  13688  1456 ?        S    Apr25   0:04 sshd: tunnel
+root     2605947  0.0  0.4  13680  2152 ?        Ss   May02   0:00 sshd: tunnel [priv]
+tunnel   2606088  0.0  0.3  13688  1456 ?        S    May02   0:02 sshd: tunnel
+root     2623329  0.0  0.3  13684  1792 ?        Ss   Mar27   0:00 sshd: tunnel [priv]
+tunnel   2624010  0.0  0.3  13692  1464 ?        S    Mar27   0:11 sshd: tunnel
+root     2754017  0.0  0.9  12188  4336 ?        Ss    2025  56:06 sshd: /usr/sbin/sshd -D [listener] 0 of 10-100 startups
+root     2868862  0.0  0.4  13680  2048 ?        Ss   May02   0:00 sshd: tunnel [priv]
+tunnel   2868995  0.0  0.3  13688  1456 ?        S    May02   0:02 sshd: tunnel
+root     2872162  0.0  0.4  13680  2016 ?        Ss   May02   0:00 sshd: tunnel [priv]
+tunnel   2872293  0.0  0.3  13688  1456 ?        S    May02   0:02 sshd: tunnel
+root     2872360  0.0  0.4  13684  2020 ?        Ss   May02   0:00 sshd: tunnel [priv]
+tunnel   2872427  0.0  0.4  13688  1928 ?        S    May02   0:02 sshd: tunnel
+root     2872437  0.0  0.4  13676  2076 ?        Ss   May02   0:00 sshd: tunnel [priv]
+tunnel   2872559  0.0  0.3  13684  1600 ?        S    May02   0:02 sshd: tunnel
+root     2872560  0.0  0.4  13684  2148 ?        Ss   May02   0:00 sshd: tunnel [priv]
+tunnel   2872639  0.0  0.4  13692  2136 ?        S    May02   0:02 sshd: tunnel
+root     2872666  0.0  0.4  13684  2084 ?        Ss   May02   0:00 sshd: tunnel [priv]
+tunnel   2872771  0.0  0.3  13692  1460 ?        S    May02   0:02 sshd: tunnel
+root     3177983  0.0  0.4  13676  1916 ?        Ss   Mar31   0:00 sshd: tunnel [priv]
+tunnel   3178064  0.0  0.3  13684  1452 ?        S    Mar31   0:10 sshd: tunnel
+root     3178744  0.0  0.4  13680  2140 ?        Ss   Mar31   0:00 sshd: tunnel [priv]
+tunnel   3178826  0.0  0.3  13688  1456 ?        S    Mar31   0:09 sshd: tunnel
+root     3178868  0.0  0.4  13684  1952 ?        Ss   Mar31   0:00 sshd: tunnel [priv]
+tunnel   3178948  0.0  0.3  13692  1464 ?        S    Mar31   0:10 sshd: tunnel
+root     3179473  0.0  0.4  13680  1896 ?        Ss   Mar31   0:00 sshd: tunnel [priv]
+tunnel   3179553  0.0  0.3  13688  1460 ?        S    Mar31   0:10 sshd: tunnel
+root     3315404  0.0  0.4  13684  2148 ?        Ss   May06   0:00 sshd: tunnel [priv]
+tunnel   3315486  0.0  0.3  13692  1464 ?        S    May06   0:01 sshd: tunnel
+root     3316312  0.0  0.4  13680  2016 ?        Ss   May06   0:00 sshd: tunnel [priv]
+tunnel   3316394  0.0  0.3  13688  1464 ?        S    May06   0:02 sshd: tunnel
+root     3477862  0.0  0.4  13684  2028 ?        Ss   May07   0:00 sshd: tunnel [priv]
+tunnel   3477942  0.0  0.3  13692  1568 ?        S    May07   0:01 sshd: tunnel
+root     3485022  0.0  0.4  13684  2088 ?        Ss   May07   0:00 sshd: tunnel [priv]
+tunnel   3485102  0.0  0.3  13692  1460 ?        S    May07   0:01 sshd: tunnel
+root     3485107  0.0  0.4  13676  1940 ?        Ss   May07   0:00 sshd: tunnel [priv]
+tunnel   3485189  0.0  0.3  13684  1452 ?        S    May07   0:01 sshd: tunnel
+root     3485190  0.0  0.4  13680  2036 ?        Ss   May07   0:00 sshd: tunnel [priv]
+tunnel   3485272  0.0  0.3  13688  1460 ?        S    May07   0:01 sshd: tunnel
+root     3485348  0.0  0.4  13680  2016 ?        Ss   May07   0:00 sshd: tunnel [priv]
+tunnel   3485418  0.0  0.4  13688  1964 ?        S    May07   0:01 sshd: tunnel
+root     3485419  0.0  0.4  13684  2020 ?        Ss   May07   0:00 sshd: tunnel [priv]
+root     3485423  0.0  0.4  13680  2144 ?        Ss   May07   0:00 sshd: tunnel [priv]
+tunnel   3485503  0.0  0.3  13692  1760 ?        S    May07   0:01 sshd: tunnel
+root     3485522  0.0  0.4  13680  2080 ?        Ss   May07   0:00 sshd: tunnel [priv]
+tunnel   3485576  0.0  0.3  13688  1456 ?        S    May07   0:01 sshd: tunnel
+tunnel   3485716  0.0  0.3  13688  1500 ?        S    May07   0:01 sshd: tunnel
+root     3487415  0.0  0.4  13676  2076 ?        Ss   May07   0:00 sshd: tunnel [priv]
+tunnel   3487497  0.0  0.3  13684  1452 ?        S    May07   0:01 sshd: tunnel
+root     3793906  0.0  0.4  13684  2072 ?        Ss   Apr05   0:00 sshd: tunnel [priv]
+root     3793933  0.0  0.4  13680  1988 ?        Ss   Apr05   0:00 sshd: tunnel [priv]
+tunnel   3794025  0.0  0.3  13692  1464 ?        S    Apr05   0:08 sshd: tunnel
+tunnel   3794079  0.0  0.3  13688  1456 ?        S    Apr05   0:09 sshd: tunnel
+root     3794107  0.0  0.4  13680  2080 ?        Ss   Apr05   0:00 sshd: tunnel [priv]
+tunnel   3794231  0.0  0.3  13688  1456 ?        S    Apr05   0:09 sshd: tunnel
+root     3828500  0.0  0.4  13680  2076 ?        Ss   May09   0:00 sshd: tunnel [priv]
+tunnel   3828570  0.0  0.3  13688  1868 ?        S    May09   0:01 sshd: tunnel
+root     4023853  0.0  0.4  13684  2084 ?        Ss   May10   0:00 sshd: tunnel [priv]
+tunnel   4023933  0.0  0.3  13692  1460 ?        S    May10   0:01 sshd: tunnel
+tunnel@ubuntu-s-1vcpu-512mb-10gb-fra1-01:~/.ssh$ 
+tunnel@ubuntu-s-1vcpu-512mb-10gb-fra1-01:~/.ssh$ cd
+tunnel@ubuntu-s-1vcpu-512mb-10gb-fra1-01:~$ 
+tunnel@ubuntu-s-1vcpu-512mb-10gb-fra1-01:~$ 
+tunnel@ubuntu-s-1vcpu-512mb-10gb-fra1-01:~$ ssh zedbee@localhost -p8101
+@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
+@    WARNING: REMOTE HOST IDENTIFICATION HAS CHANGED!     @
+@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
+IT IS POSSIBLE THAT SOMEONE IS DOING SOMETHING NASTY!
+Someone could be eavesdropping on you right now (man-in-the-middle attack)!
+It is also possible that a host key has just been changed.
+The fingerprint for the ECDSA key sent by the remote host is
+SHA256:+URlwL2FowD0XvzP503wJo29IcugE7YSAei/EkVEU7A.
+Please contact your system administrator.
+Add correct host key in /home/tunnel/.ssh/known_hosts to get rid of this message.
+Offending ECDSA key in /home/tunnel/.ssh/known_hosts:39
+  remove with:
+  ssh-keygen -f "/home/tunnel/.ssh/known_hosts" -R "[localhost]:8101"
+ECDSA host key for [localhost]:8101 has changed and you have requested strict checking.
+Host key verification failed.
+tunnel@ubuntu-s-1vcpu-512mb-10gb-fra1-01:~$ ssh-keygen -f "/home/tunnel/.ssh/known_hosts" -R "[localhost]:8101"
+# Host [localhost]:8101 found: line 39
+/home/tunnel/.ssh/known_hosts updated.
+Original contents retained as /home/tunnel/.ssh/known_hosts.old
+tunnel@ubuntu-s-1vcpu-512mb-10gb-fra1-01:~$ ssh zedbee@localhost -p8101
+The authenticity of host '[localhost]:8101 ([::1]:8101)' can't be established.
+ECDSA key fingerprint is SHA256:+URlwL2FowD0XvzP503wJo29IcugE7YSAei/EkVEU7A.
+Are you sure you want to continue connecting (yes/no/[fingerprint])? yes
+Warning: Permanently added '[localhost]:8101' (ECDSA) to the list of known hosts.
+zedbee@localhost's password: 
+
+    _             _    _           
+   /_\  _ _ _ __ | |__(_)__ _ _ _  
+  / _ \| '_| '  \| '_ \ / _` | ' \ 
+ /_/ \_\_| |_|_|_|_.__/_\__,_|_||_|
+                                   
+ v25.11.2 for Rock 64 running Armbian Linux 6.12.58-current-rockchip64
+
+ Packages:     Debian rolling (bookworm)
+ Support:      DIY (community maintained)
+ IPv4:         (LAN) 10.9.3.243 (WAN) 27.4.237.106 
+
+ Performance:  
+
+ Load:         4%           	 Uptime:       30 minutes	 Local users:  3           	
+ Memory usage: 9% of 1.93G  	
+ CPU temp:     54°C           	 Usage of /:   2% of 111G   	
+
+ Commands: 
+
+ Configuration : armbian-config
+ Monitoring    : htop
+
+Last login: Wed May 13 19:20:54 2026 from 10.9.3.100
+zedbee@rock64:~$ 
+zedbee@rock64:~$ 
+zedbee@rock64:~$ 
+zedbee@rock64:~$ 
+zedbee@rock64:~$ 
+Broadcast message from root@rock64 on pts/3 (Wed 2026-05-13 19:47:02 IST):
+
+The system will reboot now!
+
+Connection to localhost closed by remote host.
+Connection to localhost closed.
+tunnel@ubuntu-s-1vcpu-512mb-10gb-fra1-01:~$ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+zedbee@rock64:/etc/systemd/system$ journalctl -u tunnel.service -f
+May 13 19:31:52 rock64 ssh[2139]: Error: remote port forwarding failed for listen port 8101
+May 13 19:31:52 rock64 systemd[1]: tunnel.service: Main process exited, code=exited, status=255/EXCEPTION
+May 13 19:31:52 rock64 systemd[1]: tunnel.service: Failed with result 'exit-code'.
+May 13 19:32:07 rock64 systemd[1]: tunnel.service: Scheduled restart job, restart counter is at 53.
+May 13 19:32:07 rock64 systemd[1]: Stopped tunnel.service - Maintain Tunnel.
+May 13 19:32:07 rock64 systemd[1]: Started tunnel.service - Maintain Tunnel.
+May 13 19:32:08 rock64 ssh[2165]: Warning: Identity file /home/zedbee/.ssh/tunnel not accessible: No such file or directory.
+May 13 19:32:11 rock64 ssh[2165]: Error: remote port forwarding failed for listen port 8101
+May 13 19:32:11 rock64 systemd[1]: tunnel.service: Main process exited, code=exited, status=255/EXCEPTION
+May 13 19:32:11 rock64 systemd[1]: tunnel.service: Failed with result 'exit-code'.
+^C
+zedbee@rock64:/etc/systemd/system$ ls -l /home/zedbee/.ssh/
+total 16
+-rw------- 1 zedbee zedbee 2602 Feb  4 17:12 id_rsa
+-rw-r--r-- 1 zedbee zedbee  567 Feb  4 17:12 id_rsa.pub
+-rw------- 1 zedbee zedbee  364 Feb  4 17:13 known_hosts
+-rw------- 1 zedbee zedbee  142 Feb  4 17:12 known_hosts.old
+zedbee@rock64:/etc/systemd/system$ 
+zedbee@rock64:/etc/systemd/system$ 
+zedbee@rock64:/etc/systemd/system$ ls
+appaswamy.service                   dbus-org.freedesktop.network1.service       getty@.service.d         network-online.target.wants  sysinit.target.wants       tunnel.service
+basic.target.wants                  dbus-org.freedesktop.nm-dispatcher.service  getty.target.wants       serial-getty@.service.d      syslog.service
+co2_hcl.service                     dbus-org.freedesktop.resolve1.service       logrotate.service        sockets.target.wants         systemd-firstboot.service
+dbus-fi.w1.wpa_supplicant1.service  dbus-org.freedesktop.timesync1.service      multi-user.target.wants  sshd.service                 timers.target.wants
+zedbee@rock64:/etc/systemd/system$ 
+zedbee@rock64:/etc/systemd/system$ cat tunnel.service 
+[Unit]
+Description=Maintain Tunnel
+After=network.target
+
+[Service]
+User=zedbee
+Group=zedbee
+ExecStart=/usr/bin/ssh -o ServerAliveInterval=60 -o ExitOnForwardFailure=yes -gnNT -R 8101:localhost:22 -i /home/zedbee/.ssh/tunnel tunnel@gway.zedbee.in vmstat 5
+RestartSec=15
+Restart=always
+KillMode=mixed
+
+[Install]
+WantedBy=multi-user.target
+zedbee@rock64:/etc/systemd/system$ sudo systemctl stop tunnel.service 
+zedbee@rock64:/etc/systemd/system$ sudo systemctl daemon-reload
+zedbee@rock64:/etc/systemd/system$ sudo systemctl restart tunnel.service
+zedbee@rock64:/etc/systemd/system$ sudo systemctl status tunnel.service
+● tunnel.service - Maintain Tunnel
+     Loaded: loaded (/etc/systemd/system/tunnel.service; enabled; preset: enabled)
+     Active: active (running) since Wed 2026-05-13 19:44:42 IST; 6s ago
+   Main PID: 2247 (ssh)
+      Tasks: 1 (limit: 2187)
+     Memory: 1.4M
+        CPU: 122ms
+     CGroup: /system.slice/tunnel.service
+             └─2247 /usr/bin/ssh -o ServerAliveInterval=60 -o ExitOnForwardFailure=yes -gnNT -R 8101:localhost:22 -i /home/zedbee/.ssh/tunnel tunnel@gway.zedbee.in vmstat 5
+
+May 13 19:44:42 rock64 systemd[1]: Started tunnel.service - Maintain Tunnel.
+May 13 19:44:42 rock64 ssh[2247]: Warning: Identity file /home/zedbee/.ssh/tunnel not accessible: No such file or directory.
+zedbee@rock64:/etc/systemd/system$ 
+zedbee@rock64:/etc/systemd/system$ 
+zedbee@rock64:/etc/systemd/system$ 
+zedbee@rock64:/etc/systemd/system$ sudo systemctl status tunnel.service
+● tunnel.service - Maintain Tunnel
+     Loaded: loaded (/etc/systemd/system/tunnel.service; enabled; preset: enabled)
+     Active: active (running) since Wed 2026-05-13 19:44:42 IST; 12s ago
+   Main PID: 2247 (ssh)
+      Tasks: 1 (limit: 2187)
+     Memory: 1.4M
+        CPU: 122ms
+     CGroup: /system.slice/tunnel.service
+             └─2247 /usr/bin/ssh -o ServerAliveInterval=60 -o ExitOnForwardFailure=yes -gnNT -R 8101:localhost:22 -i /home/zedbee/.ssh/tunnel tunnel@gway.zedbee.in vmstat 5
+
+May 13 19:44:42 rock64 systemd[1]: Started tunnel.service - Maintain Tunnel.
+May 13 19:44:42 rock64 ssh[2247]: Warning: Identity file /home/zedbee/.ssh/tunnel not accessible: No such file or directory.
+zedbee@rock64:/etc/systemd/system$ sudo systemctl status tunnel.service
+● tunnel.service - Maintain Tunnel
+     Loaded: loaded (/etc/systemd/system/tunnel.service; enabled; preset: enabled)
+     Active: active (running) since Wed 2026-05-13 19:44:42 IST; 13s ago
+   Main PID: 2247 (ssh)
+      Tasks: 1 (limit: 2187)
+     Memory: 1.4M
+        CPU: 122ms
+     CGroup: /system.slice/tunnel.service
+             └─2247 /usr/bin/ssh -o ServerAliveInterval=60 -o ExitOnForwardFailure=yes -gnNT -R 8101:localhost:22 -i /home/zedbee/.ssh/tunnel tunnel@gway.zedbee.in vmstat 5
+
+May 13 19:44:42 rock64 systemd[1]: Started tunnel.service - Maintain Tunnel.
+May 13 19:44:42 rock64 ssh[2247]: Warning: Identity file /home/zedbee/.ssh/tunnel not accessible: No such file or directory.
+zedbee@rock64:/etc/systemd/system$ sudo systemctl status tunnel.service
+● tunnel.service - Maintain Tunnel
+     Loaded: loaded (/etc/systemd/system/tunnel.service; enabled; preset: enabled)
+     Active: active (running) since Wed 2026-05-13 19:44:42 IST; 14s ago
+   Main PID: 2247 (ssh)
+      Tasks: 1 (limit: 2187)
+     Memory: 1.4M
+        CPU: 122ms
+     CGroup: /system.slice/tunnel.service
+             └─2247 /usr/bin/ssh -o ServerAliveInterval=60 -o ExitOnForwardFailure=yes -gnNT -R 8101:localhost:22 -i /home/zedbee/.ssh/tunnel tunnel@gway.zedbee.in vmstat 5
+
+May 13 19:44:42 rock64 systemd[1]: Started tunnel.service - Maintain Tunnel.
+May 13 19:44:42 rock64 ssh[2247]: Warning: Identity file /home/zedbee/.ssh/tunnel not accessible: No such file or directory.
+zedbee@rock64:/etc/systemd/system$ 
+zedbee@rock64:/etc/systemd/system$ 
+zedbee@rock64:/etc/systemd/system$ sudo systemctl status tunnel.service
+● tunnel.service - Maintain Tunnel
+     Loaded: loaded (/etc/systemd/system/tunnel.service; enabled; preset: enabled)
+     Active: active (running) since Wed 2026-05-13 19:44:42 IST; 18s ago
+   Main PID: 2247 (ssh)
+      Tasks: 1 (limit: 2187)
+     Memory: 1.4M
+        CPU: 122ms
+     CGroup: /system.slice/tunnel.service
+             └─2247 /usr/bin/ssh -o ServerAliveInterval=60 -o ExitOnForwardFailure=yes -gnNT -R 8101:localhost:22 -i /home/zedbee/.ssh/tunnel tunnel@gway.zedbee.in vmstat 5
+
+May 13 19:44:42 rock64 systemd[1]: Started tunnel.service - Maintain Tunnel.
+May 13 19:44:42 rock64 ssh[2247]: Warning: Identity file /home/zedbee/.ssh/tunnel not accessible: No such file or directory.
+zedbee@rock64:/etc/systemd/system$ journalctl -u tunnel.service -f
+May 13 19:34:54 rock64 systemd[1]: tunnel.service: Failed with result 'exit-code'.
+May 13 19:35:09 rock64 systemd[1]: tunnel.service: Scheduled restart job, restart counter is at 63.
+May 13 19:35:09 rock64 systemd[1]: Stopped tunnel.service - Maintain Tunnel.
+May 13 19:35:09 rock64 systemd[1]: Started tunnel.service - Maintain Tunnel.
+May 13 19:35:09 rock64 ssh[2182]: Warning: Identity file /home/zedbee/.ssh/tunnel not accessible: No such file or directory.
+May 13 19:44:16 rock64 systemd[1]: Stopping tunnel.service - Maintain Tunnel...
+May 13 19:44:16 rock64 systemd[1]: tunnel.service: Deactivated successfully.
+May 13 19:44:16 rock64 systemd[1]: Stopped tunnel.service - Maintain Tunnel.
+May 13 19:44:42 rock64 systemd[1]: Started tunnel.service - Maintain Tunnel.
+May 13 19:44:42 rock64 ssh[2247]: Warning: Identity file /home/zedbee/.ssh/tunnel not accessible: No such file or directory.
+^C
+zedbee@rock64:/etc/systemd/system$ sudo systemctl status tunnel.service
+● tunnel.service - Maintain Tunnel
+     Loaded: loaded (/etc/systemd/system/tunnel.service; enabled; preset: enabled)
+     Active: active (running) since Wed 2026-05-13 19:44:42 IST; 33s ago
+   Main PID: 2247 (ssh)
+      Tasks: 1 (limit: 2187)
+     Memory: 1.4M
+        CPU: 122ms
+     CGroup: /system.slice/tunnel.service
+             └─2247 /usr/bin/ssh -o ServerAliveInterval=60 -o ExitOnForwardFailure=yes -gnNT -R 8101:localhost:22 -i /home/zedbee/.ssh/tunnel tunnel@gway.zedbee.in vmstat 5
+
+May 13 19:44:42 rock64 systemd[1]: Started tunnel.service - Maintain Tunnel.
+May 13 19:44:42 rock64 ssh[2247]: Warning: Identity file /home/zedbee/.ssh/tunnel not accessible: No such file or directory.
+zedbee@rock64:/etc/systemd/system$ sudo systemctl status tunnel.service
+● tunnel.service - Maintain Tunnel
+     Loaded: loaded (/etc/systemd/system/tunnel.service; enabled; preset: enabled)
+     Active: active (running) since Wed 2026-05-13 19:44:42 IST; 35s ago
+   Main PID: 2247 (ssh)
+      Tasks: 1 (limit: 2187)
+     Memory: 1.4M
+        CPU: 122ms
+     CGroup: /system.slice/tunnel.service
+             └─2247 /usr/bin/ssh -o ServerAliveInterval=60 -o ExitOnForwardFailure=yes -gnNT -R 8101:localhost:22 -i /home/zedbee/.ssh/tunnel tunnel@gway.zedbee.in vmstat 5
+
+May 13 19:44:42 rock64 systemd[1]: Started tunnel.service - Maintain Tunnel.
+May 13 19:44:42 rock64 ssh[2247]: Warning: Identity file /home/zedbee/.ssh/tunnel not accessible: No such file or directory.
+zedbee@rock64:/etc/systemd/system$ journalctl -u tunnel.service -f
+May 13 19:34:54 rock64 systemd[1]: tunnel.service: Failed with result 'exit-code'.
+May 13 19:35:09 rock64 systemd[1]: tunnel.service: Scheduled restart job, restart counter is at 63.
+May 13 19:35:09 rock64 systemd[1]: Stopped tunnel.service - Maintain Tunnel.
+May 13 19:35:09 rock64 systemd[1]: Started tunnel.service - Maintain Tunnel.
+May 13 19:35:09 rock64 ssh[2182]: Warning: Identity file /home/zedbee/.ssh/tunnel not accessible: No such file or directory.
+May 13 19:44:16 rock64 systemd[1]: Stopping tunnel.service - Maintain Tunnel...
+May 13 19:44:16 rock64 systemd[1]: tunnel.service: Deactivated successfully.
+May 13 19:44:16 rock64 systemd[1]: Stopped tunnel.service - Maintain Tunnel.
+May 13 19:44:42 rock64 systemd[1]: Started tunnel.service - Maintain Tunnel.
+May 13 19:44:42 rock64 ssh[2247]: Warning: Identity file /home/zedbee/.ssh/tunnel not accessible: No such file or directory.
+^C
+zedbee@rock64:/etc/systemd/system$ sudo systemctl status tunnel.service
+● tunnel.service - Maintain Tunnel
+     Loaded: loaded (/etc/systemd/system/tunnel.service; enabled; preset: enabled)
+     Active: active (running) since Wed 2026-05-13 19:44:42 IST; 1min 59s ago
+   Main PID: 2247 (ssh)
+      Tasks: 1 (limit: 2187)
+     Memory: 1.4M
+        CPU: 137ms
+     CGroup: /system.slice/tunnel.service
+             └─2247 /usr/bin/ssh -o ServerAliveInterval=60 -o ExitOnForwardFailure=yes -gnNT -R 8101:localhost:22 -i /home/zedbee/.ssh/tunnel tunnel@gway.zedbee.in vmstat 5
+
+May 13 19:44:42 rock64 systemd[1]: Started tunnel.service - Maintain Tunnel.
+May 13 19:44:42 rock64 ssh[2247]: Warning: Identity file /home/zedbee/.ssh/tunnel not accessible: No such file or directory.
+zedbee@rock64:/etc/systemd/system$ sudo systemctl status tunnel.service
+● tunnel.service - Maintain Tunnel
+     Loaded: loaded (/etc/systemd/system/tunnel.service; enabled; preset: enabled)
+     Active: active (running) since Wed 2026-05-13 19:44:42 IST; 2min 0s ago
+   Main PID: 2247 (ssh)
+      Tasks: 1 (limit: 2187)
+     Memory: 1.4M
+        CPU: 137ms
+     CGroup: /system.slice/tunnel.service
+             └─2247 /usr/bin/ssh -o ServerAliveInterval=60 -o ExitOnForwardFailure=yes -gnNT -R 8101:localhost:22 -i /home/zedbee/.ssh/tunnel tunnel@gway.zedbee.in vmstat 5
+
+May 13 19:44:42 rock64 systemd[1]: Started tunnel.service - Maintain Tunnel.
+May 13 19:44:42 rock64 ssh[2247]: Warning: Identity file /home/zedbee/.ssh/tunnel not accessible: No such file or directory.
+zedbee@rock64:/etc/systemd/system$ sudo systemctl status tunnel.service
+● tunnel.service - Maintain Tunnel
+     Loaded: loaded (/etc/systemd/system/tunnel.service; enabled; preset: enabled)
+     Active: active (running) since Wed 2026-05-13 19:44:42 IST; 2min 1s ago
+   Main PID: 2247 (ssh)
+      Tasks: 1 (limit: 2187)
+     Memory: 1.4M
+        CPU: 137ms
+     CGroup: /system.slice/tunnel.service
+             └─2247 /usr/bin/ssh -o ServerAliveInterval=60 -o ExitOnForwardFailure=yes -gnNT -R 8101:localhost:22 -i /home/zedbee/.ssh/tunnel tunnel@gway.zedbee.in vmstat 5
+
+May 13 19:44:42 rock64 systemd[1]: Started tunnel.service - Maintain Tunnel.
+May 13 19:44:42 rock64 ssh[2247]: Warning: Identity file /home/zedbee/.ssh/tunnel not accessible: No such file or directory.
+zedbee@rock64:/etc/systemd/system$ 
+zedbee@rock64:/etc/systemd/system$ 
+zedbee@rock64:/etc/systemd/system$ sudo systemctl status co2_hcl.service 
+● co2_hcl.service - Gateway by Zedbee Technologies
+     Loaded: loaded (/etc/systemd/system/co2_hcl.service; enabled; preset: enabled)
+     Active: active (running) since Wed 2026-05-13 19:31:37 IST; 15min ago
+   Main PID: 2120 (renu_sen)
+      Tasks: 4 (limit: 2187)
+     Memory: 660.0K
+        CPU: 1.629s
+     CGroup: /system.slice/co2_hcl.service
+             └─2120 /home/zedbee/co2_sen/renu_sen
+
+May 13 19:46:27 rock64 renu_sen[2120]: Failed to read Modbus registers: Bad file descriptor
+May 13 19:46:28 rock64 renu_sen[2120]: Modbus reconnection failed: Operation now in progress
+May 13 19:46:33 rock64 renu_sen[2120]: Failed to read Modbus registers: Bad file descriptor
+May 13 19:46:34 rock64 renu_sen[2120]: Modbus reconnection failed: Operation now in progress
+May 13 19:46:39 rock64 renu_sen[2120]: Failed to read Modbus registers: Bad file descriptor
+May 13 19:46:40 rock64 renu_sen[2120]: Modbus reconnection failed: Operation now in progress
+May 13 19:46:45 rock64 renu_sen[2120]: Failed to read Modbus registers: Bad file descriptor
+May 13 19:46:46 rock64 renu_sen[2120]: Modbus reconnection failed: Operation now in progress
+May 13 19:46:51 rock64 renu_sen[2120]: Failed to read Modbus registers: Bad file descriptor
+May 13 19:46:52 rock64 renu_sen[2120]: Modbus reconnection failed: Operation now in progress
+zedbee@rock64:/etc/systemd/system$ 
+zedbee@rock64:/etc/systemd/system$ 
+zedbee@rock64:/etc/systemd/system$ sudo reboot 
+
+Broadcast message from root@rock64 on pts/3 (Wed 2026-05-13 19:47:02 IST):
+
+The system will reboot now!
+
+zedbee@rock64:/etc/systemd/system$ Connection to 10.9.3.243 closed by remote host.
+Connection to 10.9.3.243 closed.
+murugan@linux:~$ 
+
+

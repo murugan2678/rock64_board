@@ -1,0 +1,4 @@
+[Sun May 10 02:36:31 2026] Forwared stored message topic '/BZHEZISEWY/device/ZBDID02BA71834603/msgs/Gateway/1/104': {"timestamp":"1778359473000","customerid":"ZBCID00012","tenantid":"ZBTID0001","deviceid":"ZBDID02BA71834603","ver":"2.3.0","datatype":"metadata","datamode":"monitoring","cpu":27.3,"mem":18.2,"srv":39,"Btemp":40.5,"strg":4,"upt":0,"rssi":0,"ssid":"","pbs":0,"rlogp":0,"mrt":0,"fut":1778359435000,"fty":0,"setc":1774522173000,"stat":1,"str":0}
+
+[Sun May 10 08:07:10 2026] Forwared stored message topic '/BZHEZISEWY/device/ZBDID02BA71834603/msgs/Gateway/1/104': {"timestamp":"1778380553000","customerid":"ZBCID00012","tenantid":"ZBTID0001","deviceid":"ZBDID02BA71834603","ver":"2.3.0","datatype":"metadata","datamode":"monitoring","cpu":27.3,"mem":18.4,"srv":38,"Btemp":42.5,"strg":4,"upt":0,"rssi":0,"ssid":"","pbs":0,"rlogp":0,"mrt":0,"fut":1778380515000,"fty":0,"setc":1774522173000,"stat":1,"str":0}
+

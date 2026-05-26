@@ -1,0 +1,48 @@
+#include "energy_meter_data_read.h"
+#include <stdio.h>
+
+int read_energymeter_registers(const DeviceInfo *dev, uint16_t *regs, int max_regs)
+{
+    if (dev->quantity > max_regs) 
+    {
+        fprintf(stderr, "Quantity too big!\n");
+        return -1;
+    }
+
+    modbus_t *ctx = modbus_new_tcp(dev->ip, dev->port);
+    if (ctx == NULL) 
+    {
+        fprintf(stderr, "modbus_new_tcp failed\n");
+        return -1;
+    }
+
+    modbus_set_response_timeout(ctx, 2, 0);
+    modbus_set_slave(ctx, dev->slave_id);
+
+    if (modbus_connect(ctx) == -1)
+    {
+        fprintf(stderr, "Connect failed %s:%d\n", dev->ip, dev->port);
+        modbus_free(ctx);
+        return -1;
+    }
+
+    int nb;
+    if (dev->function_code == 3)
+    {
+        nb = modbus_read_registers(ctx, dev->start_address, dev->quantity, regs);        // FC 03
+    }
+    else if (dev->function_code == 2) 
+    {
+        nb = modbus_read_input_bits(ctx, dev->start_address, dev->quantity, (uint8_t*)regs); // FC 02 (rare)
+    }
+    else 
+    {
+        nb = modbus_read_input_registers(ctx, dev->start_address, dev->quantity, regs);  // FC 04 default
+    }
+
+    modbus_close(ctx);
+    modbus_free(ctx);
+
+    return nb;
+}
+

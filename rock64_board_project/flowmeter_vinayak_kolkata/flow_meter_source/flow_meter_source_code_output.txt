@@ -1,0 +1,291 @@
+
+
+										flow meter source code output
+									      ==================================
+
+zedbee@rock64:~$ ========> ls
+
+device  device_health_error  energy  energy_meter_source  flow_meter  flow_meter_source  log  pine_device_health  service  vfd  vfd_source
+
+zedbee@rock64:~$ ========> cd flow_meter_source/
+
+
+
+zedbee@rock64:~/flow_meter_source$ ========> ls
+
+boodskap.c  boodskap.h  config.c  config.h  configuration  flow_meter_data_read.c  flow_meter_data_read.h  flowmeter_reader  jsonify.c  jsonify.h  main.c  Makefile  mqtt.c  mqtt.h
+
+
+
+zedbee@rock64:~/flow_meter_source$ ========> sudo make clean 
+[sudo] password for zedbee: 
+rm -f flowmeter_reader
+
+
+zedbee@rock64:~/flow_meter_source$ ========> sudo make 
+
+gcc -o flowmeter_reader main.c config.c mqtt.c jsonify.c boodskap.c flow_meter_data_read.c -Wall -lmodbus -lpthread -lcjson -lpaho-mqtt3c
+
+
+
+
+zedbee@rock64:~/flow_meter_source$ ========> sudo ./flowmeter_reader 
+
+
+=======================================
+   Flow meter Modbus Reader (Console Mode)
+   Started: 10:44:37
+=======================================
+
+Total flow meter Devices loaded: 8
+
+Flow meter 0  | IP: 192.168.2.138   | Slave: 201 | Addr: 2006 | FC: 3 | Qty: 2
+Flow meter 1  | IP: 192.168.2.138   | Slave: 201 | Addr: 2014 | FC: 3 | Qty: 2
+Flow meter 2  | IP: 192.168.2.138   | Slave: 201 | Addr: 2016 | FC: 3 | Qty: 2
+Flow meter 3  | IP: 192.168.2.138   | Slave: 201 | Addr: 2609 | FC: 3 | Qty: 2
+Flow meter 4  | IP: 192.168.2.138   | Slave: 202 | Addr: 2006 | FC: 3 | Qty: 2
+Flow meter 5  | IP: 192.168.2.138   | Slave: 202 | Addr: 2014 | FC: 3 | Qty: 2
+Flow meter 6  | IP: 192.168.2.138   | Slave: 202 | Addr: 2016 | FC: 3 | Qty: 2
+Flow meter 7  | IP: 192.168.2.138   | Slave: 202 | Addr: 2609 | FC: 3 | Qty: 2
+
+MQTT Connected Successfully
+Forwarding stored messages...
+No stored messages to forward.
+[flowmeter Reader] Started - Reading every 10 seconds
+
+===========================================
+ flowmeter Readings ─ 2026-05-26 10:44:46
+===========================================
+
+Slave 201 | Addr 2006 | Qty 2  | FC 3 ...
+Success: Read 2 registers
+   Raw Data: [0]=0     
+[1]=0     
+
+
+------- slave id 201 -------
+   mass flow    : 0
+   mass flow    : 0
+   Mass Flow float value : 0.000
+CDAB : 0.000
+-----------------------------------
+
+
+Slave 201 | Addr 2014 | Qty 2  | FC 3 ...
+Success: Read 2 registers
+   Raw Data: [0]=32989 
+[1]=16232 
+
+
+   Density     : 32989
+   Density     : 16232
+   Density float value : 0.908
+CDAB : 0.908
+-----------------------------------
+
+
+Slave 201 | Addr 2016 | Qty 2  | FC 3 ...
+Success: Read 2 registers
+   Raw Data: [0]=32656 
+[1]=16919 
+
+
+   temperature     : 32656
+   temperature     : 16919
+   Temperature float value : 37.875
+CDAB : 37.875
+-----------------------------------
+
+
+Slave 201 | Addr 2609 | Qty 2  | FC 3 ...
+Success: Read 2 registers
+   Raw Data: [0]=36519 
+[1]=18830 
+
+
+   reset all total : 36519
+   reset all total : 18830
+   reset all total float value : 1167828.875
+CDAB : 1167828.875
+-----------------------------------
+
+
+Slave 202 | Addr 2006 | Qty 2  | FC 3 ...
+Success: Read 2 registers
+   Raw Data: [0]=0     
+[1]=0     
+
+
+
+------- slave id 202 -------
+   mass flow    : 0
+   mass flow    : 0
+   Mass Flow float value : 0.000
+CDAB : 0.000
+*********************************
+
+Slave 202 | Addr 2014 | Qty 2  | FC 3 ...
+Success: Read 2 registers
+   Raw Data: [0]=39875 
+[1]=16231 
+
+
+
+   Density     : 39875
+   Density     : 16231
+   Density float value : 0.905
+CDAB : 0.905
+*********************************
+
+Slave 202 | Addr 2016 | Qty 2  | FC 3 ...
+Success: Read 2 registers
+   Raw Data: [0]=26568 
+[1]=16932 
+
+
+
+   temperature     : 26568
+   temperature     : 16932
+   Temperature float value : 41.101
+CDAB : 41.101
+*********************************
+
+Slave 202 | Addr 2609 | Qty 2  | FC 3 ...
+Success: Read 2 registers
+   Raw Data: [0]=1073  
+[1]=19004 
+
+
+
+   reset all total : 1073
+   reset all total : 19004
+   reset all total float value : 3080460.250
+CDAB : 3080460.250
+*********************************
+
+Success: 8 / 8 flow meter
+===========================================
+
+>>> Publishing Data (Every 3 Minutes)...
+Topic: /BZHEZISEWY/device/ZBDID7AC0724C13D0/msgs/Gateway/1/101
+JSON: {"timestamp":"1779772486000","customerid":"ZBCID00016","tenantid":"ZBTID0001","deviceid":"ZBDID7AC0724C13D0","datatype":"metadata","datamode":"monitoring","equipment":[{"id":"ZBEID0120","flowrate":0.000,"density":0.908,"temp":37.875,"totalflow":1167828.875},{"id":"ZBEID0121","flowrate":0.000,"density":0.905,"temp":41.101,"totalflow":3080460.250}]}
+
+Published successfully to /BZHEZISEWY/device/ZBDID7AC0724C13D0/msgs/Gateway/1/101
+===========================================
+ flowmeter Readings ─ 2026-05-26 10:44:58
+===========================================
+
+Slave 201 | Addr 2006 | Qty 2  | FC 3 ...
+
+Success: Read 2 registers
+   Raw Data: [0]=0     
+[1]=0     
+
+
+------- slave id 201 -------
+   mass flow    : 0
+   mass flow    : 0
+   Mass Flow float value : 0.000
+CDAB : 0.000
+-----------------------------------
+
+
+Slave 201 | Addr 2014 | Qty 2  | FC 3 ...
+Success: Read 2 registers
+   Raw Data: [0]=33013 
+[1]=16232 
+
+
+   Density     : 33013
+   Density     : 16232
+   Density float value : 0.908
+CDAB : 0.908
+-----------------------------------
+
+
+Slave 201 | Addr 2016 | Qty 2  | FC 3 ...
+Success: Read 2 registers
+   Raw Data: [0]=32656 
+[1]=16919 
+
+
+   temperature     : 32656
+   temperature     : 16919
+   Temperature float value : 37.875
+CDAB : 37.875
+-----------------------------------
+
+
+Slave 201 | Addr 2609 | Qty 2  | FC 3 ...
+Success: Read 2 registers
+   Raw Data: [0]=36519 
+[1]=18830 
+
+
+   reset all total : 36519
+   reset all total : 18830
+   reset all total float value : 1167828.875
+CDAB : 1167828.875
+-----------------------------------
+
+
+Slave 202 | Addr 2006 | Qty 2  | FC 3 ...
+Success: Read 2 registers
+   Raw Data: [0]=0     
+[1]=0     
+
+
+
+------- slave id 202 -------
+   mass flow    : 0
+   mass flow    : 0
+   Mass Flow float value : 0.000
+CDAB : 0.000
+*********************************
+
+Slave 202 | Addr 2014 | Qty 2  | FC 3 ...
+Success: Read 2 registers
+   Raw Data: [0]=40531 
+[1]=16231 
+
+
+
+   Density     : 40531
+   Density     : 16231
+   Density float value : 0.905
+CDAB : 0.905
+*********************************
+
+Slave 202 | Addr 2016 | Qty 2  | FC 3 ...
+Success: Read 2 registers
+   Raw Data: [0]=17864 
+[1]=16932 
+
+
+
+   temperature     : 17864
+   temperature     : 16932
+   Temperature float value : 41.068
+CDAB : 41.068
+*********************************
+
+Slave 202 | Addr 2609 | Qty 2  | FC 3 ...
+Success: Read 2 registers
+   Raw Data: [0]=1073  
+[1]=19004 
+
+
+
+   reset all total : 1073
+   reset all total : 19004
+   reset all total float value : 3080460.250
+CDAB : 3080460.250
+*********************************
+
+Success: 8 / 8 flow meter
+===========================================
+
+^C
+Flow meter Reader shutdown complete.
+zedbee@rock64:~/flow_meter_source$ 
+

@@ -1,0 +1,418 @@
+
+
+murugan@linux:~/project/belimo_iaq_indoor$ =======> ls
+
+belimo  config.c  config.h  configurations  data_read.c  data_read.h  main.c
+
+
+murugan@linux:~/project/belimo_iaq_indoor$ =======> gcc -Wall -o belimo config.c data_read.c main.c -lmodbus
+
+murugan@linux:~/project/belimo_iaq_indoor$ =======> ./belimo 
+total devices : 5
+
+
+device : 1  | device_ip : 192.168.0.200  | port : 502  | slave_id : 1 | function_code : 4 | quantity : 15
+
+device : 2  | device_ip : 192.168.0.201  | port : 502  | slave_id : 1 | function_code : 4 | quantity : 15
+
+device : 3  | device_ip : 192.168.0.202  | port : 502  | slave_id : 1 | function_code : 4 | quantity : 15
+
+device : 4  | device_ip : 192.168.0.203  | port : 502  | slave_id : 1 | function_code : 4 | quantity : 15
+
+device : 5  | device_ip : 192.168.0.204  | port : 502  | slave_id : 1 | function_code : 4 | quantity : 15
+
+
+Starting Belimo IAQ reader (multiple-device / outdoor capable)...
+
+
+---------------------------------------
+│ Device 1    192.168.0.200           |
+|-------------------------------------|
+    8     |   PM2.5       |   8.0
+  126     |   Tvoc        |   126.0
+ 3002     |   Temperature |   27.1°C
+  601     |   Humidty     |   601.0%
+ 1060     |   Co2         |   1060.0
+    8     |   PM10        |   8.0
+    0     |   Reserverd
+    0     |   Reserverd
+    0     |   Reserverd
+    0     |   module 0 lifespan
+    0     |   module 1 lifespan
+    0     |   AQI
+*******************************************
+
+---------------------------------------
+│ Device 2    192.168.0.201           |
+|-------------------------------------|
+    8     |   PM2.5       |   8.0
+  137     |   Tvoc        |   137.0
+ 3005     |   Temperature |   27.4°C
+  615     |   Humidty     |   615.0%
+ 1066     |   Co2         |   1066.0
+    0     |   PM10        |   0.0
+    0     |   Reserverd
+    0     |   Reserverd
+    0     |   Reserverd
+    0     |   module 0 lifespan
+    0     |   module 1 lifespan
+    0     |   AQI
+*******************************************
+connection failed 192.168.0.202 : 502
+Device 3 (192.168.0.202) read failed
+connection failed 192.168.0.203 : 502
+Device 4 (192.168.0.203) read failed
+connection failed 192.168.0.204 : 502
+Device 5 (192.168.0.204) read failed
+
+************** next ***************
+
+---------------------------------------
+│ Device 1    192.168.0.200           |
+|-------------------------------------|
+    7     |   PM2.5       |   7.0
+  119     |   Tvoc        |   119.0
+ 3002     |   Temperature |   27.1°C
+  599     |   Humidty     |   599.0%
+ 1060     |   Co2         |   1060.0
+    7     |   PM10        |   7.0
+    0     |   Reserverd
+    0     |   Reserverd
+    0     |   Reserverd
+    0     |   module 0 lifespan
+    0     |   module 1 lifespan
+    0     |   AQI
+*******************************************
+
+---------------------------------------
+│ Device 2    192.168.0.201           |
+|-------------------------------------|
+    8     |   PM2.5       |   8.0
+  137     |   Tvoc        |   137.0
+ 3005     |   Temperature |   27.4°C
+  615     |   Humidty     |   615.0%
+ 1066     |   Co2         |   1066.0
+    0     |   PM10        |   0.0
+    0     |   Reserverd
+    0     |   Reserverd
+    0     |   Reserverd
+    0     |   module 0 lifespan
+    0     |   module 1 lifespan
+    0     |   AQI
+*******************************************
+connection failed 192.168.0.202 : 502
+Device 3 (192.168.0.202) read failed
+connection failed 192.168.0.203 : 502
+Device 4 (192.168.0.203) read failed
+connection failed 192.168.0.204 : 502
+Device 5 (192.168.0.204) read failed
+
+************** next ***************
+^C
+shutdown request
+
+
+
+
+
+
+
+
+
+
+murugan@linux:~/project/belimo_iaq_indoor$ gcc -Wall -o belimo config.c data_read.c main.c -lmodbus
+murugan@linux:~/project/belimo_iaq_indoor$ ./belimo 
+total devices : 5
+
+
+device : 1  | device_ip : 192.168.0.200  | port : 502  | slave_id : 1 | function_code : 4 | quantity : 15
+
+device : 2  | device_ip : 192.168.0.201  | port : 502  | slave_id : 1 | function_code : 4 | quantity : 15
+
+device : 3  | device_ip : 192.168.0.202  | port : 502  | slave_id : 1 | function_code : 4 | quantity : 15
+
+device : 4  | device_ip : 192.168.0.203  | port : 502  | slave_id : 1 | function_code : 4 | quantity : 15
+
+device : 5  | device_ip : 192.168.0.204  | port : 502  | slave_id : 1 | function_code : 4 | quantity : 15
+
+
+Starting Belimo IAQ reader (multiple-device / outdoor capable)...
+
+
+---------------------------------------
+│ Device 1    192.168.0.200           |
+|-------------------------------------|
+   13     |   PM2.5       |   13.0
+    8     |   Tvoc        |   8.0
+ 3003     |   Temperature |   27.1°C
+  568     |   Humidty     |   568.0%
+ 1000     |   Co2         |   1000.0
+   13     |   PM10        |   13.0
+    0     |   Reserverd
+    0     |   Reserverd
+    0     |   Reserverd
+    0     |   module 0 lifespan
+    0     |   module 1 lifespan
+    0     |   AQI
+*******************************************
+connection failed 192.168.0.201 : 502
+Device 2 (192.168.0.201) read failed
+
+---------------------------------------
+│ Device 3    192.168.0.202           |
+|-------------------------------------|
+   10     |   PM2.5       |   10.0
+  129     |   Tvoc        |   129.0
+ 3006     |   Temperature |   27.5°C
+  675     |   Humidty     |   675.0%
+ 1075     |   Co2         |   1075.0
+   52     |   PM10        |   52.0
+    0     |   Reserverd
+    0     |   Reserverd
+    0     |   Reserverd
+    0     |   module 0 lifespan
+    0     |   module 1 lifespan
+    0     |   AQI
+*******************************************
+connection failed 192.168.0.203 : 502
+Device 4 (192.168.0.203) read failed
+
+---------------------------------------
+│ Device 5    192.168.0.204           |
+|-------------------------------------|
+   13     |   PM2.5       |   13.0
+    2     |   Tvoc        |   2.0
+ 3006     |   Temperature |   27.5°C
+  657     |   Humidty     |   657.0%
+ 1018     |   Co2         |   1018.0
+   15     |   PM10        |   15.0
+    0     |   Reserverd
+    0     |   Reserverd
+    0     |   Reserverd
+    0     |   module 0 lifespan
+    0     |   module 1 lifespan
+    0     |   AQI
+*******************************************
+
+************** next ***************
+
+---------------------------------------
+│ Device 1    192.168.0.200           |
+|-------------------------------------|
+   14     |   PM2.5       |   14.0
+    4     |   Tvoc        |   4.0
+ 3002     |   Temperature |   27.1°C
+  567     |   Humidty     |   567.0%
+ 1000     |   Co2         |   1000.0
+   16     |   PM10        |   16.0
+    0     |   Reserverd
+    0     |   Reserverd
+    0     |   Reserverd
+    0     |   module 0 lifespan
+    0     |   module 1 lifespan
+    0     |   AQI
+*******************************************
+
+---------------------------------------
+│ Device 2    192.168.0.201           |
+|-------------------------------------|
+    8     |   PM2.5       |   8.0
+  137     |   Tvoc        |   137.0
+ 2005     |   Temperature |   -72.6°C
+ 1066     |   Humidty     |   1066.0%
+   25     |   Co2         |   25.0
+   18     |   PM10        |   18.0
+    0     |   Reserverd
+    0     |   Reserverd
+    0     |   Reserverd
+    0     |   module 0 lifespan
+    0     |   module 1 lifespan
+    0     |   AQI
+*******************************************
+
+---------------------------------------
+│ Device 3    192.168.0.202           |
+|-------------------------------------|
+   10     |   PM2.5       |   10.0
+  129     |   Tvoc        |   129.0
+ 3006     |   Temperature |   27.5°C
+  675     |   Humidty     |   675.0%
+ 1075     |   Co2         |   1075.0
+   52     |   PM10        |   52.0
+    0     |   Reserverd
+    0     |   Reserverd
+    0     |   Reserverd
+    0     |   module 0 lifespan
+    0     |   module 1 lifespan
+    0     |   AQI
+*******************************************
+connection failed 192.168.0.203 : 502
+Device 4 (192.168.0.203) read failed
+
+---------------------------------------
+│ Device 5    192.168.0.204           |
+|-------------------------------------|
+   13     |   PM2.5       |   13.0
+    2     |   Tvoc        |   2.0
+ 3006     |   Temperature |   27.5°C
+  657     |   Humidty     |   657.0%
+ 1018     |   Co2         |   1018.0
+   15     |   PM10        |   15.0
+    0     |   Reserverd
+    0     |   Reserverd
+    0     |   Reserverd
+    0     |   module 0 lifespan
+    0     |   module 1 lifespan
+    0     |   AQI
+*******************************************
+
+************** next ***************
+
+---------------------------------------
+│ Device 1    192.168.0.200           |
+|-------------------------------------|
+   13     |   PM2.5       |   13.0
+    5     |   Tvoc        |   5.0
+ 3002     |   Temperature |   27.1°C
+  562     |   Humidty     |   562.0%
+  997     |   Co2         |   997.0
+   13     |   PM10        |   13.0
+    0     |   Reserverd
+    0     |   Reserverd
+    0     |   Reserverd
+    0     |   module 0 lifespan
+    0     |   module 1 lifespan
+    0     |   AQI
+*******************************************
+
+---------------------------------------
+│ Device 2    192.168.0.201           |
+|-------------------------------------|
+    8     |   PM2.5       |   8.0
+  137     |   Tvoc        |   137.0
+ 2005     |   Temperature |   -72.6°C
+ 1066     |   Humidty     |   1066.0%
+   25     |   Co2         |   25.0
+   18     |   PM10        |   18.0
+    0     |   Reserverd
+    0     |   Reserverd
+    0     |   Reserverd
+    0     |   module 0 lifespan
+    0     |   module 1 lifespan
+    0     |   AQI
+*******************************************
+
+---------------------------------------
+│ Device 3    192.168.0.202           |
+|-------------------------------------|
+   10     |   PM2.5       |   10.0
+  129     |   Tvoc        |   129.0
+ 3006     |   Temperature |   27.5°C
+  675     |   Humidty     |   675.0%
+ 1075     |   Co2         |   1075.0
+   52     |   PM10        |   52.0
+    0     |   Reserverd
+    0     |   Reserverd
+    0     |   Reserverd
+    0     |   module 0 lifespan
+    0     |   module 1 lifespan
+    0     |   AQI
+*******************************************
+connection failed 192.168.0.203 : 502
+Device 4 (192.168.0.203) read failed
+
+---------------------------------------
+│ Device 5    192.168.0.204           |
+|-------------------------------------|
+   13     |   PM2.5       |   13.0
+    2     |   Tvoc        |   2.0
+ 3006     |   Temperature |   27.5°C
+  657     |   Humidty     |   657.0%
+ 1018     |   Co2         |   1018.0
+   15     |   PM10        |   15.0
+    0     |   Reserverd
+    0     |   Reserverd
+    0     |   Reserverd
+    0     |   module 0 lifespan
+    0     |   module 1 lifespan
+    0     |   AQI
+*******************************************
+
+************** next ***************
+
+---------------------------------------
+│ Device 1    192.168.0.200           |
+|-------------------------------------|
+   13     |   PM2.5       |   13.0
+    2     |   Tvoc        |   2.0
+ 3002     |   Temperature |   27.1°C
+  562     |   Humidty     |   562.0%
+  993     |   Co2         |   993.0
+   13     |   PM10        |   13.0
+    0     |   Reserverd
+    0     |   Reserverd
+    0     |   Reserverd
+    0     |   module 0 lifespan
+    0     |   module 1 lifespan
+    0     |   AQI
+*******************************************
+
+---------------------------------------
+│ Device 2    192.168.0.201           |
+|-------------------------------------|
+    8     |   PM2.5       |   8.0
+  137     |   Tvoc        |   137.0
+ 2005     |   Temperature |   -72.6°C
+ 1066     |   Humidty     |   1066.0%
+   25     |   Co2         |   25.0
+   18     |   PM10        |   18.0
+    0     |   Reserverd
+    0     |   Reserverd
+    0     |   Reserverd
+    0     |   module 0 lifespan
+    0     |   module 1 lifespan
+    0     |   AQI
+*******************************************
+
+---------------------------------------
+│ Device 3    192.168.0.202           |
+|-------------------------------------|
+   10     |   PM2.5       |   10.0
+  129     |   Tvoc        |   129.0
+ 3006     |   Temperature |   27.5°C
+  675     |   Humidty     |   675.0%
+ 1075     |   Co2         |   1075.0
+   52     |   PM10        |   52.0
+    0     |   Reserverd
+    0     |   Reserverd
+    0     |   Reserverd
+    0     |   module 0 lifespan
+    0     |   module 1 lifespan
+    0     |   AQI
+*******************************************
+connection failed 192.168.0.203 : 502
+Device 4 (192.168.0.203) read failed
+
+---------------------------------------
+│ Device 5    192.168.0.204           |
+|-------------------------------------|
+   13     |   PM2.5       |   13.0
+    2     |   Tvoc        |   2.0
+ 3006     |   Temperature |   27.5°C
+  657     |   Humidty     |   657.0%
+ 1018     |   Co2         |   1018.0
+   15     |   PM10        |   15.0
+    0     |   Reserverd
+    0     |   Reserverd
+    0     |   Reserverd
+    0     |   module 0 lifespan
+    0     |   module 1 lifespan
+    0     |   AQI
+*******************************************
+
+************** next ***************
+^C
+shutdown request
+murugan@linux:~/project/belimo_iaq_indoor$ 
+murugan@linux:~/project/belimo_iaq_indoor$ 
+murugan@linux:~/project/belimo_iaq_indoor$ 

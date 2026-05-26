@@ -1,0 +1,58 @@
+
+
+Sub-energymeter
+
+datasheet
+
+Elmeasue_LG64XX_Modbus_register_address_User_Manual
+
+
+S.no	parameter		MNEMONICS		Read/Write
+
+1	Power			power			Read
+2	Voltage			voltage			Read
+3	Current			current			Read
+4	Power factor		powerfactor		Read
+5	Frequency		frequency		Read
+6	Energy-EB		energy-eb		Read
+7	Energy-DG		energy-dg		Read
+8	Contactor		contactor		Read/Write
+9	Voltage L1 (R)		voltage_r		Read
+10	Voltage L2 (Y)		voltage_y		Read
+11	Voltage L3 (B)		voltage_b		Read
+12	Voltage L-N Avg		voltage_In		Read
+13	Voltage (RY) :		voltage_ry		Read
+14	Voltage (YB) :		voltage_yb		Read
+15	Voltage (BR) :		voltage_br		Read
+16	Current R Ph :		current_r		Read
+17	Current Y Ph :		current_y		Read
+18	Current B Ph :		current_b		Read
+
+
+
+s.no	Address			Data Type			Parameter
+
+1. 	40101			float				Watts Total			===>	Power
+2.	40133			float				VLL average			===>	Voltage
+3.	40149			float				Avg Current			===>	Current
+4. 	40117			float				PF Ave. (Instantaneous) 	===> 	Power factor
+5. 	40157			float				Frequency			===>	Frequency
+6. 	400159			float				Wh received			===>    Energy-EB
+7. 	400167			float				Wh Delivered			===>	Energy-DG
+8. 	40143			float				V R phase			===>	Voltage L1 (R)
+9. 	40145			float				V Y phase			===>	Voltage L2 (Y)
+10. 	40147			float				V B phase			===>	Voltage L3 (B)
+11. 	40141			float				VLN average			===>	Voltage L-N Avg
+12. 	40135			float				Vry phase			===>	Voltage (RY)
+13. 	40137			float				Vyb phase			===>	Voltage (YB)
+14. 	40139			float				Vbr phase			===>	Voltage (BR)
+15. 	40151			float				Current R phase			===>	Current R Ph
+16. 	40153			float				Current Y phase			===>	Current Y Ph
+17.	40155			float				Current B phase			===>	Current B Ph
+
+
+
+in Bms send value float
+
+take 2 register convert for =======> CDAB
+

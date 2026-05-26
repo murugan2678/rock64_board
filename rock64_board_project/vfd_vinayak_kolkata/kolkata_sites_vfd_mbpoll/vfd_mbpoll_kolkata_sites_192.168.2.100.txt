@@ -1,0 +1,511 @@
+
+
+								vfd mbpoll read kolkata site list
+							       -----------------------------------
+
+vfd device
+---------------
+
+slave id 1
+===========
+
+device.csv file
+----------------
+
+
+ip, slave id 1, starting address, quantity
+
+192.168.2.100, 1, 8, 3
+192.168.2.100, 1, 785, 1
+192.168.2.100, 1, 789, 2
+
+slave id 3
+===========
+
+ip, slave id 3, starting address, quantity
+192.168.2.100, 3, 8, 3
+192.168.2.100, 3, 785, 1
+192.168.2.100, 3, 789, 2
+
+slave id 2
+============
+
+ip, slave id 2, starting address, quantity
+192.168.2.100, 2, 340, 8
+192.168.2.100, 2, 34, 1
+
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+
+slave 1
+=======
+
+lnd modbule for vfd device
+============================
+
+ip, 		slave id 1, 	starting address, 	quantity
+
+192.168.2.100, 	1, 		13, 			1
+
+
+mbpoll
+======
+
+13		Operation status	===>	0000 1000 0001 0010 ------------> this  integer value ===> 2082 to binary value 0000 1000 0001 0010  send to bms
+
+
+slave id 1
+============= 
+
+13th register operation status
+===============================
+
+this for decimal value 2082 convert binary 
+
+hexa decimal value 
+				8  4  2  1
+binary value 
+
+b11 b10 b9 b8   b7 b6 b5 b4     b3 b2 b1 b0
+1   0   0  0    0  0  1  0	0  0  1  0
+
+
+b3 trip status
+=======================
+
+b3 trip ---> 0 means no fault and 1 means fault
+
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+
+slave id 3
+============
+
+13th register operation status
+================================
+
+
+this for decimal value 2114 convert binary 
+
+b11 b10 b9 b8   b7 b6 b5 b4     b3 b2 b1 b0
+1   0   0  0    0  1  0  0	0  0  1  0
+
+b3 trip ---> 0 means no fault and 1 means fault
+
+
+slave 3
+========
+
+lnd modbule for vfd device
+============================
+
+
+
+ip, 		slave id 3, 	starting address, 	quantity
+
+192.168.2.100, 	1, 		13, 			1
+
+
+mbpoll
+
+13		Operation status	===>	0000 1000 0100 0010 ------------> this for integer value ===> 2114  to binary value ===> 0000 1000 0100 0010 
+send to bms
+
+
+
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+
+first one 
+----------
+
+ip ===> 192.168.2.100
+
+slave id ===> 1
+
+function code ===> 03 Read Holding Register(4)
+
+starting Address  ===> 8
+
+quantity ===> 3
+
+seprate register to read data for vfd device
+---------------------------------------------
+
+
+mbpoll register and address read
+
+8		output current  ===> 241
+9		frequency	===> 5000
+10		output voltage  ===> 390
+
+
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+ip ===> 192.168.2.100
+
+slave id ===> 1
+
+function code ===> 03 Read Holding Register(4)
+
+starting Address  ===> 785
+
+quantity ===> 1
+
+
+785     RPM 			===> 1495
+
+
+
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+
+ip ===> 192.168.2.100
+
+slave id ===> 1
+
+function code ===> 03 Read Holding Register(4)
+
+starting Address  ===> 789
+
+
+
+quantity ===> 2
+
+
+
+789		output power	===> 137
+790		output Torque	===> 0
+
+
+
+834		
+
+================================================================================
+
+
+ip ===> 192.168.2.100
+
+slave id ===> 3
+
+function code ===> 03 Read Holding Register(4)
+
+starting Address  ===> 8
+
+quantity ===> 3
+
+
+
+seprate register to read data for vfd device
+---------------------------------------------
+
+mbpoll register and address read
+
+
+mbpoll
+
+8		output current  ===> 241
+9		frequency		===> 5000
+10		output voltage  ===> 390
+
+--------------------------------------------------------------------------------------------------------------
+
+
+ip ===> 192.168.2.100
+
+slave id ===> 3
+
+function code ===> 03 Read Holding Register(4)
+
+starting Address  ===> 785
+
+quantity ===> 1
+
+785     RPM 			===> 1495
+
+
+--------------------------------------------------------------------------------------------------------------
+
+
+
+ip ===> 192.168.2.100
+
+slave id ===> 3
+
+function code ===> 03 Read Holding Register(4)
+
+starting Address  ===> 7899
+
+quantity ===> 2
+
+789		output power	===> 137
+
+790		output Torque	===> 0
+
+
+
+
+========================================================================================================================================================================================================
+
+
+ip ===> 192.168.2.100
+
+slave id ===> 2
+
+function code ===> 03 Read Holding Register(4)
+
+starting Address  ===> 340
+
+quantity ===> 8
+
+
+
+mbpoll
+
+340		rpm ===> 1499
+341		frequency/100 ==> 4999
+342		o/p vol ===> 406
+343     	bus vol ===> 544
+344		current/100 ===> 1858
+345		torque/100	===> 6149
+346             power/100	===> 960
+347		kwh 		===> 24875
+
+--------------------------------------------------------------------------------------------------------------
+
+
+
+ip ===> 192.168.2.100
+
+slave id ===> 2
+
+function code ===> 03 Read Holding Register(4)
+
+starting Address  ===> 34
+
+quantity ===> 1
+
+
+mbpoll
+
+34		run status 0n-1,off-0 ===> 1
+
+
+================================================================================
+
+
+
+zedbee@rock64:~/vfd/configuration$ cat device.csv
+
+Sno,	IP,		Port,	Address,	slave ID,	FunctionCode,	Quantity,	Poll Time
+0,	192.168.2.100,	502,	8,		1,		3,		3,		5
+1,	192.168.2.100,	502,	13,		1,		3,		1,		5
+2,	192.168.2.100,	502,	785,		1,		3,		1,		5
+3,	192.168.2.100,	502,	789,		1,		3,		2,		5
+
+4,	192.168.2.100,	502,	8,		3,		3,		3,		5
+5,	192.168.2.100,	502,	13,		3,		3,		1,		5
+6,	192.168.2.100,	502,	785,		3,		3,		1,		5
+7,	192.168.2.100,	502,	789,		3,		3,		2,		5
+
+
+8,	192.168.2.100,	502,	34,		2,		3,		1,		5
+9,	192.168.2.100,	502,	340,		2,		3,		8,		5
+
+
+vfd
+----
+
+
+slave id 1
+
+mbpoll
+
+8		output current  ===> 241
+9		frequency		===> 5000
+10		output voltage  ===> 390
+
+mbpoll
+785    		 RPM 			===> 1495
+
+
+mbpoll
+789		output power	===> 137
+790		output Torque	===> 0
+
+
+mbpoll
+
+13		Operation status	===>	2082
+
+
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+
+slave id 3
+
+mbpoll
+
+8		output current  ===> 241
+9		frequency	===> 5000
+10		output voltage  ===> 390
+
+mbpoll
+785    		 RPM 			===> 1495
+
+
+mbpoll
+789		output power	===> 137
+790		output Torque	===> 0
+
+
+mbpoll
+
+13		Operation status	===>	 2114
+
+
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+
+slave id 2
+
+mbpoll
+
+34		run status 0n-1,off-0 ===> 1
+
+
+mbpoll
+
+340		rpm ===> 1499
+341		frequency/100 ==> 4999
+342		o/p vol ===> 406
+343   		bus vol ===> 544
+344		current/100 ===> 1858
+345		torque/100	===> 6149
+346     	power/100	===> 960
+347		kwh 		===> 24875
+
+
+current / 10
+frequency / 100
+voltage - raw value
+rpm - value
+output power / 10
+output torque / 10
+
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+slave id 1 and slave id 3
+==========================
+
+calculation register
+*********************
+
+output current 	 ===> 0.1	current / 10
+Output frequency ===> 0.01	frequency / 100
+Output voltage	 ===> 1
+Output power 	 ===> 0.1	power / 10
+
+
+
+
+slave id 2
+=============
+
+calculation register
+**********************
+
+341 speed RPM		===>	1		
+342 frequency output	===>	100	frequency / 100
+343 output voltage	===>	1
+344 Dc bus voltage	===>	1
+345 Current 		===>	100	current / 100
+346 Torque		===>	100	torque / 100
+347 Actual power	===>	100	power / 100
+348 Total kwh		===> 	1
+
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+
+
+
+
+file list 
+
+config.h
+config.cat
+boodskap.h
+boodskap.c
+modbus_data_read.h
+modbus_data_read.c
+jsonify.h
+jsonify.c
+mqtt.h
+mqtt.c
+main.c
+
+
+slave id 1
+
+8		output current  ===> 241
+9		frequency		
+
+===> 5000
+10		output voltage  ===> 390
+
+mbpoll
+785    		 RPM 			===> 1495
+
+
+mbpoll
+789		output power	===> 137
+790		output Torque	===> 0
+
+
+mbpoll
+
+13		Operation status	===>	2082
+
+----------------------------------------------------------------
+
+slave id 3
+
+mbpoll
+
+8		output current  ===> 241
+9		frequency		===> 5000
+10		output voltage  ===> 390
+
+mbpoll
+785    		 RPM 			===> 1495
+
+
+mbpoll
+789		output power	===> 137
+790		output Torque	===> 0
+
+
+mbpoll
+
+13		Operation status	===>	 2114
+
+--------------------------------------------------------------
+
+
+slave id 2
+
+mbpoll
+
+34		run status 0n-1,off-0 ===> 1
+
+
+mbpoll
+
+340		rpm ===> 1499
+341		frequency/100 ==> 4999
+342		o/p vol ===> 406
+343   		bus vol ===> 544
+344		current/100 ===> 1858
+345		torque/100	===> 6149
+346     	power/100	===> 960
+347		kwh 		===> 24875
